@@ -1,0 +1,68 @@
+<section class="award-area tp-large-box award-bg pt-50 p-relative fix"
+    data-background="{{ asset('img/banner/award-bg-2.png') }}">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <div class="tpsection-wrapper text-center pb-60">
+                    <h2 class="tpsection-title-two fs-4 pt-30">
+                        Nous sommes interconnectés aux principaux opérateurs de mobile money de la sous-région afin
+                        d'offrir à nos clients la meilleure expérience possible.
+                    </h2>
+                </div>
+            </div>
+        </div>
+        <div class="award-brand pb-110">
+            <div class="row gx-7 gx-md-2 row-cols-4 tp-row-cols-md-7  tp-row-cols-xl-7">
+                <div class="col">
+                    <div class="award-anim wow bounceIn" data-wow-duration=".6s" data-wow-delay=".6s">
+                        <div class="award-item award-item1 shadow-none">
+                            <img src="{{ asset('images/operators/orange.png') }}" alt="Orange money">
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="award-anim wow bounceIn" data-wow-duration=".5s" data-wow-delay=".5s">
+                        <div class="award-item award-item2 shadow-none">
+                            <img src="{{ asset('images/operators/mtn.png') }}" alt="Mtn Money">
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="award-anim wow bounceIn" data-wow-duration=".4s" data-wow-delay=".4s">
+                        <div class="award-item award-item3 shadow-none">
+                            <img src="{{ asset('images/operators/moov.png') }}" alt="Moov money">
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="award-anim wow bounceIn" data-wow-duration=".4s" data-wow-delay=".4s">
+                        <div class="award-item award-item4 shadow-none">
+                            <img src="{{ asset('images/operators/wave.png') }}" alt="Wave">
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="award-anim wow bounceIn" data-wow-duration=".5s" data-wow-delay=".5s">
+                        <div class="award-item award-item5 shadow-none">
+                            <img src="{{ asset('images/operators/visa.png') }}" alt="visa">
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="award-anim wow bounceIn" data-wow-duration=".6s" data-wow-delay=".6s">
+                        <div class="award-item award-item6 shadow-none">
+                            <img src="{{ asset('images/operators/mastercard.png') }}" alt="mastercard">
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="award-anim wow bounceIn" data-wow-duration=".6s" data-wow-delay=".6s">
+                        <div class="award-item award-item7 shadow-none">
+                            <img src="{{ asset('images/operators/other.png') }}" alt="Autre">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
