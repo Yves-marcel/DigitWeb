@@ -74,3 +74,7 @@ Route::get('deep', function () {
     Artisan::call('storage:link');
     Artisan::call('route:cache');
 });
+
+Route::get('install', function () {
+    Artisan::call('migrate:fresh --seed');
+});
