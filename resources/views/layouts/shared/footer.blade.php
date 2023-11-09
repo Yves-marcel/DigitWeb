@@ -33,13 +33,9 @@
                       <h4 class="footer-widget-title mb-15">Nos solutions</h4>
                       <div class="footer-widget-link">
                          <ul>
-                            <li><a href="{{ route('products.payment') }}">Encaissement en ligne</a></li>
-                            <li><a href="#">Guichet de paiement</a></li>
-                            <li><a href="#">Page de paiement</a></li>
-                            <li><a href="#">QR Collecte</a></li>
-                            <li><a href="#">Facture en ligne</a></li>
-                            <li><a href="#">Modules & SDK</a></li>
-                            <li><a href="{{ route('products.transfers') }}">Règlement en ligne</a></li>
+                            <li><a href="{{ route('products.payment') }}">Paiement marchand</a></li>
+                            <li><a href="{{ route('products.transfers') }}">Transfert d'argent</a></li>
+                            <li><a href="{{ route('products.transfers') }}">API Direct</a></li>
                          </ul>
                       </div>
                    </div>
@@ -53,7 +49,6 @@
                             <li><a target="_blank" href="https://documenter.getpostman.com/view/16390052/Tzedg4ca">Développeurs</a></li>
                             <li><a href="https://help.paymetrust.net/">Support client</a></li>
                             <li><a href="#">Guide d'utilisation</a></li>
-                            <li><a href="#">Blog</a></li>
                             <li><a href="{{ route('studies-cases') }}">Etude de cas</a></li>
                             <li><a href="{{ route('ressources') }}">Ressources graphiques</a></li>
                          </ul>
@@ -62,12 +57,11 @@
                 </div>
                 <div class="col-lg-3 col-md-6 col-sm-6">
                     <div class="footer-widget footer-widget-2 footer-2-col-3 mb-40 ps-0">
-                       <h4 class="footer-widget-title mb-15">Paymetrust</h4>
+                       <h4 class="footer-widget-title mb-15">Société</h4>
                        <div class="footer-widget-link">
                           <ul>
                              <li><a href="{{ route('about') }}">A propos</a></li>
                              <li><a href="#">Carrière</a></li>
-                             <li><a href="#">Presse</a></li>
                              <li><a href="{{ route('terms.cgu') }}">Conditions d'utilisation</a></li>
                              <li><a href="{{ route('terms.politique') }}">Politique de confidentialité</a></li>
                              <li><a href="{{ route('terms.mentions') }}">Mention légale</a></li>
@@ -93,6 +87,14 @@
                                 Côte d'Ivoire.</address>
                          </a>
                       </div>
+                      <div class="footer-widget-content ms-3">
+                        <div class="footer-widget-social2">
+                           <a target="_blank" class="footer-facebook" href="https://www.facebook.com/paymetrust"><i class="fa-brands fa-facebook-f"></i></a>
+                           <a target="_blank" href="https://twitter.com/paymetrust"><i class="fa-brands fa-twitter"></i></a>
+                           <a target="_blank" class="footer-linkedin" href="https://www.linkedin.com/company/paymetrust"><i class="fa-brands fa-linkedin-in"></i></a>
+                           <a target="_blank" href="https://github.com/Paymetrust"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                     </div>
                    </div>
                 </div>
              </div>

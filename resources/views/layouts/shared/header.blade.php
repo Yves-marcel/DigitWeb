@@ -16,36 +16,24 @@
                          <ul>
                             <li class="has-mega-menu">
                                <a href="#">Nos solutions</a>
-                               <div class="tp-submenu submenu has-homemenu tp-mega-menu">
+                               <div class="tp-submenu submenu has-homemenu tp-mega-menu solutions">
                                   <div class="row gx-6 row-cols-1 row-cols-md-2 row-cols-xl-5">
-                                    <a href="{{ route('products.payment') }}" class="col homemenu">
-                                        <img class="rounded" width="100" src="{{ asset('images/products/payment.svg') }}" alt="Encaissement en ligne">
+                                    <a href="{{ route('products.payment') }}" class="col-md-4 homemenu">
+                                        <img class="rounded" width="100" src="{{ asset('images/products/payment.svg') }}" alt="Paiement en ligne">
                                         <div class="demo-name">
-                                            <span>Encaissement en ligne</span>
+                                            <span>Paiement marchand</span>
                                         </div>
                                     </a>
-                                    <a href="{{ route('/') }}" class="col homemenu">
-                                        <img class="rounded" width="100" src="{{ asset('images/products/qr.svg') }}" alt="Qr Collecte">
+                                    <a href="{{ route('products.transfers') }}" class="col-md-4 homemenu">
+                                        <img class="rounded" width="100" src="{{ asset('images/products/payout.svg') }}" alt="Paiement de masse">
                                         <div class="demo-name">
-                                            <span>Qr Collecte</span>
+                                            <span>Transfert d’argent</span>
                                         </div>
                                     </a>
-                                    <a href="{{ route('products.transfers') }}" class="col homemenu">
-                                        <img class="rounded" width="100" src="{{ asset('images/products/payout.svg') }}" alt="Règlement en ligne">
-                                        <div class="demo-name">
-                                            <span>Règlement en ligne</span>
-                                        </div>
-                                    </a>
-                                    <a href="{{ route('/') }}" class="col homemenu">
+                                    <a href="{{ route('/') }}" class="col-md-4 homemenu">
                                         <img class="rounded" width="100" src="{{ asset('images/products/api.svg') }}" alt="API Direct">
                                         <div class="demo-name">
                                             <span>API Direct</span>
-                                        </div>
-                                    </a>
-                                    <a href="{{ route('/') }}" class="col homemenu">
-                                        <img class="rounded" width="100" src="{{ asset('images/products/service.svg') }}" alt="Service manager">
-                                        <div class="demo-name">
-                                            <span>Service manager</span>
                                         </div>
                                     </a>
                                   </div>
@@ -195,7 +183,7 @@
               <div class="offcanvas__top mb-50 d-flex justify-content-between align-items-center">
                  <div class="offcanvas__logo logo">
                     <a href="{{ route('/') }}">
-                       <img src="{{ asset('img/logo/logo.svg') }}" alt="Logo">
+                       <img src="{{ asset('brand/logo.png') }}" width="200" alt="Logo">
                     </a>
                  </div>
               </div>

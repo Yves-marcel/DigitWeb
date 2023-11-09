@@ -3,17 +3,20 @@
 @section('title', 'La meilleur solution pour encaisser et emettre des paiements en ligne')
 
 @section('content')
-<div class="banner-area banner-4-spaces pt-150">
+<div class="banner-area banner-4-spaces pt-110">
     <div class="container">
-        <div class="row">
-            <div class="col-lg-6">
+        <div class="row g-4">
+            <div class="col-lg-7">
                 <div class="banner-4">
                     <div class="banner-4-content">
-                        <h4 class="banner-4-title cd-headline clip is-full-width my-5">
-                            Développez votre entreprise.
+                        <h4 class="banner-4-title fs-1 cd-headline clip is-full-width my-5">
+                            Boostez vos performances avec nos solutions de paiement en ligne
                         </h4>
-                        <p class="pt-5">Nous sommes interconnectés aux principaux opérateurs de mobile money de la
-                            sous-région afin d'offrir à nos clients la meilleure expérience possible.</p>
+                        <p class="pt-5">
+                            Transférez, encaissez, suivez et centralisez les dépenses à partir d'un seul compte.
+                            Paymetrust offre des solutions de paiement simples, innovantes et sécurisées qui vous permettent de rester
+                            concentrés sur vos priorités.
+                        </p>
                         <div class="banner-4-btn mb-30">
                             <a class="blue-btn" href="javascript();" data-tf-slider="IpSOS5yU" data-tf-position="right" data-tf-opacity="100"
                             data-tf-iframe-props="title=Contactez notre équipe" data-tf-transitive-search-params data-tf-medium="snippet">Contactez notre équipe</a>
@@ -43,9 +46,7 @@
                     </div>
                 </div>
             </div>
-        </div>
-        <div class="banner-4-shape d-none d-lg-block">
-            <div class="banner-4-shape-one">
+            <div class="col-lg-5 text-end">
                 <img class="rounded" src="{{ asset('images/hero.jpg') }}" alt="">
             </div>
         </div>
@@ -76,7 +77,7 @@
                 <div class="tpseo p-relative mb-40">
                     <div class="tpseo-bg"></div>
                     <div class="tpseo-content">
-                        <h4 class="tpseo-title mb-15">Encaissement en ligne</h4>
+                        <h4 class="tpseo-title mb-15">Paiement en ligne</h4>
                         <p>Encaissez des paiements en ligne dans 8 pays et plus de 10 opérateurs</p>
                         <div class="tpseo-info">
                             <div class="tpseo-details">
@@ -93,7 +94,7 @@
                 <div class="tpseo p-relative mb-40">
                     <div class="tpseo-bg tpseo-bg2"></div>
                     <div class="tpseo-content">
-                        <h4 class="tpseo-title mb-15">Règlement en ligne</h4>
+                        <h4 class="tpseo-title mb-15">Paiement de masse</h4>
                         <p>Envoyer de l'argent à un ou plusieurs bénéficiaires en quelques clics.</p>
                         <div class="tpseo-info">
                             <div class="tpseo-details">
@@ -151,7 +152,7 @@
                             <span data-purecounter-duration="1" data-purecounter-end="890" class="purecounter"></span>
                             M+
                         </h3>
-                        <p><span>encaissements </span> effectué</p>
+                        <p><span>encaissements </span> effectués</p>
                     </div>
                 </div>
             </div>
@@ -163,7 +164,7 @@
                     <div class="funfact-content">
                         <h3 class="funfact-count">
                             <span data-purecounter-duration="1" data-purecounter-end="200" class="purecounter"></span>
-                            +
+                            M+
                         </h3>
                         <p><span>Règlements</span> effectués</p>
                     </div>
@@ -193,7 +194,7 @@
         <div class="row">
             <div class="col-lg-12">
                 <div class="tpsection__wrapper text-center mb-70">
-                    <h3 class="tpsection__title">Comment utilisez nos solutions ?</h3>
+                    <h3 class="tpsection__title">Pourquoi utiliser nos solutions ?</h3>
                 </div>
             </div>
         </div>
@@ -206,7 +207,12 @@
                     <div class="tpprocess__item p-relative mb-40">
                         <div class="tpprocess__wrapper">
                             <span class="tpprocess__count mb-25">1</span>
-                            <h4 class="tpprocess__title">Créez votre compte marchand</h4>
+                            <h4 class="tpprocess__title fw-bold">
+                                Paiement en moins d'une minute
+                            </h4>
+                            <p>
+                            Règlement rapide et acceptation instantanée
+                            </p>
                         </div>
                         <div class="tpprocess-shape-one d-none d-md-block">
                             <svg width="112" height="15" viewBox="0 0 112 15" fill="none"
@@ -221,7 +227,12 @@
                     <div class="tpprocess__item p-relative ml-30 mb-40">
                         <div class="tpprocess__wrapper tpprocess__two">
                             <span class="tpprocess__count mb-25">2</span>
-                            <h4 class="tpprocess__title">Effectuez votre compliance</h4>
+                            <h4 class="tpprocess__title fw-bold">
+                                Reversement de vos fonds en 24h
+                            </h4>
+                            <p>
+                            Recevez vos paiements en seulement 24h
+                            </p>
                         </div>
                         <div class="tpprocess-shape-two d-none d-lg-block">
                             <svg width="112" height="15" viewBox="0 0 112 15" fill="none"
@@ -236,7 +247,12 @@
                     <div class="tpprocess__item p-relative ml-55 mb-40">
                         <div class="tpprocess__wrapper tpprocess__three">
                             <span class="tpprocess__count mb-25">3</span>
-                            <h4 class="tpprocess__title">Intégez nos solutions en ligne</h4>
+                            <h4 class="tpprocess__title fw-bold">
+                                Moyens de paiement Multiples
+                            </h4>
+                            <p>
+                                Encaisser vos paiements par Cartes Bancaires, Mobile Money et portefeuilles électroniques
+                            </p>
                         </div>
                         <div class="tpprocess-shape-three d-none d-md-block">
                             <svg width="112" height="15" viewBox="0 0 112 15" fill="none"
@@ -251,7 +267,9 @@
                     <div class="tpprocess__item d-flex justify-content-end mb-40">
                         <div class="tpprocess__wrapper tpprocess__four">
                             <span class="tpprocess__count mb-25">4</span>
-                            <h4 class="tpprocess__title">Encaissez des paiements et effectuez des règlements</h4>
+                            <h4 class="tpprocess__title fw-bold">
+                                Accepter et encaissez les paiements dans plus de 18 pays d’Afrique Francophon
+                            </h4>
                         </div>
                     </div>
                 </div>
@@ -268,8 +286,7 @@
             <div class="col-lg-10">
                 <div class="tpsection-wrapper text-center pb-60">
                     <h2 class="tpsection-title-two">
-                        Nous sommes interconnectés aux principaux opérateurs de mobile money de la sous-région afin
-                        d'offrir à nos clients la meilleure expérience possible.
+                        Notre guichet de paiement est connecté à plus de 100 moyens de paiement ce qui vous offre la meilleure expérience possible
                     </h2>
                 </div>
             </div>
@@ -334,18 +351,35 @@
     <div class="container">
         <div class="tp-drive-shape p-relative">
             <div class="row drive-section-bottom justify-content-center mb-200">
-                <div class="col-lg-8">
+                <div class="col-lg-12">
                     <div class="tpdrive-wrapper mt-10 ml-55 mr-95">
                         <div class="tpdrive-content text-center">
-                            <h5 class="tpdrive-title mb-20">Présence locale et internationale</h5>
-                            <p>37 moyens d’encaissement ainsi que 20 moyens de règlements sont mis à la dispositions de
-                                nos clients dans les pays suivants : Côte d'Ivoire, Sénégal, Cameroun, Guinée-Conakry,
-                                Mali, Bénin, Togo, Burkina Faso.</p>
+                            <h5 class="tpdrive-title mb-20">Une solution de paiement à portée <br> africaine et mondiale</h5>
+                            <div class="row pb-40">
+                                <div class="col-md-4">
+                                    <div class="d-flex align-items-center">
+                                        <i class="ti ti-circle-check-filled fs-2"></i>
+                                        <p class="m-0 ms-2">+ de 16 pays </p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="d-flex align-items-center">
+                                        <i class="ti ti-circle-check-filled fs-2"></i>
+                                        <p class="m-0 ms-2">+ de 30 moyens de paiements</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="d-flex align-items-center">
+                                        <i class="ti ti-circle-check-filled fs-2"></i>
+                                        <p class="m-0 ms-2">+ 5 devises prises en compte</p>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
                 <div class="col-lg-10">
-                    <div class="tpdrive-thumb p-relative ml-100">
+                    <div class="tpdrive-thumb p-relative pt-40 ml-100">
                         <img src="{{ asset('images/map.jpg') }}" alt="Présence locale et internationale">
                     </div>
                 </div>

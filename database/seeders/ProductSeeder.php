@@ -16,7 +16,7 @@ class ProductSeeder extends Seeder
         $items = [
             [
                 'slug' => 'payin',
-                'name' => 'Encaissement en ligne',
+                'name' => 'Paiement marchand',
                 'description' => 'Do ut ex laboris aliqua aliqua ut eu.',
                 'logo' => url('images/products/payment.svg')
             ],
@@ -28,7 +28,7 @@ class ProductSeeder extends Seeder
             ],
             [
                 'slug' => 'payout',
-                'name' => 'Règlement en ligne',
+                'name' => 'Paiement de masse',
                 'description' => 'Do ut ex laboris aliqua aliqua ut eu.',
                 'logo' => url('images/products/payout.svg')
             ],

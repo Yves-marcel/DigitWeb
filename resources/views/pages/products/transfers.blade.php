@@ -1,6 +1,6 @@
 @extends('layouts.master')
 
-@section('title', 'Règlement en ligne')
+@section('title', 'Effectuez des règlements à vos partenaires sur leurs comptes mobile money.')
 
 @section('content')
 
@@ -11,9 +11,8 @@
             <div class="row justify-content-center align-items-center">
                 <div class="col-xl-7 col-lg-6 order-2 order-lg-1">
                     <div class="banner-5-content p-relative">
-                        <h4 class="banner-4-title">Envoyez de l'argent à vos clients</h4>
-                        <p>La solution pour tous vos règlements vers des comptes mobiles money, Orange Money, Wave, MTN
-                            Money, Moov money, Free money, etc.</p>
+                        <h4 class="banner-4-title fs-1">Effectuez des règlements à vos partenaires sur leurs comptes mobile money.</h4>
+                        <p>Transférez des fonds, qu'il s'agisse d'une seule transaction ou de plusieurs, à destination de vos fournisseurs, prestataires ou salariés via leurs comptes mobile money, directement depuis votre seul compte Paymetrust.</p>
                         <div class="banner-5-btn">
                             <a class="light-blue-btn mr-20" href="javascript();" data-tf-slider="IpSOS5yU" data-tf-position="right" data-tf-opacity="100"
                             data-tf-iframe-props="title=Contactez notre équipe" data-tf-transitive-search-params data-tf-medium="snippet">Contactez notre équipe</a>
@@ -67,7 +66,7 @@
         <div class="row justify-content-center">
             <div class="col-md-6 text-center text-white">
                 <h2 class="fs-1 fw-bold text-white">Pourquoi utiliser Paymetrust pour effectuer des règlements ?</h2>
-                <p class="py-3">Paymetrust est le moyen le plus rapide, sécurisé et le plus simple pour effectuer des
+                <p class="py-3 text-secondary">Paymetrust est le moyen le plus rapide, sécurisé et le plus simple pour effectuer des
                     règlements.</p>
             </div>
         </div>
@@ -133,7 +132,7 @@
                     <div class="tpprocess__item p-relative ml-30 mb-40">
                         <div class="tpprocess__wrapper tpprocess__two">
                             <span class="tpprocess__count mb-25">2</span>
-                            <h4 class="tpprocess__title">Effectuez votre compliance</h4>
+                            <h4 class="tpprocess__title">Effectuez votre vérification de conformité</h4>
                         </div>
                         <div class="tpprocess-shape-two d-none d-lg-block">
                             <svg width="112" height="15" viewBox="0 0 112 15" fill="none"
@@ -148,7 +147,7 @@
                     <div class="tpprocess__item p-relative ml-55 mb-40">
                         <div class="tpprocess__wrapper tpprocess__three">
                             <span class="tpprocess__count mb-25">3</span>
-                            <h4 class="tpprocess__title">Intégez nos solutions en ligne</h4>
+                            <h4 class="tpprocess__title">Intégrez nos solutions en ligne</h4>
                         </div>
                         <div class="tpprocess-shape-three d-none d-md-block">
                             <svg width="112" height="15" viewBox="0 0 112 15" fill="none"
@@ -163,7 +162,7 @@
                     <div class="tpprocess__item d-flex justify-content-end mb-40">
                         <div class="tpprocess__wrapper tpprocess__four">
                             <span class="tpprocess__count mb-25">4</span>
-                            <h4 class="tpprocess__title">Effectuer des règlements direct ou multiple</h4>
+                            <h4 class="tpprocess__title">Effectuez des règlements directs ou multiples.</h4>
                         </div>
                     </div>
                 </div>
@@ -299,11 +298,8 @@
                 <div class="col-lg-7">
                     <div class="tpdrive-wrapper ml-100">
                         <div class="tpdrive-content">
-                            <h5 class="tpdrive-title mb-15">Trouvez n'importe quelle transaction.</h5>
-                            <p>Nous nous sommes assurés de vous offrir de nombreuses façons de localiser des
-                                transactions spécifiques. Grâce au dashboard mis à votre disposition, recherchez pour
-                                une période donnée, une transaction avec les critères suivants, le numéro de commande,
-                                le montant payé, le nom du client, statut, mode de paiement.</p>
+                            <h5 class="tpdrive-title mb-15">Trouvez n’importe quelle transaction ?</h5>
+                            <p>Nous nous sommes assurés de vous offrir de nombreuses façons de localiser des transactions spécifiques. grâce au dashboard mis à votre disposition, recherchez pour une une période donnée, une transaction avec les critères suivants, le numéro de commande, le montant payé, le nom du client, statut, mode de paiement.</p>
                         </div>
                     </div>
                 </div>
@@ -360,10 +356,9 @@
                     <div class="tpdrive-wrapper ml-100">
                         <div class="tpdrive-content">
                             <h5 class="tpdrive-title mb-15">Depuis votre ordinateur ou votre smartphone</h5>
-                            <p>Nous croyons qu’il est important de travailler comme vous le souhaitez et où vous le
-                                souhaitez. Pour vous permettre de rester mobile, nous avons rendu votre Dashboard
-                                responsive afin qu’il soit exploitable sur tous les appareils. Que vous soyez au bureau
-                                ou en déplacement, vous pouvez utiliser toutes les fonctions de votre Dashboard. </p>
+                            <p>
+                                Nous croyons qu’il est important de travailler comme vous le souhaitez et où vous le souhaitez. Pour vous permettre de rester mobile, nous avons rendu votre tableau de bord responsive afin qu’il soit explicable sur tous les appareils. Que vous soyez au bureau ou en déplacement, vous pouvez utiliser toutes les fonctions de votre tableau de bord.
+                            </p>
                         </div>
                     </div>
                 </div>

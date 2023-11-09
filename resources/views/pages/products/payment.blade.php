@@ -1,6 +1,6 @@
 @extends('layouts.master')
 
-@section('title', 'Encaissement en ligne')
+@section('title', 'Collectez vos paiements en ligne en toute simplicité.')
 
 @section('content')
 
@@ -11,13 +11,14 @@
             <div class="row justify-content-center align-items-center">
                 <div class="col-xl-7 col-lg-6 order-2 order-lg-1">
                     <div class="banner-5-content p-relative">
-                        <h4 class="banner-4-title">Encaissez des paiements en ligne</h4>
-                        <p>Acceptez les paiements en ligne et développez votre entreprise. Faites plaisir à vos clients
-                            avec les meilleurs taux de réussite, et accédez aux fonctionnalités avancées notre
-                            passerelle de paiement.</p>
+                        <h4 class="banner-4-title">Collectez vos paiements en ligne en toute simplicité.</h4>
+                        <p>Boostez vos revenus en simplifiant la collecte de paiements en ligne auprès de vos clients
+                            pour votre entreprise.</p>
                         <div class="banner-5-btn">
-                            <a class="light-blue-btn mr-20" href="javascript();" data-tf-slider="IpSOS5yU" data-tf-position="right" data-tf-opacity="100"
-                            data-tf-iframe-props="title=Contactez notre équipe" data-tf-transitive-search-params data-tf-medium="snippet">Contactez notre équipe</a>
+                            <a class="light-blue-btn mr-20" href="javascript();" data-tf-slider="IpSOS5yU"
+                                data-tf-position="right" data-tf-opacity="100"
+                                data-tf-iframe-props="title=Contactez notre équipe" data-tf-transitive-search-params
+                                data-tf-medium="snippet">Contactez notre équipe</a>
                         </div>
                     </div>
                 </div>
@@ -67,9 +68,10 @@
     <div class="container">
         <div class="row justify-content-center">
             <div class="col-md-6 text-center text-white">
-                <h2 class="fs-1 fw-bold text-white">Pourquoi utiliser Paymetrust pour encaisser des paiements ?</h2>
-                <p class="py-3">Paymetrust est le moyen le plus rapide, sécurisé et le plus simple de commencer à
-                    accepter les paiements en ligne dans votre pays.</p>
+                <h2 class="fs-1 fw-bold text-white">Pourquoi opter pour Paymetrust en tant que solution de collecte de
+                    vos revenus ?</h2>
+                <p class="py-3 text-secondary">Paymetrust : Le moyen le plus rapide, sécurisé et simple d'accepter les
+                    paiements en ligne dans votre pays.</p>
             </div>
         </div>
         <div class="row py-4">
@@ -94,12 +96,59 @@
             </div>
             <div class="col text-center">
                 <a href="#" class="py-2 text-decoration-none">
-                    <img src="{{ asset('images/icons/conformite.png') }}" width="120"
-                        alt="Conformité parfaite.">
+                    <img src="{{ asset('images/icons/conformite.png') }}" width="120" alt="Conformité parfaite.">
                     <h6 class="mb-0 fw-bold text-white pt-3">Conformité parfaite. <span
                             class="text-secondary fw-normal"> Notre solution est conforme PCI-DSS. Tous les enjeux
                             réglementaires et de sécurité sont pris en charge et mis à jour régulièrement.</span></h6>
                 </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container-fluid bg-white py-5">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-6 text-center">
+                <h2 class="fs-1 fw-bold">Choisissez vos méthodes de paiement</h2>
+                <p class="py-3">Avec Paymetrust, développez votre entreprise partout où vous le souhaitez. Notre
+                    solution vous permet de vous étendre à l'international ou de vous concentrer sur un marché local, en
+                    intégrant tous les moyens de paiement les plus courants.</p>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-6">
+                <div class="card shadow-none rounded">
+                    <div class="card-body">
+                        <div class="d-flex">
+                            <div class="flex-grow-1 me-3">
+                                <a href="#" class="nav-link text-primary fw-medium">Ouvrez vos frontières</a>
+                                <h4 class="fw-bold fs-3 mt-2">Carte de débit et de crédit</h4>
+                                <p>Acceptez des paiements de clients du monde entier.</p>
+                            </div>
+                            <div class="flex-shrink-0">
+                                <img src="{{ asset('images/credit_card.png') }}" width="70"
+                                    alt="Carte de débit et de crédit">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card shadow-none rounded">
+                    <div class="card-body">
+                        <div class="d-flex">
+                            <div class="flex-grow-1 me-3">
+                                <a href="#" class="nav-link text-primary fw-medium">Moyens de paiement local</a>
+                                <h4 class="fw-bold fs-3 mt-2">Mobile Money</h4>
+                                <p>Utilisez des moyens de paiement populaires pour une expérience locale.</p>
+                            </div>
+                            <div class="flex-shrink-0">
+                                <img src="{{ asset('images/mobile_money.png') }}" width="70" alt="Mobile Money">
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </div>
@@ -138,7 +187,7 @@
                     <div class="tpprocess__item p-relative ml-30 mb-40">
                         <div class="tpprocess__wrapper tpprocess__two">
                             <span class="tpprocess__count mb-25">2</span>
-                            <h4 class="tpprocess__title">Effectuez votre compliance</h4>
+                            <h4 class="tpprocess__title">Effectuez votre vérification de conformité</h4>
                         </div>
                         <div class="tpprocess-shape-two d-none d-lg-block">
                             <svg width="112" height="15" viewBox="0 0 112 15" fill="none"
@@ -153,7 +202,7 @@
                     <div class="tpprocess__item p-relative ml-55 mb-40">
                         <div class="tpprocess__wrapper tpprocess__three">
                             <span class="tpprocess__count mb-25">3</span>
-                            <h4 class="tpprocess__title">Intégez nos solutions en ligne</h4>
+                            <h4 class="tpprocess__title">Intégrez nos solutions en ligne</h4>
                         </div>
                         <div class="tpprocess-shape-three d-none d-md-block">
                             <svg width="112" height="15" viewBox="0 0 112 15" fill="none"
@@ -168,7 +217,7 @@
                     <div class="tpprocess__item d-flex justify-content-end mb-40">
                         <div class="tpprocess__wrapper tpprocess__four">
                             <span class="tpprocess__count mb-25">4</span>
-                            <h4 class="tpprocess__title">Encaissez des paiements en ligne</h4>
+                            <h4 class="tpprocess__title">Commencez à collecter des paiements en ligne</h4>
                         </div>
                     </div>
                 </div>
@@ -177,52 +226,74 @@
     </div>
 </section>
 
-<div class="container-fluid bg-white py-5">
+<section class="award-area tp-large-box award-bg pt-50 p-relative fix"
+    data-background="{{ asset('img/banner/award-bg-2.png') }}">
     <div class="container">
-    <div class="row justify-content-center">
-    <div class="col-md-6 text-center">
-    <h2 class="fs-1 fw-bold">Choisissez vos méthodes de paiement</h2>
-    <p class="py-3">Avec Paymetrust, développez votre entreprise où bon vous semble. Que vous souhaitiez vous développer à l’international ou que vous désiriez vous concentrer sur un seul marché, Paymetrust intègre tous les moyens de paiement les plus utilisés.</p>
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <div class="tpsection-wrapper text-center pb-60">
+                    <h2 class="tpsection-title-two fs-4 pt-30">
+                        Nous avons établi des partenariats avec les principaux fournisseurs de services de mobile money de la sous-région afin de garantir à vos clients une expérience exceptionnelle.
+                    </h2>
+                </div>
+            </div>
+        </div>
+        <div class="award-brand pb-110">
+            <div class="row gx-7 gx-md-2 row-cols-4 tp-row-cols-md-7  tp-row-cols-xl-7">
+                <div class="col">
+                    <div class="award-anim wow bounceIn" data-wow-duration=".6s" data-wow-delay=".6s">
+                        <div class="award-item award-item1 shadow-none">
+                            <img src="{{ asset('images/operators/orange.png') }}" alt="Orange money">
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="award-anim wow bounceIn" data-wow-duration=".5s" data-wow-delay=".5s">
+                        <div class="award-item award-item2 shadow-none">
+                            <img src="{{ asset('images/operators/mtn.png') }}" alt="Mtn Money">
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="award-anim wow bounceIn" data-wow-duration=".4s" data-wow-delay=".4s">
+                        <div class="award-item award-item3 shadow-none">
+                            <img src="{{ asset('images/operators/moov.png') }}" alt="Moov money">
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="award-anim wow bounceIn" data-wow-duration=".4s" data-wow-delay=".4s">
+                        <div class="award-item award-item4 shadow-none">
+                            <img src="{{ asset('images/operators/wave.png') }}" alt="Wave">
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="award-anim wow bounceIn" data-wow-duration=".5s" data-wow-delay=".5s">
+                        <div class="award-item award-item5 shadow-none">
+                            <img src="{{ asset('images/operators/visa.png') }}" alt="visa">
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="award-anim wow bounceIn" data-wow-duration=".6s" data-wow-delay=".6s">
+                        <div class="award-item award-item6 shadow-none">
+                            <img src="{{ asset('images/operators/mastercard.png') }}" alt="mastercard">
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="award-anim wow bounceIn" data-wow-duration=".6s" data-wow-delay=".6s">
+                        <div class="award-item award-item7 shadow-none">
+                            <img src="{{ asset('images/operators/other.png') }}" alt="Autre">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
     </div>
-    </div>
-    <div class="row">
-    <div class="col-md-6">
-    <div class="card shadow-none rounded">
-    <div class="card-body">
-    <div class="d-flex">
-    <div class="flex-grow-1 me-3">
-    <a href="#" class="nav-link text-primary fw-medium">Ouvrez vos frontières</a>
-    <h4 class="fw-bold fs-3 mt-2">Carte de débit et de crédit</h4>
-    <p>Acceptez des paiements de client du monde entier avec paymetrust</p>
-    </div>
-    <div class="flex-shrink-0">
-    <img src="{{ asset('images/credit_card.png') }}" width="70" alt="Carte de débit et de crédit">
-    </div>
-    </div>
-    </div>
-    </div>
-    </div>
-    <div class="col-md-6">
-    <div class="card shadow-none rounded">
-    <div class="card-body">
-    <div class="d-flex">
-    <div class="flex-grow-1 me-3">
-    <a href="#" class="nav-link text-primary fw-medium">Moyens de paiement local</a>
-    <h4 class="fw-bold fs-3 mt-2">Mobile Money</h4>
-    <p>Moyens de paiement populaires. Pour une expérience locale</p>
-    </div>
-    <div class="flex-shrink-0">
-    <img src="{{ asset('images/mobile_money.png') }}" width="70" alt="Mobile Money">
-    </div>
-    </div>
-    </div>
-    </div>
-    </div>
-    </div>
-    </div>
-</div>
+</section>
 
-@include('components.interconnected')
 
 <section class="funfact-area pt-50">
     <div class="container">
@@ -251,7 +322,7 @@
                                     </svg>
                                 </i>
                             </div>
-                            <h2 class="tpsection-title tpsection-title-white mb-15">Nous croyons en votre succès</h2>
+                            <h2 class="tpsection-title tpsection-title-white mb-15">Nous partageons votre envie de croissance.</h2>
                         </div>
                     </div>
                 </div>
@@ -278,7 +349,8 @@
                             <span class="tpfunfact-title">Montant des règlements</span>
                             <h5 class="tpfunfact-count mb-15">3,<span>7 Milliards</span></h5>
                             <div class="tpfunfact-tag">
-                                <span><i><img src="{{ asset('img/shape/funfact-icon-3.png') }}" alt=""></i>99% de taux de succès</span>
+                                <span><i><img src="{{ asset('img/shape/funfact-icon-3.png') }}" alt=""></i>99% de taux
+                                    de succès</span>
                             </div>
                         </div>
                     </div>
@@ -294,14 +366,14 @@
             <div class="row drive-section-bottom mb-100">
                 <div class="col-lg-4">
                     <div class="tpdrive-thumb p-relative ml-100">
-                        <img src="{{ asset('images/modules.png') }}" alt="Des paiements pour chaque solution">
+                        <img src="{{ asset('images/modules.png') }}" alt="Intégrer facilement notre solution sur vos plateformes web ou mobile.">
                     </div>
                 </div>
                 <div class="col-lg-8">
                     <div class="tpdrive-wrapper mt-10 ml-55 mr-95">
                         <div class="tpdrive-content">
-                            <h5 class="tpdrive-title mb-20">Des paiements pour chaque solution</h5>
-                            <p>En étroite collaboration avec notre communauté de développeurs, nous avons créé des modules et des plugins afin que vous puissiez tirer parti de notre expertise et intégrer rapidement notre solution de paiement dans votre projet. Nos modules sont totalement open-source et libres d’accès. </p>
+                            <h5 class="tpdrive-title mb-20">Intégrer facilement notre solution sur vos plateformes web ou mobile.</h5>
+                            <p>En collaboration étroite avec notre communauté de développeurs, nous avons développé des modules et des plugins pour vous permettre de bénéficier de notre expertise et d'intégrer rapidement notre solution de paiement dans votre activité commerciale. Nos modules sont entièrement open source et accessibles gratuitement.</p>
                         </div>
                     </div>
                 </div>
@@ -328,8 +400,9 @@
                 <div class="col-lg-8">
                     <div class="tpdrive-wrapper ml-100">
                         <div class="tpdrive-content">
-                            <h5 class="tpdrive-title mb-15">Choisissez comment intégrer vos paiements</h5>
-                            <p>Vous aimez coder ? En plus de nos plugins prêts à l'emploi et gratuits, vous pouvez utiliser notre API à la fois simple et sécurisée. Décidez de la manière dont vous intégrez notre solution de paiement et créez vous-même des produits avancés et fiables à partir de zéro. </p>
+                            <h5 class="tpdrive-title mb-15">Sélectionnez votre méthode d'intégration de paiements.</h5>
+                            <p>Vous aimez coder ? En plus de nos plugins prêts à l’emploi et gratuits, vous pouvez utiliser notre API à la fois simple et sécurisée. Décidez de la manière dont vous intégrez notre solution de paiement et créez vous-même des produits avancées et fiables à partir de zéro.
+                            </p>
                         </div>
                     </div>
                 </div>
@@ -350,16 +423,14 @@
                 <div class="col-lg-8">
                     <div class="tpdrive-wrapper mt-10 ml-55 mr-95">
                         <div class="tpdrive-content text-center">
-                            <h5 class="tpdrive-title mb-20">Présence locale et internationale</h5>
-                            <p>37 moyens d’encaissement ainsi que 20 moyens de règlements sont mis à la dispositions de
-                                nos clients dans les pays suivants : Côte d'Ivoire, Sénégal, Cameroun, Guinée-Conakry,
-                                Mali, Bénin, Togo, Burkina Faso.</p>
+                            <h5 class="tpdrive-title mb-20">Exportez votre activité à l'échelle locale et internationale.</h5>
+                            <p>37 moyens d’encaissement ainsi que 20 moyens de règlements sont mis à la disposition de nos clients dans les pays suivants : Côte d’Ivoire, Sénégal, Cameroun, Guinée-Conakry, Mali, Bénin, Togo, Burkina-Faso.</p>
                         </div>
                     </div>
                 </div>
                 <div class="col-lg-10">
                     <div class="tpdrive-thumb p-relative ml-100">
-                        <img src="{{ asset('images/map.jpg') }}" alt="Présence locale et internationale">
+                        <img src="{{ asset('images/map.jpg') }}" alt="Exportez votre activité à l'échelle locale et internationale.">
                     </div>
                 </div>
             </div>

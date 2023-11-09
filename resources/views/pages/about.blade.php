@@ -32,7 +32,7 @@
 <!-- breadcrumb-about-area-end -->
 
 <!-- brand-area-start -->
-<section class="brand-area pb-120">
+<section class="brand-area pb-50">
     <div class="container-fluid">
         <div class="row align-items-center">
             <div class="col-lg-2 offset-lg-5 col-md-4">
@@ -67,6 +67,81 @@
 </section>
 <!-- brand-area-end -->
 
+
+<section class="pb-110">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6">
+                <div class="card">
+                    <div class="card-body m-4">
+                        <p class="fw-semibold">Paymetrust est une entreprise spécialisée dans les solutions de paiement et de transfert multicanaux.
+
+                            Agrégateur de services financiers digitaux simples, fiables et sécurisé. Paymetrust se positionne comme acteur majeur dans l’évolution digitale de ses partenaires.
+
+                            Nous proposons nos solutions de paiement et de transfert à la clientèle entreprise évoluant dans des secteurs d’activités divers.
+
+                            Nous sommes opérationnels dans 09 pays qui sont: la Côte d’Ivoire, le Sénégal, le Burkina Faso, le Mali, la Guinée Conakry, le Bénin le Cameroun, le Togo, et bientôt, l’extension  de notre réseau au Gabon, au Niger et en Guinée-Bissau
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="row g-3 text-center mt-30">
+                    <div class="col-md-2 mb-20 col-4">
+                        <img width="50" src="{{ asset('images/flags/1x1/ci.svg') }}" class="rounded-circle" alt="Côte d'Ivoire">
+                    </div>
+                    <div class="col-md-2 mb-20 col-4">
+                        <img width="50" src="{{ asset('images/flags/1x1/ml.svg') }}" alt="Mali" class="rounded-circle">
+                    </div>
+                    <div class="col-md-2 mb-20 col-4">
+                        <img width="50" src="{{ asset('images/flags/1x1/sn.svg') }}" alt="Sénégal" class="rounded-circle">
+                    </div>
+                    <div class="col-md-2 mb-20 col-4">
+                        <img width="50" src="{{ asset('images/flags/1x1/tg.svg') }}" alt="Togo" class="rounded-circle">
+                    </div>
+                    <div class="col-md-2 mb-20 col-4">
+                        <img width="50" src="{{ asset('images/flags/1x1/bf.svg') }}" alt="Burkina Faso" class="rounded-circle">
+                    </div>
+                    <div class="col-md-2 mb-20 col-4">
+                        <img width="50" src="{{ asset('images/flags/1x1/bj.svg') }}" alt="Bénin" class="rounded-circle">
+                    </div>
+                    <div class="col-md-2 mb-20 col-4">
+                        <img width="50" src="{{ asset('images/flags/1x1/gn.svg') }}" alt="Guinée" class="rounded-circle">
+                    </div>
+                    <div class="col-md-2 mb-20 col-4">
+                        <img width="50" src="{{ asset('images/flags/1x1/cm.svg') }}" alt="Cameroun" class="rounded-circle">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row mt-40">
+            <div class="col-lg-4 col-md-6">
+               <div class="services-inner-2 mb-30">
+                  <div class="services-inner-2-content text-center">
+                     <h4 class="services-inner-2-title">Notre vision</h4>
+                     <p>Bâtir le Hub de Paiement et de Transfert d’argent le plus fiable couvrant les 15 pays d’Afrique francophone à l’horizon 2025.</p>
+                  </div>
+               </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+               <div class="services-inner-2 mb-30">
+                  <div class="services-inner-2-content text-center">
+                     <h4 class="services-inner-2-title">Notre mission</h4>
+                     <p>Offrir à notre clientèle un système de paiement simple, fiable et sécurisé.</p>
+                  </div>
+               </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+               <div class="services-inner-2 mb-30">
+                  <div class="services-inner-2-content text-center">
+                     <h4 class="services-inner-2-title">Nos Valeurs</h4>
+                     <p>Innovation - Transparence - Sécurité</p>
+                  </div>
+               </div>
+            </div>
+        </div>
+    </div>
+</section>
 
 @endsection
 

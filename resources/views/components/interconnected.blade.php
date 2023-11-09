@@ -5,8 +5,7 @@
             <div class="col-lg-10">
                 <div class="tpsection-wrapper text-center pb-60">
                     <h2 class="tpsection-title-two fs-4 pt-30">
-                        Nous sommes interconnectés aux principaux opérateurs de mobile money de la sous-région afin
-                        d'offrir à nos clients la meilleure expérience possible.
+                        Notre guichet de paiement est connecté à plus de 100 moyens de paiement ce qui vous offre la meilleure expérience possible
                     </h2>
                 </div>
             </div>
