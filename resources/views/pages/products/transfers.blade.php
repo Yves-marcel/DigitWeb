@@ -1,6 +1,6 @@
 @extends('layouts.master')
 
-@section('title', 'Effectuez des règlements à vos partenaires sur leurs comptes mobile money.')
+@section('title', "Envoyez de l'argent à vos clients")
 
 @section('content')
 
@@ -11,8 +11,9 @@
             <div class="row justify-content-center align-items-center">
                 <div class="col-xl-7 col-lg-6 order-2 order-lg-1">
                     <div class="banner-5-content p-relative">
-                        <h4 class="banner-4-title fs-1">Effectuez des règlements à vos partenaires sur leurs comptes mobile money.</h4>
-                        <p>Transférez des fonds, qu'il s'agisse d'une seule transaction ou de plusieurs, à destination de vos fournisseurs, prestataires ou salariés via leurs comptes mobile money, directement depuis votre seul compte Paymetrust.</p>
+                        <h4 class="banner-4-title fs-1">Envoyez de l'argent à vos clients</h4>
+                        <p>La solution pour tous vos règlements vers des comptes mobiles money, Orange Money, Wave, MTN
+                            Money, Moov money, Free money, etc.</p>
                         <div class="banner-5-btn">
                             <a class="light-blue-btn mr-20" href="javascript();" data-tf-slider="IpSOS5yU" data-tf-position="right" data-tf-opacity="100"
                             data-tf-iframe-props="title=Contactez notre équipe" data-tf-transitive-search-params data-tf-medium="snippet">Contactez notre équipe</a>
@@ -61,11 +62,11 @@
     </div>
 </section>
 
-<div class="container-fluid bg-black py-5">
+<div class="container-fluid bg-light py-5">
     <div class="container">
         <div class="row justify-content-center">
-            <div class="col-md-6 text-center text-white">
-                <h2 class="fs-1 fw-bold text-white">Pourquoi utiliser Paymetrust pour effectuer des règlements ?</h2>
+            <div class="col-md-6 text-center text-dark">
+                <h2 class="fs-1 fw-bold text-dark">Pourquoi utiliser Paymetrust pour effectuer des règlements ?</h2>
                 <p class="py-3 text-secondary">Paymetrust est le moyen le plus rapide, sécurisé et le plus simple pour effectuer des
                     règlements.</p>
             </div>
@@ -74,7 +75,7 @@
             <div class="col text-center">
                 <a href="#" class="py-2 text-decoration-none">
                     <img src="{{ asset('images/icons/fast.png') }}" width="120" alt="Instantané">
-                    <h6 class="mb-0 fw-bold text-white pt-3">Instantané. <span class="text-secondary fw-normal">
+                    <h6 class="mb-0 fw-bold text-dark pt-3">Instantané. <span class="text-secondary fw-normal">
                             Vos règlements sont rapides, simples, et sécurisés quel que soit la destination vers des
                             opérateurs intégrés.</span></h6>
                 </a>
@@ -82,7 +83,7 @@
             <div class="col text-center">
                 <a href="#" class="py-2 text-decoration-none">
                     <img src="{{ asset('images/icons/transparent.png') }}" width="120" alt="Fiable">
-                    <h6 class="mb-0 fw-bold text-white pt-3">Fiable <span class="text-secondary fw-normal"> Les
+                    <h6 class="mb-0 fw-bold text-dark pt-3">Fiable <span class="text-secondary fw-normal"> Les
                             règlements sont effectués en quelques minutes avec un taux de réussite supérieur à
                             95%.</span></h6>
                 </a>
@@ -90,7 +91,7 @@
             <div class="col text-center">
                 <a href="#" class="py-2 text-decoration-none">
                     <img src="{{ asset('images/icons/conformite.png') }}" width="120" alt="Tracabilité.">
-                    <h6 class="mb-0 fw-bold text-white pt-3">Tracabilité. <span class="text-secondary fw-normal">
+                    <h6 class="mb-0 fw-bold text-dark pt-3">Tracabilité. <span class="text-secondary fw-normal">
                             Visualisez depuis votre interface d'administration toutes les règlements effectués sur vos
                             comptes.</span></h6>
                 </a>

@@ -114,7 +114,7 @@
                 </div>
             </div>
         </div>
-        <div class="row mt-40">
+        <div class="row mt-70">
             <div class="col-lg-4 col-md-6">
                <div class="services-inner-2 mb-30">
                   <div class="services-inner-2-content text-center">
@@ -127,7 +127,9 @@
                <div class="services-inner-2 mb-30">
                   <div class="services-inner-2-content text-center">
                      <h4 class="services-inner-2-title">Notre mission</h4>
-                     <p>Offrir à notre clientèle un système de paiement simple, fiable et sécurisé.</p>
+                     <p>Offrir à notre clientèle un système de paiement simple, fiable et sécurisé.
+                        Améliorer l'expérience client du paiement en ligne.
+                     </p>
                   </div>
                </div>
             </div>
@@ -135,7 +137,7 @@
                <div class="services-inner-2 mb-30">
                   <div class="services-inner-2-content text-center">
                      <h4 class="services-inner-2-title">Nos Valeurs</h4>
-                     <p>Innovation - Transparence - Sécurité</p>
+                     <p>Innovation <br> Transparence <br> Sécurité</p>
                   </div>
                </div>
             </div>

@@ -8,8 +8,8 @@
         <div class="row g-4">
             <div class="col-lg-7">
                 <div class="banner-4">
-                    <div class="banner-4-content">
-                        <h4 class="banner-4-title fs-1 cd-headline clip is-full-width my-5">
+                    <div class="banner-4-content text-center">
+                        <h4 class="banner-4-title text-center display-3 cd-headline clip is-full-width my-5">
                             Boostez vos performances avec nos solutions de paiement en ligne
                         </h4>
                         <p class="pt-5">
@@ -37,7 +37,7 @@
                                 <div class="barnd-5 tpbrand-active-5">
                                     @foreach (\App\Tools\Website::partners() as $partner)
                                     <a class="brand-5-item pe-5" href="{{ $partner['website'] }}" target="_blank">
-                                        <img width="100" src="{{ $partner['logo'] }}" alt="{{ $partner['name'] }}">
+                                        <img width="130" src="{{ $partner['logo'] }}" alt="{{ $partner['name'] }}">
                                     </a>
                                     @endforeach
                                 </div>
@@ -77,8 +77,9 @@
                 <div class="tpseo p-relative mb-40">
                     <div class="tpseo-bg"></div>
                     <div class="tpseo-content">
-                        <h4 class="tpseo-title mb-15">Paiement en ligne</h4>
-                        <p>Encaissez des paiements en ligne dans 8 pays et plus de 10 opérateurs</p>
+                        <h4 class="tpseo-title mb-15">Paiement marchand</h4>
+                        <p>Entreprise, Administration publique, Université, Ecoles, Boutique en ligne et divers. Encaissez vos paiements en ligne via notre API doté d’une technologie pointue…
+                        </p>
                         <div class="tpseo-info">
                             <div class="tpseo-details">
                                 <a href="{{ route('products.payment') }}">En savoir plus <i class="fa-light fa-arrow-right"></i></a>
@@ -95,7 +96,8 @@
                     <div class="tpseo-bg tpseo-bg2"></div>
                     <div class="tpseo-content">
                         <h4 class="tpseo-title mb-15">Paiement de masse</h4>
-                        <p>Envoyer de l'argent à un ou plusieurs bénéficiaires en quelques clics.</p>
+                        <p>Effectuez des transferts d'argent simples ou groupés vers tous les opérateurs mobile money et les banques d'un seul compte. Une expérience fluide et sécurisée pour transférer de l'argent rapidement.
+                        </p>
                         <div class="tpseo-info">
                             <div class="tpseo-details">
                                 <a href="{{ route('products.transfers') }}">En savoir plus <i class="fa-light fa-arrow-right"></i></a>
@@ -112,7 +114,7 @@
                     <div class="tpseo-bg tpseo-bg3"></div>
                     <div class="tpseo-content">
                         <h4 class="tpseo-title mb-15">API Direct</h4>
-                        <p>Integrez nos API en quelques minutes et utiliser nos solutions depuis votre plateforme.</p>
+                        <p>Notre API Direct  – la solution ultime pour l'interopérabilité et le règlement de l'argent mobile. Notre infrastructure a été construite pour garantir la plus grande efficacité et excellence pour vos paiements en argent mobile.</p>
                         <div class="tpseo-info">
                             <div class="tpseo-details">
                                 <a href="#">En savoir plus <i class="fa-light fa-arrow-right"></i></a>
@@ -210,9 +212,6 @@
                             <h4 class="tpprocess__title fw-bold">
                                 Paiement en moins d'une minute
                             </h4>
-                            <p>
-                            Règlement rapide et acceptation instantanée
-                            </p>
                         </div>
                         <div class="tpprocess-shape-one d-none d-md-block">
                             <svg width="112" height="15" viewBox="0 0 112 15" fill="none"
@@ -230,9 +229,6 @@
                             <h4 class="tpprocess__title fw-bold">
                                 Reversement de vos fonds en 24h
                             </h4>
-                            <p>
-                            Recevez vos paiements en seulement 24h
-                            </p>
                         </div>
                         <div class="tpprocess-shape-two d-none d-lg-block">
                             <svg width="112" height="15" viewBox="0 0 112 15" fill="none"
@@ -250,9 +246,6 @@
                             <h4 class="tpprocess__title fw-bold">
                                 Moyens de paiement Multiples
                             </h4>
-                            <p>
-                                Encaisser vos paiements par Cartes Bancaires, Mobile Money et portefeuilles électroniques
-                            </p>
                         </div>
                         <div class="tpprocess-shape-three d-none d-md-block">
                             <svg width="112" height="15" viewBox="0 0 112 15" fill="none"

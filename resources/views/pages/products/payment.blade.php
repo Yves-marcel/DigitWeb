@@ -64,21 +64,19 @@
     </div>
 </section>
 
-<div class="container-fluid bg-black py-5">
+<div class="container-fluid bg-light py-5">
     <div class="container">
         <div class="row justify-content-center">
-            <div class="col-md-6 text-center text-white">
-                <h2 class="fs-1 fw-bold text-white">Pourquoi opter pour Paymetrust en tant que solution de collecte de
-                    vos revenus ?</h2>
-                <p class="py-3 text-secondary">Paymetrust : Le moyen le plus rapide, sécurisé et simple d'accepter les
-                    paiements en ligne dans votre pays.</p>
+            <div class="col-md-8 text-center text-white">
+                <h2 class="fs-1 fw-bold text-dark">Pourquoi choisir la solution de paiement de marchand de Paymetrust ?</h2>
+                <p class="py-3 text-secondary">Avec Paymetrust Paiement marchand vous pouvez encaisser de manière simple et sécurisé</p>
             </div>
         </div>
         <div class="row py-4">
             <div class="col text-center">
                 <a href="#" class="py-2 text-decoration-none">
                     <img src="{{ asset('images/icons/fast.png') }}" width="120" alt="Intégration rapide.">
-                    <h6 class="mb-0 fw-bold text-white pt-3">Intégration rapide. <span class="text-secondary fw-normal">
+                    <h6 class="mb-0 fw-bold text-secondary pt-3">Intégration rapide. <span class="text-secondary fw-normal">
                             Notre intégration low-code vous permet de gagner du temps, et de réduire les coûts associés
                             à l'activation du paiement en ligne sur votre plateforme.</span></h6>
                 </a>
@@ -87,7 +85,7 @@
                 <a href="#" class="py-2 text-decoration-none">
                     <img src="{{ asset('images/icons/transparent.png') }}" width="120"
                         alt="Tarification simple et transparente">
-                    <h6 class="mb-0 fw-bold text-white pt-3">Tarification simple et transparente <span
+                    <h6 class="mb-0 fw-bold text-secondary pt-3">Tarification simple et transparente <span
                             class="text-secondary fw-normal"> Aucun frais cachés d'intégration ni de maintenance.
                             Paymetrust ne facture que des frais de transactions réussies, ce qui signifie que nous ne
                             gagnons de l'argent que lorsque vous en gagnez et nous travaillons dur pour garantir le
@@ -97,7 +95,7 @@
             <div class="col text-center">
                 <a href="#" class="py-2 text-decoration-none">
                     <img src="{{ asset('images/icons/conformite.png') }}" width="120" alt="Conformité parfaite.">
-                    <h6 class="mb-0 fw-bold text-white pt-3">Conformité parfaite. <span
+                    <h6 class="mb-0 fw-bold text-secondary pt-3">Conformité parfaite. <span
                             class="text-secondary fw-normal"> Notre solution est conforme PCI-DSS. Tous les enjeux
                             réglementaires et de sécurité sont pris en charge et mis à jour régulièrement.</span></h6>
                 </a>
@@ -124,7 +122,7 @@
                             <div class="flex-grow-1 me-3">
                                 <a href="#" class="nav-link text-primary fw-medium">Ouvrez vos frontières</a>
                                 <h4 class="fw-bold fs-3 mt-2">Carte de débit et de crédit</h4>
-                                <p>Acceptez des paiements de clients du monde entier.</p>
+                                <p>Acceptez des paiements par VISA / Mastercard partout dans le monde avec Paymetrust.</p>
                             </div>
                             <div class="flex-shrink-0">
                                 <img src="{{ asset('images/credit_card.png') }}" width="70"
@@ -322,7 +320,7 @@
                                     </svg>
                                 </i>
                             </div>
-                            <h2 class="tpsection-title tpsection-title-white mb-15">Nous partageons votre envie de croissance.</h2>
+                            <h2 class="tpsection-title tpsection-title-white mb-15">Nous croyons en votre succès</h2>
                         </div>
                     </div>
                 </div>

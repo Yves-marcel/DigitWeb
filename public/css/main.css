@@ -14932,12 +14932,12 @@ div.price-open {
   -webkit-transition: all 0.3s ease-out 0s;
   -moz-transition: all 0.3s ease-out 0s;
   -ms-transition: all 0.3s ease-out 0s;
-  -o-transition: all 0.3s ease-out 0s;
+  -o-transition: al pl 0.3s ease-out 0s;
   transition: all 0.3s ease-out 0s;
 }
 .tpseo-title {
   font-weight: 700;
-  font-size: 30px;
+  font-size: 26px;
   line-height: 36px;
   color: var(--tp-common-11);
   font-family: var(--tp-ff-dmsans);
@@ -14951,7 +14951,7 @@ div.price-open {
 }
 .tpseo-content p {
   font-weight: 400;
-  font-size: 18px;
+  font-size: 14px;
   line-height: 26px;
   color: var(--tp-grey-8);
   font-family: var(--tp-ff-dmsans);
