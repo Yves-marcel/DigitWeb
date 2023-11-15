@@ -7,9 +7,13 @@
 <!-- banner-area-start -->
 <section class="banner-area banner-brand fix">
     <div class="banner-5 p-relative">
-        <div class="container">
+        <div class="container pt-50">
             <div class="row justify-content-center align-items-center">
-                <div class="col-xl-7 col-lg-6 order-2 order-lg-1">
+                <div class="col-xl-5 col-lg-6">
+                    <img src="{{ asset('images/transfers.png') }}" class="rounded" alt="Envoyez de l'argent à vos clients">
+
+                </div>
+                <div class="col-xl-7 col-lg-6">
                     <div class="banner-5-content p-relative">
                         <h4 class="banner-4-title fs-1">Envoyez de l'argent à vos clients</h4>
                         <p>La solution pour tous vos règlements vers des comptes mobiles money, Orange Money, Wave, MTN
@@ -18,11 +22,6 @@
                             <a class="light-blue-btn mr-20" href="javascript();" data-tf-slider="IpSOS5yU" data-tf-position="right" data-tf-opacity="100"
                             data-tf-iframe-props="title=Contactez notre équipe" data-tf-transitive-search-params data-tf-medium="snippet">Contactez notre équipe</a>
                         </div>
-                    </div>
-                </div>
-                <div class="col-xl-5 col-lg-6">
-                    <div class="banner-5-thumb p-relative">
-                        <img src="{{ asset('images/operators-2.png') }}" alt="">
                     </div>
                 </div>
             </div>
@@ -74,7 +73,7 @@
         <div class="row py-4">
             <div class="col text-center">
                 <a href="#" class="py-2 text-decoration-none">
-                    <img src="{{ asset('images/icons/fast.png') }}" width="120" alt="Instantané">
+                    <img src="{{ asset('images/time.svg') }}" width="120" alt="Instantané">
                     <h6 class="mb-0 fw-bold text-dark pt-3">Instantané. <span class="text-secondary fw-normal">
                             Vos règlements sont rapides, simples, et sécurisés quel que soit la destination vers des
                             opérateurs intégrés.</span></h6>
@@ -82,7 +81,7 @@
             </div>
             <div class="col text-center">
                 <a href="#" class="py-2 text-decoration-none">
-                    <img src="{{ asset('images/icons/transparent.png') }}" width="120" alt="Fiable">
+                    <img src="{{ asset('images/fiable.svg') }}" width="120" alt="Fiable">
                     <h6 class="mb-0 fw-bold text-dark pt-3">Fiable <span class="text-secondary fw-normal"> Les
                             règlements sont effectués en quelques minutes avec un taux de réussite supérieur à
                             95%.</span></h6>
@@ -90,7 +89,7 @@
             </div>
             <div class="col text-center">
                 <a href="#" class="py-2 text-decoration-none">
-                    <img src="{{ asset('images/icons/conformite.png') }}" width="120" alt="Tracabilité.">
+                    <img src="{{ asset('images/find.svg') }}" width="120" alt="Tracabilité.">
                     <h6 class="mb-0 fw-bold text-dark pt-3">Tracabilité. <span class="text-secondary fw-normal">
                             Visualisez depuis votre interface d'administration toutes les règlements effectués sur vos
                             comptes.</span></h6>
@@ -251,7 +250,7 @@
                 </p>
             </div>
             <div class="col-md-5 text-end">
-                <img src="{{ asset('images/operators.png') }}" width="400" class="mobile-image"
+                <img src="{{ asset('images/contract.png') }}" width="400" class="mobile-image rounded"
                     alt="Un contrat unique pour accéder à tous les moyens de règlement et paiement">
             </div>
         </div>

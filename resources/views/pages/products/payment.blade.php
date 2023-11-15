@@ -7,7 +7,7 @@
 <!-- banner-area-start -->
 <section class="banner-area banner-brand fix">
     <div class="banner-5 p-relative">
-        <div class="container">
+        <div class="container pt-50">
             <div class="row justify-content-center align-items-center">
                 <div class="col-xl-7 col-lg-6 order-2 order-lg-1">
                     <div class="banner-5-content p-relative">
@@ -23,9 +23,7 @@
                     </div>
                 </div>
                 <div class="col-xl-5 col-lg-6 order-1 order-lg-2">
-                    <div class="banner-5-thumb p-relative">
-                        <img src="{{ asset('images/operators.png') }}" alt="">
-                    </div>
+                    <img src="{{ asset('images/collecte.png') }}" class="rounded" alt="Collectez vos paiements en ligne en toute simplicité.">
                 </div>
             </div>
         </div>

@@ -9,10 +9,10 @@
             <div class="col-lg-7">
                 <div class="banner-4">
                     <div class="banner-4-content text-center">
-                        <h4 class="banner-4-title text-center display-3 cd-headline clip is-full-width my-5">
-                            Boostez vos performances avec nos solutions de paiement en ligne
+                        <h4 class="banner-4-title text-center fs-1 cd-headline clip is-full-width my-5">
+                            Boostez vos performances <br> avec nos solutions de <br>paiement en ligne
                         </h4>
-                        <p class="pt-5">
+                        <p class="pt-5 fs-6">
                             Transférez, encaissez, suivez et centralisez les dépenses à partir d'un seul compte.
                             Paymetrust offre des solutions de paiement simples, innovantes et sécurisées qui vous permettent de rester
                             concentrés sur vos priorités.
@@ -146,9 +146,6 @@
         <div class="row">
             <div class="col-lg-4 col-md-4">
                 <div class="funfact d-flex align-items-start justify-content-center mb-30">
-                    <div class="funfact-icon">
-                        <img src="{{ asset('img/icon/funfact-icon-1.png') }}" alt="">
-                    </div>
                     <div class="funfact-content">
                         <h3 class="funfact-count">
                             <span data-purecounter-duration="1" data-purecounter-end="890" class="purecounter"></span>
@@ -160,9 +157,6 @@
             </div>
             <div class="col-lg-4 col-md-4">
                 <div class="funfact d-flex align-items-start justify-content-center mb-30">
-                    <div class="funfact-icon">
-                        <img src="{{ asset('img/icon/funfact-icon-2.png') }}" alt="">
-                    </div>
                     <div class="funfact-content">
                         <h3 class="funfact-count">
                             <span data-purecounter-duration="1" data-purecounter-end="200" class="purecounter"></span>
@@ -174,9 +168,6 @@
             </div>
             <div class="col-lg-4 col-md-4">
                 <div class="funfact d-flex align-items-start justify-content-center mb-30">
-                    <div class="funfact-icon">
-                        <img src="{{ asset('img/icon/funfact-icon-3.png') }}" alt="">
-                    </div>
                     <div class="funfact-content">
                         <h3 class="funfact-count">
                             <span data-purecounter-duration="1" data-purecounter-end="99" class="purecounter"></span>
