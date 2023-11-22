@@ -11,7 +11,7 @@
               <div class="col-lg-12">
                  <div class="portfolio-inner-2 text-center mb-50">
                     <h4 class="portfolio-inner-2-head">Étude de cas</h4>
-                    <p>Découvrez avec des cas d'étude comment utiliser <br> nos solutions plus efficacement</p>
+                    <p>Explorez des études de cas illustrant une utilisation optimale de nos solutions.</p>
                  </div>
               </div>
            </div>

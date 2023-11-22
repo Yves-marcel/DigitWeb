@@ -73,7 +73,6 @@
                     </div>
                     <div class="contact-social">
                        <a href="https://www.facebook.com/paymetrust"><i class="fa-brands fa-facebook-f"></i></a>
-                       <a href="https://twitter.com/paymetrust"><i class="fa-brands fa-twitter"></i></a>
                        <a href="https://www.linkedin.com/company/paymetrust"><i class="fa-brands fa-linkedin-in"></i></a>
                        <a href="https://github.com/Paymetrust"><i class="fa-brands fa-github"></i></a>
                     </div>

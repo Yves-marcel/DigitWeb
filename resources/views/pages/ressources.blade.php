@@ -37,16 +37,16 @@
                             <div class="col-md-8">
                                 <div class="card">
                                     <div class="card-body">
-                                        <img src="{{ asset('brand/logo.svg') }}" width="300"
+                                        <img src="{{ asset('ressources/logo.svg') }}" width="300"
                                             alt="Logo Paymetrust">
-                                        <pre><code class="html hljs language-xml">https://paymetrust.net/brand/logo.svg</code></pre>
+                                        <pre><code class="html hljs language-xml">https://paymetrust.net/ressources/logo.svg</code></pre>
                                     </div>
                                 </div>
                                 <div class="card mt-2">
-                                    <div class="card-body bg-darkblue">
-                                        <img src="{{ asset('brand/logo-white.svg') }}" width="300"
+                                    <div class="card-body bg-black">
+                                        <img src="{{ asset('ressources/logo-white.svg') }}" width="300"
                                             alt="Logo Paymetrust Blanc">
-                                        <pre><code class="html hljs language-xml">https://paymetrust.net/brand/logo-white.svg</code></pre>
+                                        <pre><code class="html hljs language-xml">https://paymetrust.net/ressources/logo-white.svg</code></pre>
                                     </div>
                                 </div>
                             </div>
@@ -61,9 +61,9 @@
                             <div class="col-md-8">
                                 <div class="card">
                                     <div class="card-body">
-                                        <img src="{{ asset('brand/icon.svg') }}" width="100"
+                                        <img src="{{ asset('ressources/icon.svg') }}" width="100"
                                             alt="Icon Paymetrust">
-                                        <pre><code class="html hljs language-xml">https://paymetrust.net/brand/icon.svg</code></pre>
+                                        <pre><code class="html hljs language-xml">https://paymetrust.net/ressources/icon.svg</code></pre>
                                     </div>
                                 </div>
                             </div>
@@ -77,28 +77,28 @@
                             <div class="col-md-8">
                                 <div class="card">
                                     <div class="card-body">
-                                        <img src="https://paymetrust.net/ressources/secured_by_paymetrust.svg"
+                                        <img src="{{ asset('ressources/secured_by_paymetrust.svg') }}"
                                             width="300" alt="Paiement sécurisé par Paymetrust 1" class="mb-3">
                                         <pre><code class="html hljs language-xml">https://paymetrust.net/ressources/secured_by_paymetrust.svg</code></pre>
                                     </div>
                                 </div>
                                 <div class="card">
                                     <div class="card-body">
-                                        <img src="https://paymetrust.net/ressources/secured_by_paymetrust_style_1.svg"
+                                        <img src="{{ asset('ressources/secured_by_paymetrust_style_1.svg') }}"
                                             width="300" alt="Paiement sécurisé par Paymetrust 2" class="mb-3">
                                         <pre><code class="html hljs language-xml">https://paymetrust.net/ressources/secured_by_paymetrust_style_1.svg</code></pre>
                                     </div>
                                 </div>
                                 <div class="card">
                                     <div class="card-body">
-                                        <img src="https://paymetrust.net/ressources/secured_by_paymetrust_style_2.svg"
+                                        <img src="{{ asset('ressources/secured_by_paymetrust_style_2.svg') }}"
                                             width="300" alt="Paiement sécurisé par Paymetrust 3" class="mb-3">
                                         <pre><code class="html hljs language-xml">https://paymetrust.net/ressources/secured_by_paymetrust_style_2.svg</code></pre>
                                     </div>
                                 </div>
                                 <div class="card">
                                     <div class="card-body">
-                                        <img src="https://paymetrust.net/ressources/secured_by_paymetrust_style_3.svg"
+                                        <img src="{{ asset('ressources/secured_by_paymetrust_style_3.svg') }}"
                                             width="300" alt="Paiement sécurisé par Paymetrust 4" class="mb-3">
                                         <pre><code class="html hljs language-xml">https://paymetrust.net/ressources/secured_by_paymetrust_style_3.svg</code></pre>
                                     </div>

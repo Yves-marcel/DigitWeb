@@ -10,4 +10,4 @@
 <link rel="stylesheet" href="{{ asset('css/main.css') }}">
 <link rel="stylesheet" href="{{ asset('css/style.css') }}">
 
-<script type="text/javascript">window.$crisp=[];window.CRISP_WEBSITE_ID="3bb19e00-24d3-442e-a7f2-a442062f8918";(function(){d=document;s=d.createElement("script");s.src="https://client.crisp.chat/l.js";s.async=1;d.getElementsByTagName("head")[0].appendChild(s);})();</script>
+<script type="text/javascript">window.$crisp=[];window.CRISP_WEBSITE_ID="44dadb5f-f41b-4f39-b074-44de7759ce7c";(function(){d=document;s=d.createElement("script");s.src="https://client.crisp.chat/l.js";s.async=1;d.getElementsByTagName("head")[0].appendChild(s);})();</script>

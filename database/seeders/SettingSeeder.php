@@ -16,7 +16,7 @@ class SettingSeeder extends Seeder
         $items = [
             [
                 'key' => 'sales_email',
-                'value' => 'hello@paymetrust.net',
+                'value' => 'contact@paymetrust.net',
                 'description' => 'Adresse email du support',
             ],
             [

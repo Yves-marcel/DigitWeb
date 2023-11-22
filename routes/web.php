@@ -28,7 +28,7 @@ Route::get('studies-cases', [StudyCaseController::class, 'browse'])->name('studi
 Route::get('studies-cases/{slug}', [StudyCaseController::class, 'read'])->name('studies-cases.read');
 
 
-Route::get('ressources', function () {
+Route::get('ressources-graphique', function () {
     return view('pages.ressources');
 })->name('ressources');
 

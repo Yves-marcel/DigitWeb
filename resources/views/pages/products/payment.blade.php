@@ -23,7 +23,7 @@
                     </div>
                 </div>
                 <div class="col-xl-5 col-lg-6 order-1 order-lg-2">
-                    <img src="{{ asset('images/collecte.png') }}" class="rounded" alt="Collectez vos paiements en ligne en toute simplicité.">
+                    <img src="{{ asset('images/collecte.jpg') }}" class="rounded" alt="Collectez vos paiements en ligne en toute simplicité.">
                 </div>
             </div>
         </div>

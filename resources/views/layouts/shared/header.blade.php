@@ -63,23 +63,13 @@
                                                  </a>
                                               </li>
                                               <li>
-                                                 <a href="#">
-                                                    Blog
-                                                 </a>
-                                              </li>
-                                              <li>
                                                  <a href="{{ route('studies-cases') }}">
-                                                    Etude de cas
+                                                    Étude de cas
                                                  </a>
                                               </li>
                                               <li>
-                                                <a href="#">
+                                                <a href="https://paymetrust.breezy.hr" target="_blank">
                                                    Carrière
-                                                </a>
-                                             </li>
-                                             <li>
-                                                <a href="#">
-                                                   Presse
                                                 </a>
                                              </li>
                                              <li>
@@ -94,7 +84,7 @@
                                      <div class="col-xl-6">
                                         <div class="tp-menu-banner-wrap" style="background-image: url({{ asset('images/discover.png') }});background-size: cover;">
                                            <div class="tp-menu-banner-content">
-                                              <span>Etude de cas</span>
+                                              <span>Étude de cas</span>
                                               <h5 class="tp-menu-banner-title-3">Découvrez comment paymetrust <br> peut améliorer votre business</h5>
                                               <div class="tp-menu-banner-btn">
                                                  <a href="{{ route('studies-cases') }}">
@@ -132,7 +122,7 @@
                            </div>
                         </div>
                         <div class="header-bottom__lang d-none d-lg-block d-flex align-items-center justify-content-end">
-                            <ul>
+                            {{--<ul>
                                <li>
                                   <a id="header-bottom__lang-toggle" href="javascript:void(0)">
                                      <span>
@@ -155,7 +145,7 @@
                                      </li>
                                   </ul>
                                </li>
-                            </ul>
+                            </ul>--}}
                          </div>
                      </div>
                 </div>
@@ -198,7 +188,6 @@
               </div>
               <div class="offcanvas__social">
                  <a href="https://www.facebook.com/paymetrust"><i class="fab fa-facebook-f"></i></a>
-                 <a href="https://twitter.com/paymetrust"><i class="fab fa-twitter"></i></a>
                  <a href="https://www.linkedin.com/company/paymetrust"><i class="fab fa-linkedin"></i></a>
                  <a href="https://github.com/Paymetrust"><i class="fab fa-github"></i></a>
               </div>

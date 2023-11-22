@@ -21,7 +21,6 @@
                       <div class="footer-widget-content">
                          <div class="footer-widget-social2">
                             <a class="footer-facebook" href="#"><i class="fa-brands fa-facebook-f"></i></a>
-                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
                             <a class="footer-linkedin" href="#"><i class="fa-brands fa-linkedin-in"></i></a>
                             <a href="#"><i class="fa-brands fa-github"></i></a>
                          </div>
@@ -49,7 +48,7 @@
                             <li><a target="_blank" href="https://documenter.getpostman.com/view/16390052/Tzedg4ca">Développeurs</a></li>
                             <li><a href="https://help.paymetrust.net/">Support client</a></li>
                             <li><a href="#">Guide d'utilisation</a></li>
-                            <li><a href="{{ route('studies-cases') }}">Etude de cas</a></li>
+                            <li><a href="{{ route('studies-cases') }}">Étude de cas</a></li>
                             <li><a href="{{ route('ressources') }}">Ressources graphiques</a></li>
                          </ul>
                       </div>
@@ -61,7 +60,7 @@
                        <div class="footer-widget-link">
                           <ul>
                              <li><a href="{{ route('about') }}">A propos</a></li>
-                             <li><a href="#">Carrière</a></li>
+                             <li><a href="https://paymetrust.breezy.hr/" target="_blank">Carrière</a></li>
                              <li><a href="{{ route('terms.cgu') }}">Conditions d'utilisation</a></li>
                              <li><a href="{{ route('terms.politique') }}">Politique de confidentialité</a></li>
                              <li><a href="{{ route('terms.mentions') }}">Mention légale</a></li>
@@ -74,9 +73,9 @@
                    <div class="footer-widget footer-widget-2 footer-2-col-4 mb-40">
                       <h4 class="footer-widget-title mb-20">Contactez notre équipe</h4>
                       <div class="tpcontact-info-links">
-                         <a href="tel:{{ env('CONTACT_PHONE') }}">
+                         {{--<a href="tel:{{ env('CONTACT_PHONE') }}">
                             <i><img src="img/icon/phone-icon.png" alt=""></i> {{ env('CONTACT_PHONE') }}
-                         </a>
+                         </a>--}}
                          <a href="#">
                             <i><img src="img/icon/massage-icon.png" alt=""></i> {{ env('CONTACT_EMAIL') }}
                          </a>
@@ -90,7 +89,6 @@
                       <div class="footer-widget-content ms-3">
                         <div class="footer-widget-social2">
                            <a target="_blank" class="footer-facebook" href="https://www.facebook.com/paymetrust"><i class="fa-brands fa-facebook-f"></i></a>
-                           <a target="_blank" href="https://twitter.com/paymetrust"><i class="fa-brands fa-twitter"></i></a>
                            <a target="_blank" class="footer-linkedin" href="https://www.linkedin.com/company/paymetrust"><i class="fa-brands fa-linkedin-in"></i></a>
                            <a target="_blank" href="https://github.com/Paymetrust"><i class="fa-brands fa-github"></i></a>
                         </div>

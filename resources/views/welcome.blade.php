@@ -9,7 +9,7 @@
             <div class="col-lg-7">
                 <div class="banner-4">
                     <div class="banner-4-content text-center">
-                        <h4 class="banner-4-title text-center fs-1 cd-headline clip is-full-width my-5">
+                        <h4 class="banner-4-title text-center fs-1 cd-headline clip is-full-width my-5 line-custom">
                             Boostez vos performances <br> avec nos solutions de <br>paiement en ligne
                         </h4>
                         <p class="pt-5 fs-6">
@@ -252,7 +252,7 @@
                         <div class="tpprocess__wrapper tpprocess__four">
                             <span class="tpprocess__count mb-25">4</span>
                             <h4 class="tpprocess__title fw-bold">
-                                Accepter et encaissez les paiements dans plus de 18 pays d’Afrique Francophon
+                                Acceptez et encaissez les paiements dans plus de 8 pays d’Afrique francophone.
                             </h4>
                         </div>
                     </div>
@@ -343,19 +343,19 @@
                                 <div class="col-md-4">
                                     <div class="d-flex align-items-center">
                                         <i class="ti ti-circle-check-filled fs-2"></i>
-                                        <p class="m-0 ms-2">+ de 16 pays </p>
+                                        <p class="m-0 ms-2">+ de 8 pays </p>
                                     </div>
                                 </div>
                                 <div class="col-md-4">
                                     <div class="d-flex align-items-center">
                                         <i class="ti ti-circle-check-filled fs-2"></i>
-                                        <p class="m-0 ms-2">+ de 30 moyens de paiements</p>
+                                        <p class="m-0 ms-2">+ de 37 moyens de paiements</p>
                                     </div>
                                 </div>
                                 <div class="col-md-4">
                                     <div class="d-flex align-items-center">
                                         <i class="ti ti-circle-check-filled fs-2"></i>
-                                        <p class="m-0 ms-2">+ 5 devises prises en compte</p>
+                                        <p class="m-0 ms-2">+ 3 devises prises en compte</p>
                                     </div>
                                 </div>
                             </div>
@@ -567,7 +567,7 @@
                             </svg>
                         </i>
                     </div>
-                    <h2 class="tpsection__title">Etude de cas</h2>
+                    <h2 class="tpsection__title">Étude de cas</h2>
                 </div>
             </div>
             <div class="col-lg-6 col-md-4">
@@ -621,8 +621,9 @@
 </section>
 <!-- project-area-end -->
 
+{{--
 <!-- testimonial-area-start -->
-<section class="testimonial-area">
+<section class="testimonial-area d-none">
     <div class="container">
         <div class="row">
             <div class="row">
@@ -673,6 +674,7 @@
     </div>
 </section>
 <!-- testimonial-area-end -->
+--}}
 
 <!-- cta-area-start -->
 <section class="cta-area pt-105 pb-105">

@@ -48,14 +48,14 @@
            <div class="about-inner-content-3">
               <h4 class="about-inner-title-3 text-white">Notre offre</h4>
               <p class="text-light">
-                Occaecat nulla amet est magna ex excepteur amet velit ullamco ipsum dolor.
+                Notre tarification s’adapte à votre activité et vos besoins, afin d’être plus transparente et optimal pour votre activité.
               </p>
               <ul class="about-inner-list">
-                 <li class="text-light"><i class="fa-sharp fa-solid fa-circle-check text-white"></i> Accès complet à toutes les fonctionnalités</li>
-                 <li class="text-light"><i class="fa-sharp fa-solid fa-circle-check text-white"></i> Facturation par transaction uniquement</li>
-                 <li class="text-light"><i class="fa-sharp fa-solid fa-circle-check text-white"></i> Configuration facile et statistique en temps réel</li>
-                 <li class="text-light"><i class="fa-sharp fa-solid fa-circle-check text-white"></i> Accepter des paiements dans 8 pays et 2 devises</li>
-                 <li class="text-light"><i class="fa-sharp fa-solid fa-circle-check text-white"></i> Acceder à plus de 10 opérateurs</li>
+                 <li class="text-light"><i class="fa-sharp fa-solid fa-circle-check text-white"></i> Accès complet à toutes les fonctionnalités du back-office marchand</li>
+                 <li class="text-light"><i class="fa-sharp fa-solid fa-circle-check text-white"></i> Facturation uniquement sur les transactions réussies</li>
+                 <li class="text-light"><i class="fa-sharp fa-solid fa-circle-check text-white"></i> Configuration simple et statistiques en temps réel</li>
+                 <li class="text-light"><i class="fa-sharp fa-solid fa-circle-check text-white"></i> Accepter des paiements en ligne dans plus de 8 pays et 3 devises</li>
+                 <li class="text-light"><i class="fa-sharp fa-solid fa-circle-check text-white"></i> Profiter d’une diversité de moyens de paiement nationaux et internationaux</li>
               </ul>
            </div>
         </div>
