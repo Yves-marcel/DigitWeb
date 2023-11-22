@@ -30,7 +30,7 @@
                                             <span>Transfert d’argent</span>
                                         </div>
                                     </a>
-                                    <a href="{{ route('/') }}" class="col-md-4 homemenu">
+                                    <a target="_blank" href="https://documenter.getpostman.com/view/16390052/Tzedg4ca" class="col-md-4 homemenu">
                                         <img class="rounded" width="100" src="{{ asset('images/products/api.svg') }}" alt="API Direct">
                                         <div class="demo-name">
                                             <span>API Direct</span>

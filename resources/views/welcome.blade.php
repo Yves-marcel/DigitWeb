@@ -117,7 +117,7 @@
                         <p>Notre API Direct  – la solution ultime pour l'interopérabilité et le règlement de l'argent mobile. Notre infrastructure a été construite pour garantir la plus grande efficacité et excellence pour vos paiements en argent mobile.</p>
                         <div class="tpseo-info">
                             <div class="tpseo-details">
-                                <a href="#">En savoir plus <i class="fa-light fa-arrow-right"></i></a>
+                                <a target="_blank" href="https://documenter.getpostman.com/view/16390052/Tzedg4ca">En savoir plus <i class="fa-light fa-arrow-right"></i></a>
                             </div>
                         </div>
                     </div>

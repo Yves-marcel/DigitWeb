@@ -34,7 +34,7 @@
                          <ul>
                             <li><a href="{{ route('products.payment') }}">Paiement marchand</a></li>
                             <li><a href="{{ route('products.transfers') }}">Transfert d'argent</a></li>
-                            <li><a href="{{ route('products.transfers') }}">API Direct</a></li>
+                            <li><a target="_blank" href="https://documenter.getpostman.com/view/16390052/Tzedg4ca">API Direct</a></li>
                          </ul>
                       </div>
                    </div>
