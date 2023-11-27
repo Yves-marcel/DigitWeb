@@ -19,5 +19,17 @@ class UserSeeder extends Seeder
             'email'=> 'lamine.azinakou@paymetrust.net',
             'password' => Hash::make('lamine.azinakou@paymetrust.net')
         ]);
+
+        User::create([
+            'name' => 'Desiré YAO',
+            'email'=> 'desire.yao@paymetrust.net',
+            'password' => Hash::make('desire.yao39201.101')
+        ]);
+
+        User::create([
+            'name' => 'Mory Diabagate',
+            'email'=> 'mory.diabagate@paymetrust.net ',
+            'password' => Hash::make('mory.diabagate.2101A')
+        ]);
     }
 }

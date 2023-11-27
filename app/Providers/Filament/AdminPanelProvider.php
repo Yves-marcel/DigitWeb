@@ -54,7 +54,7 @@ class AdminPanelProvider extends PanelProvider
             ->authMiddleware([
                 Authenticate::class,
             ])
-            ->brandLogo(asset('brand/logo.svg'))
+            ->brandLogo(asset('brand/logo.png'))
             ->font('Montserrat')
             ->favicon(asset('brand/favicon.png'));
     }
