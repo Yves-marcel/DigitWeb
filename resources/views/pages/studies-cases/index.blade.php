@@ -16,16 +16,6 @@
               </div>
            </div>
            <div class="row">
-              <div class="col-lg-12">
-                 <div class="portfolio-inner-masonary portfolio-inner-masonary-2 text-center masonary-menu mb-60">
-                    <button class="active mb-2" data-filter="*"><span>Toutes les solutions</span></button>
-                    @foreach ($products as $product)
-                    <button class="mb-2" data-filter=".{{ $product->slug }}"><span>{{ $product->name }}</span></button>
-                    @endforeach
-                 </div>
-              </div>
-           </div>
-           <div class="row">
               @foreach ($items as $item)
               <div class="col-lg-4 col-md-6 grid-item {{ $item->product->slug }}">
                 @include('pages.studies-cases.components.item')

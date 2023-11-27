@@ -21,12 +21,6 @@ class ProductSeeder extends Seeder
                 'logo' => url('images/products/payment.svg')
             ],
             [
-                'slug' => 'qr',
-                'name' => 'QR Collecte',
-                'description' => 'Do ut ex laboris aliqua aliqua ut eu.',
-                'logo' => url('images/products/qr.svg')
-            ],
-            [
                 'slug' => 'payout',
                 'name' => 'Paiement de masse',
                 'description' => 'Do ut ex laboris aliqua aliqua ut eu.',
@@ -38,12 +32,6 @@ class ProductSeeder extends Seeder
                 'description' => 'Do ut ex laboris aliqua aliqua ut eu.',
                 'logo' => url('images/products/api.svg')
             ],
-            [
-                'slug' => 'service',
-                'name' => 'Service Manager',
-                'description' => 'Do ut ex laboris aliqua aliqua ut eu.',
-                'logo' => url('images/products/service.svg')
-            ]
         ];
         foreach ($items as $item) {
             Product::create($item);

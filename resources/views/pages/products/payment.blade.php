@@ -15,7 +15,7 @@
                         <p>Boostez vos revenus en simplifiant la collecte de paiements en ligne auprès de vos clients
                             pour votre entreprise.</p>
                         <div class="banner-5-btn">
-                            <a class="light-blue-btn mr-20" href="javascript();" data-tf-slider="IpSOS5yU"
+                            <a class="light-blue-btn mr-20" href="javascript();" data-tf-slider="NV2uL3oh"
                                 data-tf-position="right" data-tf-opacity="100"
                                 data-tf-iframe-props="title=Contactez notre équipe" data-tf-transitive-search-params
                                 data-tf-medium="snippet">Contactez notre équipe</a>

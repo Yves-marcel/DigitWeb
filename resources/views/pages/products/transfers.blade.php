@@ -19,7 +19,7 @@
                         <p>La solution pour tous vos règlements vers des comptes mobiles money, Orange Money, Wave, MTN
                             Money, Moov money, Free money, etc.</p>
                         <div class="banner-5-btn">
-                            <a class="light-blue-btn mr-20" href="javascript();" data-tf-slider="IpSOS5yU" data-tf-position="right" data-tf-opacity="100"
+                            <a class="light-blue-btn mr-20" href="javascript();" data-tf-slider="NV2uL3oh" data-tf-position="right" data-tf-opacity="100"
                             data-tf-iframe-props="title=Contactez notre équipe" data-tf-transitive-search-params data-tf-medium="snippet">Contactez notre équipe</a>
                         </div>
                     </div>

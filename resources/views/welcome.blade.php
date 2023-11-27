@@ -18,7 +18,7 @@
                             concentrés sur vos priorités.
                         </p>
                         <div class="banner-4-btn mb-30">
-                            <a class="blue-btn" href="javascript();" data-tf-slider="IpSOS5yU" data-tf-position="right" data-tf-opacity="100"
+                            <a class="blue-btn" href="javascript();" data-tf-slider="NV2uL3oh" data-tf-position="right" data-tf-opacity="100"
                             data-tf-iframe-props="title=Contactez notre équipe" data-tf-transitive-search-params data-tf-medium="snippet">Contactez notre équipe</a>
                         </div>
                     </div>
@@ -600,7 +600,11 @@
     </div>
     <div class="container">
         <div class="row tpcase-active">
-            @foreach (\App\Tools\Website::studycases() as $item)
+            @php
+               $studycases = \App\Tools\Website::studycases()
+            @endphp
+            @if (!empty($$studycases))
+            @foreach ($studycases as $item)
             <div class="col-lg-6">
                 <div class="tpcase">
                     <div class="tpcase-thumb w-img">
@@ -616,6 +620,7 @@
                 </div>
             </div>
             @endforeach
+            @endif
         </div>
     </div>
 </section>
@@ -701,8 +706,10 @@
         <div class="row justify-content-center">
             <div class="col-lg-6">
                 <div class="tpcta-wrapper text-center">
+                    {{--
                     <a class="tpcta-btn mr-5" href="tel:{{ env('CONTACT_PHONE') }}">{{ env('CONTACT_PHONE') }}</a>
-                    <a class="green-btn" href="javascript();" data-tf-slider="IpSOS5yU" data-tf-position="right" data-tf-opacity="100"
+                        --}}
+                    <a class="green-btn" href="javascript();" data-tf-slider="NV2uL3oh" data-tf-position="right" data-tf-opacity="100"
                     data-tf-iframe-props="title=Contactez notre équipe" data-tf-transitive-search-params data-tf-medium="snippet">Contactez notre équipe</a>
                 </div>
             </div>

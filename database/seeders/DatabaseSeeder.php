@@ -18,8 +18,7 @@ class DatabaseSeeder extends Seeder
             SectorSeeder::class,
             ClientSeeder::class,
             SettingSeeder::class,
-            TestimonialSeeder::class,
-            StudyCaseSeeder::class
+            HelpdeskSeeder::class
         ]);
     }
 }

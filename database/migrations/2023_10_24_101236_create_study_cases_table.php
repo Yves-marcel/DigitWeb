@@ -13,8 +13,8 @@ return new class extends Migration
     {
         Schema::create('study_cases', function (Blueprint $table) {
             $table->uuid('id')->primary();
-            $table->foreignUuid('product_id')->constrained();
-            $table->foreignUuid('sector_id')->constrained();
+            $table->foreignUuid('product_id')->constrained()->cascadeOnDelete();
+            $table->foreignUuid('sector_id')->constrained()->cascadeOnDelete();
             $table->string('slug')->unique();
             $table->string('name');
             $table->string('cover');
