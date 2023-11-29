@@ -58,7 +58,7 @@
                                                  </a>
                                               </li>
                                               <li>
-                                                 <a href="#">
+                                                 <a href="{{ asset('documents/guide-back-office-marchand_FR_V2.6.pdf') }}" download>
                                                     Guide utilisateur
                                                  </a>
                                               </li>
