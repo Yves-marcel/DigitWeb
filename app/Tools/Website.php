@@ -3,6 +3,7 @@
 namespace App\Tools;
 
 use App\Models\Client;
+use App\Models\Setting;
 use App\Models\StudyCase;
 use App\Models\Testimonial;
 use Illuminate\Support\Facades\Cache;
@@ -25,5 +26,16 @@ class Website
         return Cache::remember('studycases', now()->addWeek(), function () {
             return StudyCase::where('status', 'published')->orderBy('created_at', 'DESC')->limit(10)->get();
         });
+    }
+
+    public static function settings() {
+        return Cache::remember('settings', now()->addWeek(), function () {
+            return Setting::all()->toArray();
+        });
+    }
+
+    public static function getSetting($key, $settings){
+        $i = array_search($key, array_column($settings, 'key'));
+        return ($i !== false ? $settings[$i]['value'] : null);
     }
 }

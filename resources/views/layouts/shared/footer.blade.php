@@ -73,11 +73,8 @@
                    <div class="footer-widget footer-widget-2 footer-2-col-4 mb-40">
                       <h4 class="footer-widget-title mb-20">Contactez notre équipe</h4>
                       <div class="tpcontact-info-links">
-                         {{--<a href="tel:{{ env('CONTACT_PHONE') }}">
-                            <i><img src="img/icon/phone-icon.png" alt=""></i> {{ env('CONTACT_PHONE') }}
-                         </a>--}}
-                         <a href="#">
-                            <i><img src="img/icon/massage-icon.png" alt=""></i> {{ env('CONTACT_EMAIL') }}
+                         <a href="mailto:{{ \App\Tools\Website::getSetting('sales_email', $settings) }}">
+                            <i><img src="img/icon/massage-icon.png" alt=""></i> {{ \App\Tools\Website::getSetting('sales_email', $settings) }}
                          </a>
                          <a href="#">
                             <i><img src="img/icon/location-icon.png" alt=""></i>

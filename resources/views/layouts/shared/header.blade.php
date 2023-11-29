@@ -183,8 +183,7 @@
                     <a href="#" class="tp-btn w-100">Ouvrir un compte</a>
                 </div>
               <div class="offcanvas__contact mb-40">
-                 <p class="offcanvas__contact-call"><a href="tel:{{ env('CONTACT_PHONE') }}">{{ env('CONTACT_PHONE') }}</a></p>
-                 <p class="offcanvas__contact-mail"><a href="mailto:{{ env('CONTACT_EMAIL') }}">{{ env('CONTACT_EMAIL') }}</a></p>
+                 <p class="offcanvas__contact-mail"><a href="mailto:{{ \App\Tools\Website::getSetting('sales_email', $settings) }}">{{ \App\Tools\Website::getSetting('sales_email', $settings) }}</a></p>
               </div>
               <div class="offcanvas__social">
                  <a href="https://www.facebook.com/paymetrust"><i class="fab fa-facebook-f"></i></a>

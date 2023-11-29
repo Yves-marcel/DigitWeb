@@ -28,7 +28,7 @@ class HelpdeskQuestionResource extends Resource
                 Forms\Components\TextInput::make('title')
                     ->required()
                     ->maxLength(255),
-                Forms\Components\Textarea::make('answer')
+                Forms\Components\RichEditor::make('answer')
                     ->required()
                     ->columnSpanFull(),
                 Forms\Components\TextInput::make('views')
