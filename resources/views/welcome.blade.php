@@ -37,7 +37,7 @@
                                 <div class="barnd-5 tpbrand-active-5">
                                     @foreach (\App\Tools\Website::partners() as $partner)
                                     <a class="brand-5-item pe-5" href="{{ $partner['website'] }}" target="_blank">
-                                        <img width="130" src="{{ $partner['logo'] }}" alt="{{ $partner['name'] }}">
+                                        <img width="130" src="{{ str_contains($partner['logo'], 'http') ? $partner['logo'] : asset('/storage/'. $partner['logo']) }}" alt="{{ $partner['name'] }}">
                                     </a>
                                     @endforeach
                                 </div>
@@ -601,14 +601,14 @@
     <div class="container">
         <div class="row tpcase-active">
             @php
-               $studycases = \App\Tools\Website::studycases()
+               $studycases = \App\Tools\Website::studycases();
             @endphp
-            @if (!empty($$studycases))
+            @if (!empty($studycases))
             @foreach ($studycases as $item)
             <div class="col-lg-6">
                 <div class="tpcase">
                     <div class="tpcase-thumb w-img">
-                        <img src="{{ $item->cover }}" alt="{{ $item->name }}">
+                        <img src="{{ str_contains($item->cover, 'http') ? $item->cover : asset('/storage/'. $item->cover) }}" alt="{{ $item->name }}">
                     </div>
                     <div class="tpcase-content">
                         <div class="tpcase-tag mb-15">

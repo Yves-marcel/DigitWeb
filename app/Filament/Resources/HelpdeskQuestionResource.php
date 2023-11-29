@@ -23,23 +23,21 @@ class HelpdeskQuestionResource extends Resource
     {
         return $form
             ->schema([
-                Forms\Components\TextInput::make('category_id')
+                Forms\Components\Select::make('category_id')
+                    ->label('Catégorie')
+                    ->relationship('category', 'name')
                     ->required(),
-                Forms\Components\TextInput::make('title')
+                Forms\Components\TextInput::make('title')->label('Titre')
                     ->required()
                     ->maxLength(255),
-                Forms\Components\RichEditor::make('answer')
+                Forms\Components\RichEditor::make('answer')->label('Contenu')
                     ->required()
                     ->columnSpanFull(),
-                Forms\Components\TextInput::make('views')
+                Forms\Components\TextInput::make('order')->label('Ordre')
                     ->required()
                     ->numeric()
                     ->default(0),
-                Forms\Components\TextInput::make('order')
-                    ->required()
-                    ->numeric()
-                    ->default(0),
-                Forms\Components\Toggle::make('status')
+                Forms\Components\Toggle::make('status')->label('Statut')
                     ->required(),
             ]);
     }
@@ -48,16 +46,16 @@ class HelpdeskQuestionResource extends Resource
     {
         return $table
             ->columns([
-                Tables\Columns\TextColumn::make('category_id'),
-                Tables\Columns\TextColumn::make('title')
+                Tables\Columns\TextColumn::make('category.name')->label('Catégorie')->searchable(),
+                Tables\Columns\TextColumn::make('title')->label('Titre')
                     ->searchable(),
-                Tables\Columns\TextColumn::make('views')
+                Tables\Columns\TextColumn::make('views')->label('Vues')
                     ->numeric()
                     ->sortable(),
-                Tables\Columns\TextColumn::make('order')
+                Tables\Columns\TextColumn::make('order')->label('Ordre')
                     ->numeric()
                     ->sortable()->toggleable(isToggledHiddenByDefault: true),
-                Tables\Columns\IconColumn::make('status')
+                Tables\Columns\IconColumn::make('status')->label('Statut')
                     ->boolean(),
                 Tables\Columns\TextColumn::make('deleted_at')
                     ->dateTime()

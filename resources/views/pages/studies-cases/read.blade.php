@@ -35,7 +35,7 @@
                        </li>
                     </ul>
                     <div class="portfolio-details-thumb text-center">
-                       <img src="{{ $item->cover }}" alt="{{ $item->name }}">
+                       <img src="{{ str_contains($item->cover, 'http') ? $item->cover : asset('/storage/'. $item->cover) }}" alt="{{ $item->name }}">
                     </div>
                     <div class="portfolio-details-content pt-65 pl-100 pr-100">
                        {!! $item->content !!}
@@ -51,15 +51,11 @@
               </div>
            </div>
            <div class="row">
-              <div class="col-lg-4 col-md-6">
-                 @include('pages.studies-cases.components.item')
-              </div>
-              <div class="col-lg-4 col-md-6">
-                @include('pages.studies-cases.components.item')
-              </div>
-              <div class="col-lg-4 col-md-6">
-                @include('pages.studies-cases.components.item')
-              </div>
+            @foreach ($similars as $item)
+            <div class="col-lg-4 col-md-6">
+                @include('pages.studies-cases.components.item', ['item' => $item])
+             </div>
+            @endforeach
            </div>
         </div>
      </section>

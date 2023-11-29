@@ -25,6 +25,10 @@ class HelpdeskQuestion extends Model
         'status',
     ];
 
+    public function category(){
+        return $this->belongsTo(HelpdeskCategory::class, 'category_id');
+    }
+
     public function getSimilar(){
         return HelpdeskQuestion::where('id', '!=', $this->id)->where('category_id', $this->category_id)->where('status', true)->orderBy('order', 'DESC')->limit(5)->get();
     }

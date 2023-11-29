@@ -23,24 +23,17 @@ class HelpdeskCategoryResource extends Resource
     {
         return $form
             ->schema([
-                Forms\Components\TextInput::make('slug')
-                    ->required()
-                    ->maxLength(255),
-                Forms\Components\TextInput::make('name')
+                Forms\Components\TextInput::make('name')->label('Titre')
                     ->required()
                     ->maxLength(255),
                 Forms\Components\TextInput::make('description')
                     ->required()
                     ->maxLength(255),
-                Forms\Components\TextInput::make('views')
+                Forms\Components\TextInput::make('order')->label('Ordre')
                     ->required()
                     ->numeric()
                     ->default(0),
-                Forms\Components\TextInput::make('order')
-                    ->required()
-                    ->numeric()
-                    ->default(0),
-                Forms\Components\Toggle::make('status')
+                Forms\Components\Toggle::make('status')->label('Statut')
                     ->required(),
             ]);
     }
@@ -49,7 +42,7 @@ class HelpdeskCategoryResource extends Resource
     {
         return $table
             ->columns([
-                Tables\Columns\TextColumn::make('name')
+                Tables\Columns\TextColumn::make('name')->label('Titre')
                     ->searchable(),
                 Tables\Columns\TextColumn::make('description')
                     ->searchable(),
@@ -60,7 +53,7 @@ class HelpdeskCategoryResource extends Resource
                     ->numeric()
                     ->sortable()
                     ->toggleable(isToggledHiddenByDefault: true),
-                Tables\Columns\IconColumn::make('status')
+                Tables\Columns\IconColumn::make('status')->label('Statut')
                     ->boolean(),
                 Tables\Columns\TextColumn::make('deleted_at')
                     ->dateTime()
