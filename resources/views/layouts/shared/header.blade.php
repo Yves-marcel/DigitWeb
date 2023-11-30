@@ -53,7 +53,7 @@
                                         <div class="tp-menu-banner">
                                            <ul>
                                               <li>
-                                                 <a href="{{ asset('documents/guide-back-office-marchand_FR_V2.6.pdf') }}" download>
+                                                 <a href="{{ asset('documents/guide-back-office-marchand_FR_V2.6.pdf') }}" class="guide-download" download>
                                                     Guide utilisateur
                                                  </a>
                                               </li>

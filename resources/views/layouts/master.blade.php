@@ -71,6 +71,21 @@
    @include('layouts.shared.scripts')
    @stack('scripts')
 
+   <script>
+    $( ".guide-download" ).on( "click", function() {
+        Swal.fire({
+        title: 'Téléchargement du guide',
+        text: 'Votre téléchargement est en cours',
+        icon: 'success',
+        toast: true,
+        position: "top-end",
+        showConfirmButton: false,
+        timer: 3000,
+        timerProgressBar: true,
+        })
+    } );
+   </script>
+
 </body>
 
 </html>

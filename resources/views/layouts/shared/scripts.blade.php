@@ -17,4 +17,5 @@
 <script src="{{ asset('js/ajax-form.js') }}"></script>
 <script src="{{ asset('js/main.js') }}"></script>
 <script src="//embed.typeform.com/next/embed.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 <script src="{{ asset('js/core.js') }}"></script>
