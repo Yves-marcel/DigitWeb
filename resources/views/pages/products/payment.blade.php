@@ -66,7 +66,7 @@
     <div class="container">
         <div class="row justify-content-center">
             <div class="col-md-8 text-center text-white">
-                <h2 class="fs-1 fw-bold text-dark">Pourquoi choisir la solution de paiement de marchand de Paymetrust ?</h2>
+                <h2 class="fs-1 fw-bold text-dark">Pourquoi choisir la solution de paiement marchand de Paymetrust ?</h2>
                 <p class="py-3 text-secondary">Avec Paymetrust Paiement marchand vous pouvez encaisser de manière simple et sécurisé</p>
             </div>
         </div>

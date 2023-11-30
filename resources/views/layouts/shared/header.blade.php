@@ -53,11 +53,6 @@
                                         <div class="tp-menu-banner">
                                            <ul>
                                               <li>
-                                                 <a href="https://help.paymetrust.net/">
-                                                    Support client
-                                                 </a>
-                                              </li>
-                                              <li>
                                                  <a href="{{ asset('documents/guide-back-office-marchand_FR_V2.6.pdf') }}" download>
                                                     Guide utilisateur
                                                  </a>

@@ -46,8 +46,7 @@
                          <ul>
                             <li><a href="{{ route('pricing') }}">Tarifs</a></li>
                             <li><a target="_blank" href="https://documenter.getpostman.com/view/16390052/Tzedg4ca">Développeurs</a></li>
-                            <li><a href="https://help.paymetrust.net/">Support client</a></li>
-                            <li><a href="#">Guide d'utilisation</a></li>
+                            <li><a href="{{ asset('documents/guide-back-office-marchand_FR_V2.6.pdf') }}" download>Guide d'utilisation</a></li>
                             <li><a href="{{ route('studies-cases') }}">Étude de cas</a></li>
                             <li><a href="{{ route('ressources') }}">Ressources graphiques</a></li>
                          </ul>
