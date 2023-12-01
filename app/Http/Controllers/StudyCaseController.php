@@ -20,6 +20,7 @@ class StudyCaseController extends Controller
     public function read($slug){
         try {
             $item = StudyCase::where('slug', $slug)->where('status', 'published')->first();
+            dd($item);
             $similars = StudyCase::where('slug', '!=', $slug)->where('status', 'published')->orderBy('created_at', 'DESC')->limit(3)->get();
             return view('pages.studies-cases.read', compact('item', 'similars'));
         } catch (\Throwable $th) {
