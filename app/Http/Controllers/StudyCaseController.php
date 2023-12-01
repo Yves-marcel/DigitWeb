@@ -11,7 +11,7 @@ class StudyCaseController extends Controller
 {
     public function browse(){
         $products = Product::orderBy('name', 'ASC')->get();
-        $items = Cache::remember('studycases_all$', now()->addWeek(), function () {
+        $items = Cache::remember('studycases_all', now()->addWeek(), function () {
             return StudyCase::where('status', 'published')->orderBy('created_at', 'DESC')->get();
         });
         return view('pages.studies-cases.index', compact('items', 'products'));

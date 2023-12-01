@@ -10,7 +10,9 @@
         </div>
      </div>
      <!-- breadcrumb-services-area-end -->
-
+     @php
+         dd($item);
+     @endphp
      <!-- portfolio-details-area-start -->
      <section class="portfolio-area-start pb-70">
         <div class="container">
