@@ -57,6 +57,7 @@ class StudyCaseResource extends Resource
         return $table
             ->columns([
                 Tables\Columns\TextColumn::make('id')->toggleable(isToggledHiddenByDefault: true),
+                Tables\Columns\TextColumn::make('slug')->toggleable(isToggledHiddenByDefault: true),
                 Tables\Columns\TextColumn::make('product.name')->label('Produit')->searchable(),
                 Tables\Columns\TextColumn::make('sector.name')->label('Secteur')->searchable(),
                 Tables\Columns\TextColumn::make('name')
