@@ -23,9 +23,7 @@ class Website
     }
 
     public static function studycases() {
-        return Cache::remember('studycases', now()->addWeek(), function () {
-            return StudyCase::where('status', 'published')->orderBy('created_at', 'DESC')->limit(10)->get();
-        });
+        return StudyCase::where('status', 'published')->orderBy('created_at', 'DESC')->limit(10)->get();
     }
 
     public static function settings() {
