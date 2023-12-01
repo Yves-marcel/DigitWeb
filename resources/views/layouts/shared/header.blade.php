@@ -6,7 +6,7 @@
                 <div class="col-xl-2 col-lg-6 col-sm-4 col-6">
                    <div class="tplogo__area">
                       <a href="{{ route('/') }}">
-                         <img src="{{ env('APP_DEBUG') ? 'https://paymetrust.net/images/brand/logo.png' : asset('brand/logo.svg') }}" width="190" alt="Logo">
+                         <img src="{{ asset('brand/logo.png') }}" width="190" alt="Logo">
                       </a>
                    </div>
                 </div>
