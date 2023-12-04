@@ -25,11 +25,9 @@ class AdminPanelProvider extends PanelProvider
         return $panel
             ->default()
             ->id('admin')
-            ->path('admin')
+            ->path('Qx2o-P8rJp_Lq0-Vz3h-Kw5yZ-bah')
             ->login()
-            ->colors([
-                'primary' => '#377dff',
-            ])
+            ->colors(['primary' => '#377dff',])
             ->discoverResources(in: app_path('Filament/Resources'), for: 'App\\Filament\\Resources')
             ->discoverPages(in: app_path('Filament/Pages'), for: 'App\\Filament\\Pages')
             ->pages([
