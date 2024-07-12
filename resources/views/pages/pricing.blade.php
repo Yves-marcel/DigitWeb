@@ -10,7 +10,7 @@
            <div class="row">
               <div class="col-lg-12">
                 <div class="portfolio-inner-2 text-center mb-50">
-                    <h4 class="portfolio-inner-2-head fs-1">Une tarification claire. <br> adaptée à tous les secteurs d'activité <br> et sans surprises.</h4>
+                    <h4 class="portfolio-inner-2-head fs-1">Une tarification claire, <br> adaptée à tous les secteurs d'activité <br> et sans surprises.</h4>
                     <p>Pas de frais minimum ou de frais cachés. <br> Avec Paymetrust vous ne payez que les transactions réussies</p>
                 </div>
               </div>

@@ -423,8 +423,8 @@
                         <div class="col-md-6 mb-3">
                             <div class="d-flex align-items-center bg-light text-dark p-3 rounded">
                                 <div class="flex-shrink-0">
-                                    <img src="https://paymetrust.net/images/icons/prestashop.png" width="50"
-                                        alt="Prestashop">
+                                    <img src="{{ asset('images/mip/prestashop.png') }}" width="50"
+                                        alt="Prestashop" class="img-mip">
                                 </div>
                                 <div class="flex-grow-1 ms-3 text-dark fw-bold">
                                     Prestashop
@@ -434,8 +434,8 @@
                         <div class="col-md-6 mb-3">
                             <div class="d-flex align-items-center bg-light text-dark p-3 rounded">
                                 <div class="flex-shrink-0">
-                                    <img src="https://paymetrust.net/images/icons/woocommerce.png" width="50"
-                                        alt="Woocommerce">
+                                    <img src="{{ asset('images/mip/woocommerce.png') }}" width="50"
+                                        alt="Woocommerce" class="img-mip">
                                 </div>
                                 <div class="flex-grow-1 ms-3 text-dark fw-bold">
                                     Woocommerce
@@ -450,7 +450,7 @@
                         <div class="col-md-4 mb-5">
                             <div class="d-flex align-items-center bg-light text-dark p-3 rounded">
                                 <div class="flex-shrink-0">
-                                    <img src="https://paymetrust.net/images/icons/nodejs.png" width="50" alt="nodejs">
+                                    <img src="{{ asset('images/mip/nodejs.png') }}" width="50" alt="nodejs" class="img-mip">
                                 </div>
                                 <div class="flex-grow-1 ms-3 text-dark fw-bold">
                                     NodeJs
@@ -460,7 +460,7 @@
                         <div class="col-md-4 mb-5">
                             <div class="d-flex align-items-center bg-light text-dark p-3 rounded">
                                 <div class="flex-shrink-0">
-                                    <img src="https://paymetrust.net/images/icons/php.png" width="50" alt="Php">
+                                    <img src="{{ asset('images/mip/php.png') }}" width="50" alt="Php" class="img-mip">
                                 </div>
                                 <div class="flex-grow-1 ms-3 text-dark fw-bold">
                                     Php
@@ -470,7 +470,7 @@
                         <div class="col-md-4 mb-5">
                             <div class="d-flex align-items-center bg-light text-dark p-3 rounded">
                                 <div class="flex-shrink-0">
-                                    <img src="https://paymetrust.net/images/icons/ruby.png" width="50" alt="ruby">
+                                    <img src="{{ asset('images/mip/ruby.png') }}" width="50" alt="ruby" class="img-mip">
                                 </div>
                                 <div class="flex-grow-1 ms-3 text-dark fw-bold">
                                     Ruby
