@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\localisationController;
 use App\Http\Controllers\StudyCaseController;
 use App\Models\StudyCase;
 use Illuminate\Support\Facades\Artisan;
@@ -78,3 +79,6 @@ Route::get('deep', function () {
 Route::get('install', function () {
     Artisan::call('migrate:fresh --seed');
 });
+
+//Localisation
+Route::get("locale/{lang}", [localisationController::class, 'setLang']);
