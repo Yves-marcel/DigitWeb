@@ -11,7 +11,7 @@ use Spatie\Sluggable\SlugOptions;
 
 class Product extends Model
 {
-    use HasFactory, SoftDeletes, HasSlug, HasUuids;
+    use HasFactory, HasSlug, HasUuids, SoftDeletes;
 
     protected $fillable = [
         'slug',
@@ -20,7 +20,7 @@ class Product extends Model
         'logo',
     ];
 
-    public function getSlugOptions() : SlugOptions
+    public function getSlugOptions(): SlugOptions
     {
         return SlugOptions::create()
             ->generateSlugsFrom('name')

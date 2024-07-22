@@ -18,7 +18,7 @@ class DatabaseSeeder extends Seeder
             SectorSeeder::class,
             ClientSeeder::class,
             SettingSeeder::class,
-            HelpdeskSeeder::class
+            HelpdeskSeeder::class,
         ]);
     }
 }

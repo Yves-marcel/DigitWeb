@@ -1,9 +1,8 @@
 <?php
 
+use App\Http\Controllers\ContactController;
 use App\Http\Controllers\localisationController;
 use App\Http\Controllers\StudyCaseController;
-use App\Http\Controllers\ContactController;
-use App\Models\StudyCase;
 use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\Route;
 
@@ -28,7 +27,6 @@ Route::get('contact', function () {
 
 Route::get('studies-cases', [StudyCaseController::class, 'browse'])->name('studies-cases');
 Route::get('studies-cases/{slug}', [StudyCaseController::class, 'read'])->name('studies-cases.read');
-
 
 Route::get('ressources-graphique', function () {
     return view('pages.ressources');
@@ -69,11 +67,10 @@ Route::prefix('terms')->group(function () {
         return view('pages.terms.cookies');
     })->name('terms.cookies');
 });
-Route::get('contactez-nous', function(){
+Route::get('contactez-nous', function () {
     return view(('pages/contact'));
 
 })->name('contact');
-
 
 Route::get('deep', function () {
     Artisan::call('optimize:clear');
@@ -86,10 +83,10 @@ Route::get('install', function () {
 });
 
 //Localisation
-Route::get("/locale/{lang}", [localisationController::class, 'setLang'])->name('setLang');
+Route::get('/locale/{lang}', [localisationController::class, 'setLang'])->name('setLang');
 //Envoie de Mai
 Route::get('contact', [ContactController::class, 'showForm'])->name('contact.form');
 Route::post('contact', [ContactController::class, 'sendEmail'])->name('contact.send');
-Route::get('sendmail',function(){
+Route::get('sendmail', function () {
     return view('emails.contacts');
 });

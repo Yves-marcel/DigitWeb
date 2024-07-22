@@ -1,5 +1,6 @@
 <?php
-return[
+
+return [
     'solutions' => 'Suluhu zetu',
     'paiement_marchand' => 'Merchant payment',
     'transfert_marchand' => 'Merchant payments',
@@ -15,7 +16,7 @@ return[
     'decouvrez_cmt_' => 'Find out how paymetrust can improve your business',
     'en_savoir_plus' => 'Read more',
     'connexion' => 'Connection',
-   
+
     'français' => 'French',
     'english' => 'English',
     'swahili' => 'Swahli',

@@ -3,7 +3,6 @@
 namespace App\Filament\Resources;
 
 use App\Filament\Resources\ClientResource\Pages;
-use App\Filament\Resources\ClientResource\RelationManagers;
 use App\Models\Client;
 use Filament\Forms;
 use Filament\Forms\Components\FileUpload;
@@ -26,12 +25,12 @@ class ClientResource extends Resource
         return $form
             ->schema([
                 Forms\Components\TextInput::make('name')
-                ->label('Nom')
+                    ->label('Nom')
                     ->required()
                     ->maxLength(255),
                 FileUpload::make('logo')->required(),
                 Forms\Components\TextInput::make('website')
-                ->label('Site internet')
+                    ->label('Site internet')
                     ->required()
                     ->maxLength(255),
                 Forms\Components\Toggle::make('status')
@@ -44,7 +43,7 @@ class ClientResource extends Resource
         return $table
             ->columns([
                 Tables\Columns\TextColumn::make('id')
-                ->toggleable(isToggledHiddenByDefault: true),
+                    ->toggleable(isToggledHiddenByDefault: true),
                 Tables\Columns\TextColumn::make('name')
                     ->label('Nom')
                     ->searchable(),

@@ -20,7 +20,8 @@ class Testimonial extends Model
         'status',
     ];
 
-    public function product(): BelongsTo {
+    public function product(): BelongsTo
+    {
         return $this->belongsTo(Product::class);
     }
 }
