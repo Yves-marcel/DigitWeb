@@ -68,8 +68,7 @@
                                                 </a>
                                              </li>
                                              <li>
-                                                <a href="javascript();" data-tf-slider="NV2uL3oh" data-tf-position="right" data-tf-opacity="100"
-                                                data-tf-iframe-props="title=Contactez notre équipe" data-tf-transitive-search-params data-tf-medium="snippet">
+                                                <a href="{{route('contact')}}">
                                                  @lang('property.contact')
                                                 </a>
                                              </li>
@@ -108,15 +107,13 @@
                             <div class="tpheader-btn-5 d-none d-md-block ms-2">
                                 <a class="bg-white text-primary" href="https://dashboard.paymetrust.net/login">@lang('property.conect')</a>
                             </div>
-                           <div class="tpheader-btn-5 d-none d-md-block ms-2">
-                                <a class="fs-6 cursor-pointer" href="javascript();" data-tf-slider="NV2uL3oh" data-tf-position="right" data-tf-opacity="100"
-                                data-tf-iframe-props="title=Contactez notre équipe" data-tf-transitive-search-params data-tf-medium="snippet">@lang('property.contact')</a>
-                            </div>
-                           <div class="offcanvas-btn d-xl-none ml-20">
-                              <button class="offcanvas-open-btn"><i class="fa-solid fa-bars"></i></button>
+                           <div class="offcanvas-btn d-xl-none ml-20 ">
+                              <button  class="offcanvas-open-btn"><i class="fa-solid fa-bars"></i></button>
                            </div>
                         </div>
-                        
+                        <a href="{{route('contact')}}">
+                        <button type="button" class="light-blue-btn mr-20">@lang('property.contact')</button>
+                        </a>
                          <div id="lang" class="dropdown">
                            
                            <button id="languageDropdown" class="btn btn-light dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
@@ -129,8 +126,8 @@
                               </svg>
                            </button>
                            <ul class="dropdown-menu">
-                             <li><a class="dropdown-item" href="locale/fr">@lang('property.français')</a></li>
-                             <li><a class="dropdown-item" href="locale/en">@lang('property.english')</a></li>
+                             <li><a class="dropdown-item" href="{{route('setLang', ['lang'=>'fr'])}}"> 🇫🇷 @lang('property.français')</a></li>
+                             <li><a class="dropdown-item" href="{{route('setLang', ['lang'=>'en'])}}">🇺🇸 @lang('property.english')</a></li>
                            </ul>
                          </div>
                      </div>

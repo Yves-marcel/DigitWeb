@@ -13,11 +13,16 @@
                             @lang('property.boost') <br>@lang('property.solu') <br>@lang('property.p_ligne')
                         </h4>
                         <p class="pt-5 fs-6">
-                            @lang('property.tans_enc')
+                                @lang('property.tans_enc')
                         </p>
-                        <div class="banner-4-btn mb-30">
+                        {{-- <div class="banner-4-btn mb-30">
                             <a class="blue-btn" href="javascript();" data-tf-slider="NV2uL3oh" data-tf-position="right" data-tf-opacity="100"
-                            data-tf-iframe-props="title=Contactez notre équipe" data-tf-transitive-search-params data-tf-medium="snippet">Contactez notre équipe</a>
+                            data-tf-iframe-props="title=Contactez notre équipe" data-tf-transitive-search-params data-tf-medium="snippet">@lang('property.cne')</a>
+                        </div> --}}
+                        <div>
+                            <a href="{{route('contact')}}">
+                                <button  type="button" class="light-blue-btn mr-20">@lang('property.contact')</button>
+                                </a> 
                         </div>
                     </div>
                 </div>
@@ -160,7 +165,7 @@
                             <span data-purecounter-duration="1" data-purecounter-end="200" class="purecounter"></span>
                             M+
                         </h3>
-                        <p><span> @lang('property.regl')</span> @lang('property.effec')effectués</p>
+                        <p><span> @lang('property.regl')</span> @lang('property.effec')</p>
                     </div>
                 </div>
             </div>
@@ -704,8 +709,10 @@
         <div class="row justify-content-center">
             <div class="col-lg-6">
                 <div class="tpcta-wrapper text-center">
-                    <a class="green-btn" href="javascript();" data-tf-slider="NV2uL3oh" data-tf-position="right" data-tf-opacity="100"
-                    data-tf-iframe-props="title=Contactez notre équipe" data-tf-transitive-search-params data-tf-medium="snippet">@lang('property.cne')</a>
+                    <a class="light-blue-btn mr-20" href="{{route('contact')}}"
+                    data-tf-position="right" data-tf-opacity="100"
+                    data-tf-iframe-props="title=Contactez notre équipe" data-tf-transitive-search-params
+                    data-tf-medium="snippet">@lang('property.cne')</a> 
                 </div>
             </div>
         </div>

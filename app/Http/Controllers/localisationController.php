@@ -21,7 +21,7 @@ class LocalisationController extends Controller
     public function setLang($lang)
     {
         // Valider la langue
-        if (in_array($lang, ['en', 'fr', 'sw'])) {
+        if (in_array($lang, ['en', 'fr'])) {
             // Définir la langue dans la session
             Session::put('locale', $lang);
             App::setLocale($lang);

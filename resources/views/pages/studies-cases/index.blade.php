@@ -10,8 +10,8 @@
            <div class="row">
               <div class="col-lg-12">
                  <div class="portfolio-inner-2 text-center mb-50">
-                    <h4 class="portfolio-inner-2-head">Étude de cas</h4>
-                    <p>Explorez des études de cas illustrant une utilisation optimale de nos solutions.</p>
+                    <h4 class="portfolio-inner-2-head">@lang('property.etude_cas')</h4>
+                    <p>@lang('property.explo_etud')</p>
                  </div>
               </div>
            </div>
