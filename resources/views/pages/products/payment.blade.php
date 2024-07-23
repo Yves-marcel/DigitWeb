@@ -11,14 +11,12 @@
             <div class="row justify-content-center align-items-center">
                 <div class="col-xl-7 col-lg-6 order-2 order-lg-1">
                     <div class="banner-5-content p-relative">
-                        <h4 class="banner-4-title">Collectez vos paiements en ligne en toute simplicité.</h4>
-                        <p>Boostez vos revenus en simplifiant la collecte de paiements en ligne auprès de vos clients
-                            pour votre entreprise.</p>
-                        <div class="banner-5-btn">
-                            <a class="light-blue-btn mr-20" href="javascript();" data-tf-slider="NV2uL3oh"
-                                data-tf-position="right" data-tf-opacity="100"
-                                data-tf-iframe-props="title=Contactez notre équipe" data-tf-transitive-search-params
-                                data-tf-medium="snippet">Contactez notre équipe</a>
+                        <h4 class="banner-4-title">@lang('property.col_pay')</h4>
+                        <p>@lang('property.boost_simp')</p>
+                        <div>
+                            <a href="{{route('contact')}}">
+                                <button  type="button" class="light-blue-btn mr-20">@lang('property.contact')</button>
+                                </a>                                
                         </div>
                     </div>
                 </div>
@@ -37,24 +35,24 @@
             <div class="col-lg-4 col-md-6">
                 <div class="services-item-4 text-center">
                     <div class="services-content-4">
-                        <h5 class="title text-white">Un seul contrat.</h5>
-                        <p class="text-white">Un seul contrat pour accéder à tous les services de Paymetrust</p>
+                        <h5 class="title text-white">@lang('property.contr')</h5>
+                        <p class="text-white">@lang('property.simpl_contr')</p>
                     </div>
                 </div>
             </div>
             <div class="col-lg-4 col-md-6">
                 <div class="services-item-4 text-center">
                     <div class="services-content-4">
-                        <h5 class="title text-white">Une intégration.</h5>
-                        <p class="text-white">Une seule intégration pour accéder à tous les moyens de paiement.</p>
+                        <h5 class="title text-white">@lang('property.intgr')</h5>
+                        <p class="text-white">@lang('property.int_moy')</p>
                     </div>
                 </div>
             </div>
             <div class="col-lg-4 col-md-6">
                 <div class="services-item-4 text-center">
                     <div class="services-content-4">
-                        <h5 class="title text-white">Moyens de paiement populaires. </h5>
-                        <p class="text-white">Pour une meilleure accessibilité et <br> expérience client.</p>
+                        <h5 class="title text-white">@lang('property.moy_po') </h5>
+                        <p class="text-white">@lang('property.meil_ac') <br> @lang('property.ex_cli')</p>
                     </div>
                 </div>
             </div>
@@ -66,36 +64,31 @@
     <div class="container">
         <div class="row justify-content-center">
             <div class="col-md-8 text-center text-white">
-                <h2 class="fs-1 fw-bold text-dark">Pourquoi choisir la solution de paiement marchand de Paymetrust ?</h2>
-                <p class="py-3 text-secondary">Avec Paymetrust Paiement marchand vous pouvez encaisser de manière simple et sécurisé</p>
+                <h2 class="fs-1 fw-bold text-dark">@lang('property.pkoi_solu')</h2>
+                <p class="py-3 text-secondary">@lang('property.pay_encaisser')</p>
             </div>
         </div>
         <div class="row py-4">
             <div class="col text-center">
                 <a href="#" class="py-2 text-decoration-none">
                     <img src="{{ asset('images/icons/fast.png') }}" width="120" alt="Intégration rapide.">
-                    <h6 class="mb-0 fw-bold text-secondary pt-3">Intégration rapide. <span class="text-secondary fw-normal">
-                            Notre intégration low-code vous permet de gagner du temps, et de réduire les coûts associés
-                            à l'activation du paiement en ligne sur votre plateforme.</span></h6>
+                    <h6 class="mb-0 fw-bold text-secondary pt-3">@lang('property.int_ra') <span class="text-secondary fw-normal">
+                        @lang('property.int_low')</span></h6>
                 </a>
             </div>
             <div class="col text-center">
                 <a href="#" class="py-2 text-decoration-none">
                     <img src="{{ asset('images/icons/transparent.png') }}" width="120"
                         alt="Tarification simple et transparente">
-                    <h6 class="mb-0 fw-bold text-secondary pt-3">Tarification simple et transparente <span
-                            class="text-secondary fw-normal"> Aucun frais cachés d'intégration ni de maintenance.
-                            Paymetrust ne facture que des frais de transactions réussies, ce qui signifie que nous ne
-                            gagnons de l'argent que lorsque vous en gagnez et nous travaillons dur pour garantir le
-                            succès de chaque transaction.</span></h6>
+                    <h6 class="mb-0 fw-bold text-secondary pt-3">@lang('property.tari_sim_tr') <span
+                            class="text-secondary fw-normal">@lang('property.frai_inte')</span></h6>
                 </a>
             </div>
             <div class="col text-center">
                 <a href="#" class="py-2 text-decoration-none">
                     <img src="{{ asset('images/icons/conformite.png') }}" width="120" alt="Conformité parfaite.">
-                    <h6 class="mb-0 fw-bold text-secondary pt-3">Conformité parfaite. <span
-                            class="text-secondary fw-normal"> Notre solution est conforme PCI-DSS. Tous les enjeux
-                            réglementaires et de sécurité sont pris en charge et mis à jour régulièrement.</span></h6>
+                    <h6 class="mb-0 fw-bold text-secondary pt-3">@lang('property.con_par')<span
+                            class="text-secondary fw-normal"> @lang('property.solu_psd')</span></h6>
                 </a>
             </div>
         </div>
@@ -106,10 +99,8 @@
     <div class="container">
         <div class="row justify-content-center">
             <div class="col-md-6 text-center">
-                <h2 class="fs-1 fw-bold">Choisissez vos méthodes de paiement</h2>
-                <p class="py-3">Avec Paymetrust, développez votre entreprise partout où vous le souhaitez. Notre
-                    solution vous permet de vous étendre à l'international ou de vous concentrer sur un marché local, en
-                    intégrant tous les moyens de paiement les plus courants.</p>
+                <h2 class="fs-1 fw-bold">@lang('property.ch_meth')</h2>
+                <p class="py-3">@lang('property.pmt_dev')</p>
             </div>
         </div>
         <div class="row">
@@ -118,9 +109,9 @@
                     <div class="card-body">
                         <div class="d-flex">
                             <div class="flex-grow-1 me-3">
-                                <a href="#" class="nav-link text-primary fw-medium">Ouvrez vos frontières</a>
-                                <h4 class="fw-bold fs-3 mt-2">Carte de débit et de crédit</h4>
-                                <p>Acceptez des paiements par VISA / Mastercard partout dans le monde avec Paymetrust.</p>
+                                <a href="#" class="nav-link text-primary fw-medium">@lang('property.ovr_fr')</a>
+                                <h4 class="fw-bold fs-3 mt-2">@lang('property.carte_cre')</h4>
+                                <p>@lang('property.pay_visa')</p>
                             </div>
                             <div class="flex-shrink-0">
                                 <img src="{{ asset('images/credit_card.png') }}" width="70"
@@ -135,9 +126,9 @@
                     <div class="card-body">
                         <div class="d-flex">
                             <div class="flex-grow-1 me-3">
-                                <a href="#" class="nav-link text-primary fw-medium">Moyens de paiement local</a>
-                                <h4 class="fw-bold fs-3 mt-2">Mobile Money</h4>
-                                <p>Utilisez des moyens de paiement populaires pour une expérience locale.</p>
+                                <a href="#" class="nav-link text-primary fw-medium">@lang('property.moy_pay_lo')</a>
+                                <h4 class="fw-bold fs-3 mt-2">@lang('property.momo')y</h4>
+                                <p>@lang('property.uti_pay')</p>
                             </div>
                             <div class="flex-shrink-0">
                                 <img src="{{ asset('images/mobile_money.png') }}" width="70" alt="Mobile Money">
@@ -155,7 +146,7 @@
         <div class="row">
             <div class="col-lg-12">
                 <div class="tpsection__wrapper text-center mb-70">
-                    <h3 class="tpsection__title">Comment utilisez notre solution d'encaissement ?</h3>
+                    <h3 class="tpsection__title">@lang('property.cmt_uti')</h3>
                 </div>
             </div>
         </div>
@@ -168,7 +159,7 @@
                     <div class="tpprocess__item p-relative mb-40">
                         <div class="tpprocess__wrapper">
                             <span class="tpprocess__count mb-25">1</span>
-                            <h4 class="tpprocess__title">Créez votre compte marchand</h4>
+                            <h4 class="tpprocess__title">@lang('property.cvma')</h4>
                         </div>
                         <div class="tpprocess-shape-one d-none d-md-block">
                             <svg width="112" height="15" viewBox="0 0 112 15" fill="none"
@@ -183,7 +174,7 @@
                     <div class="tpprocess__item p-relative ml-30 mb-40">
                         <div class="tpprocess__wrapper tpprocess__two">
                             <span class="tpprocess__count mb-25">2</span>
-                            <h4 class="tpprocess__title">Effectuez votre vérification de conformité</h4>
+                            <h4 class="tpprocess__title">@lang('property.eff_vtr_conf')</h4>
                         </div>
                         <div class="tpprocess-shape-two d-none d-lg-block">
                             <svg width="112" height="15" viewBox="0 0 112 15" fill="none"
@@ -198,7 +189,7 @@
                     <div class="tpprocess__item p-relative ml-55 mb-40">
                         <div class="tpprocess__wrapper tpprocess__three">
                             <span class="tpprocess__count mb-25">3</span>
-                            <h4 class="tpprocess__title">Intégrez nos solutions en ligne</h4>
+                            <h4 class="tpprocess__title">@lang('property.int_solu')</h4>
                         </div>
                         <div class="tpprocess-shape-three d-none d-md-block">
                             <svg width="112" height="15" viewBox="0 0 112 15" fill="none"
@@ -213,7 +204,7 @@
                     <div class="tpprocess__item d-flex justify-content-end mb-40">
                         <div class="tpprocess__wrapper tpprocess__four">
                             <span class="tpprocess__count mb-25">4</span>
-                            <h4 class="tpprocess__title">Commencez à collecter des paiements en ligne</h4>
+                            <h4 class="tpprocess__title">@lang('property.cm_col_pay')</h4>
                         </div>
                     </div>
                 </div>
@@ -229,7 +220,7 @@
             <div class="col-lg-10">
                 <div class="tpsection-wrapper text-center pb-60">
                     <h2 class="tpsection-title-two fs-4 pt-30">
-                        Nous avons établi des partenariats avec les principaux fournisseurs de services de mobile money de la sous-région afin de garantir à vos clients une expérience exceptionnelle.
+                        @lang('property.part_prin')
                     </h2>
                 </div>
             </div>
@@ -318,7 +309,7 @@
                                     </svg>
                                 </i>
                             </div>
-                            <h2 class="tpsection-title tpsection-title-white mb-15">Nous croyons en votre succès</h2>
+                            <h2 class="tpsection-title tpsection-title-white mb-15">@lang('property.n_cry')</h2>
                         </div>
                     </div>
                 </div>
@@ -331,22 +322,21 @@
                 <div class="row justify-content-center">
                     <div class="col-lg-5">
                         <div class="tpfunfact-wrapper text-center mb-50">
-                            <span class="tpfunfact-title">Transactions</span>
+                            <span class="tpfunfact-title">@lang('property.trxio')</span>
                             <h5 class="tpfunfact-count mb-15">802 302</h5>
                             <div class="tpfunfact-tag">
-                                <span><i><img src="{{ asset('img/shape/funfact-icon-1.png') }}" alt=""></i>8 Pays</span>
+                                <span><i><img src="{{ asset('img/shape/funfact-icon-1.png') }}" alt=""></i>@lang('property.ht_p')</span>
                                 <span><i><img src="{{ asset('img/shape/funfact-icon-2.png') }}" alt=""></i>4
-                                    Devises</span>
+                                    @lang('property.devs')</span>
                             </div>
                         </div>
                     </div>
                     <div class="col-lg-5">
                         <div class="tpfunfact-wrapper text-center mb-50">
-                            <span class="tpfunfact-title">Montant des règlements</span>
-                            <h5 class="tpfunfact-count mb-15">3,<span>7 Milliards</span></h5>
+                            <span class="tpfunfact-title">@lang('property.mt_rgl')</span>
+                            <h5 class="tpfunfact-count mb-15">3,<span>@lang('property.mlds')</span></h5>
                             <div class="tpfunfact-tag">
-                                <span><i><img src="{{ asset('img/shape/funfact-icon-3.png') }}" alt=""></i>99% de taux
-                                    de succès</span>
+                                <span><i><img src="{{ asset('img/shape/funfact-icon-3.png') }}" alt=""></i>@lang('property.taux_suc')</span>
                             </div>
                         </div>
                     </div>
@@ -368,8 +358,8 @@
                 <div class="col-lg-8">
                     <div class="tpdrive-wrapper mt-10 ml-55 mr-95">
                         <div class="tpdrive-content">
-                            <h5 class="tpdrive-title mb-20">Intégrer facilement notre solution sur vos plateformes web ou mobile.</h5>
-                            <p>En collaboration étroite avec notre communauté de développeurs, nous avons développé des modules et des plugins pour vous permettre de bénéficier de notre expertise et d'intégrer rapidement notre solution de paiement dans votre activité commerciale. Nos modules sont entièrement open source et accessibles gratuitement.</p>
+                            <h5 class="tpdrive-title mb-20">@lang('property.int_facil_ntr')</h5>
+                            <p>@lang('property.colabo_com')</p>
                         </div>
                     </div>
                 </div>
@@ -396,8 +386,8 @@
                 <div class="col-lg-8">
                     <div class="tpdrive-wrapper ml-100">
                         <div class="tpdrive-content">
-                            <h5 class="tpdrive-title mb-15">Sélectionnez votre méthode d'intégration de paiements.</h5>
-                            <p>Vous aimez coder ? En plus de nos plugins prêts à l’emploi et gratuits, vous pouvez utiliser notre API à la fois simple et sécurisée. Décidez de la manière dont vous intégrez notre solution de paiement et créez vous-même des produits avancées et fiables à partir de zéro.
+                            <h5 class="tpdrive-title mb-15">@lang('property.select_mip')</h5>
+                            <p>@lang('property.codage_api')
                             </p>
                         </div>
                     </div>
@@ -419,8 +409,8 @@
                 <div class="col-lg-8">
                     <div class="tpdrive-wrapper mt-10 ml-55 mr-95">
                         <div class="tpdrive-content text-center">
-                            <h5 class="tpdrive-title mb-20">Exportez votre activité à l'échelle locale et internationale.</h5>
-                            <p>37 moyens d’encaissement ainsi que 20 moyens de règlements sont mis à la disposition de nos clients dans les pays suivants : Côte d’Ivoire, Sénégal, Cameroun, Guinée-Conakry, Mali, Bénin, Togo, Burkina-Faso.</p>
+                            <h5 class="tpdrive-title mb-20">@lang('property.expo_votre_acty')</h5>
+                            <p>@lang('property.moy_encais')</p>
                         </div>
                     </div>
                 </div>
@@ -452,9 +442,8 @@
                 <div class="col-lg-8">
                     <div class="tpdrive-wrapper ml-100">
                         <div class="tpdrive-content">
-                            <h5 class="tpdrive-title mb-15">Gérez votre activité en toute simplicité</h5>
-                            <p>Effectuez des remboursements, suivez vos paiements et gardez un oeil sur votre chiffre
-                                d’affaires où que vous soyez.</p>
+                            <h5 class="tpdrive-title mb-15">@lang('property.gest_vtr_act')</h5>
+                            <p>@lang('property.eff_remb')</p>
                         </div>
                     </div>
                 </div>

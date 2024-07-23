@@ -3,7 +3,6 @@
 namespace App\Filament\Resources;
 
 use App\Filament\Resources\SectorResource\Pages;
-use App\Filament\Resources\SectorResource\RelationManagers;
 use App\Models\Sector;
 use Filament\Forms;
 use Filament\Forms\Form;

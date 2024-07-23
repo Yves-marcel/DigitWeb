@@ -15,13 +15,9 @@
                 </div>
                 <div class="col-xl-7 col-lg-6">
                     <div class="banner-5-content p-relative">
-                        <h4 class="banner-4-title fs-1">Envoyez de l'argent à vos clients</h4>
-                        <p>La solution pour tous vos règlements vers des comptes mobiles money, Orange Money, Wave, MTN
-                            Money, Moov money, Free money, etc.</p>
-                        <div class="banner-5-btn">
-                            <a class="light-blue-btn mr-20" href="javascript();" data-tf-slider="NV2uL3oh" data-tf-position="right" data-tf-opacity="100"
-                            data-tf-iframe-props="title=Contactez notre équipe" data-tf-transitive-search-params data-tf-medium="snippet">Contactez notre équipe</a>
-                        </div>
+                        <h4 class="banner-4-title fs-1">@lang('property.envoy_cli')</h4>
+                        <p>@lang('property.solu_tous')</p>
+                        
                     </div>
                 </div>
             </div>
@@ -36,24 +32,24 @@
             <div class="col-lg-4 col-md-6">
                 <div class="services-item-4 text-center">
                     <div class="services-content-4">
-                        <h5 class="title text-white">Un seul contrat.</h5>
-                        <p class="text-white">Un seul contrat pour accéder à tous les services de Paymetrust</p>
+                        <h5 class="title text-white">@lang('property.sl_con')</h5>
+                        <p class="text-white">@lang('property.sl_con_acss')</p>
                     </div>
                 </div>
             </div>
             <div class="col-lg-4 col-md-6">
                 <div class="services-item-4 text-center">
                     <div class="services-content-4">
-                        <h5 class="title text-white">Une intégration.</h5>
-                        <p class="text-white">Une seule intégration pour accéder à tous les moyens de paiement.</p>
+                        <h5 class="title text-white">@lang('property.integra')</h5>
+                        <p class="text-white">@lang('property.integr_acc_moy')</p>
                     </div>
                 </div>
             </div>
             <div class="col-lg-4 col-md-6">
                 <div class="services-item-4 text-center">
                     <div class="services-content-4">
-                        <h5 class="title text-white">Moyens de paiement populaires. </h5>
-                        <p class="text-white">Pour une meilleure accessibilité et <br> expérience client.</p>
+                        <h5 class="title text-white">@lang('property.moy_mo')</h5>
+                        <p class="text-white">@lang('property.meil_ac') <br> @lang('property.exp_cli')</p>
                     </div>
                 </div>
             </div>
@@ -65,34 +61,29 @@
     <div class="container">
         <div class="row justify-content-center">
             <div class="col-md-6 text-center text-dark">
-                <h2 class="fs-1 fw-bold text-dark">Pourquoi utiliser Paymetrust pour effectuer des règlements ?</h2>
-                <p class="py-3 text-secondary">Paymetrust est le moyen le plus rapide, sécurisé et le plus simple pour effectuer des
-                    règlements.</p>
+                <h2 class="fs-1 fw-bold text-dark">@lang('property.pk_pmt_eff')</h2>
+                <p class="py-3 text-secondary">@lang('property.pmt_moy_plus')</p>
             </div>
         </div>
         <div class="row py-4">
             <div class="col text-center">
                 <a href="#" class="py-2 text-decoration-none">
                     <img src="{{ asset('images/time.svg') }}" width="120" alt="Instantané">
-                    <h6 class="mb-0 fw-bold text-dark pt-3">Instantané. <span class="text-secondary fw-normal">
-                            Vos règlements sont rapides, simples, et sécurisés quel que soit la destination vers des
-                            opérateurs intégrés.</span></h6>
+                    <h6 class="mb-0 fw-bold text-dark pt-3">@lang('property.intt'). <span class="text-secondary fw-normal">
+                        @lang('property.vos_rap_simp')</span></h6>
                 </a>
             </div>
             <div class="col text-center">
                 <a href="#" class="py-2 text-decoration-none">
                     <img src="{{ asset('images/fiable.svg') }}" width="120" alt="Fiable">
-                    <h6 class="mb-0 fw-bold text-dark pt-3">Fiable <span class="text-secondary fw-normal"> Les
-                            règlements sont effectués en quelques minutes avec un taux de réussite supérieur à
-                            95%.</span></h6>
+                    <h6 class="mb-0 fw-bold text-dark pt-3">@lang('property.fi') <span class="text-secondary fw-normal"> @lang('property.pay_min')</span></h6>
                 </a>
             </div>
             <div class="col text-center">
                 <a href="#" class="py-2 text-decoration-none">
                     <img src="{{ asset('images/find.svg') }}" width="120" alt="Tracabilité.">
-                    <h6 class="mb-0 fw-bold text-dark pt-3">Tracabilité. <span class="text-secondary fw-normal">
-                            Visualisez depuis votre interface d'administration toutes les règlements effectués sur vos
-                            comptes.</span></h6>
+                    <h6 class="mb-0 fw-bold text-dark pt-3">@lang('property.traca') <span class="text-secondary fw-normal">
+                        @lang('property.vis_inter')</span></h6>
                 </a>
             </div>
         </div>
@@ -104,7 +95,7 @@
         <div class="row">
             <div class="col-lg-12">
                 <div class="tpsection__wrapper text-center mb-70">
-                    <h3 class="tpsection__title fs-2">Comment utilisez notre solution de règlement ?</h3>
+                    <h3 class="tpsection__title fs-2">@lang('property.cm_uti_notr')</h3>
                 </div>
             </div>
         </div>
@@ -117,7 +108,7 @@
                     <div class="tpprocess__item p-relative mb-40">
                         <div class="tpprocess__wrapper">
                             <span class="tpprocess__count mb-25">1</span>
-                            <h4 class="tpprocess__title">Créez votre compte marchand</h4>
+                            <h4 class="tpprocess__title">@lang('property.cvma')</h4>
                         </div>
                         <div class="tpprocess-shape-one d-none d-md-block">
                             <svg width="112" height="15" viewBox="0 0 112 15" fill="none"
@@ -132,7 +123,7 @@
                     <div class="tpprocess__item p-relative ml-30 mb-40">
                         <div class="tpprocess__wrapper tpprocess__two">
                             <span class="tpprocess__count mb-25">2</span>
-                            <h4 class="tpprocess__title">Effectuez votre vérification de conformité</h4>
+                            <h4 class="tpprocess__title">@lang('property.eff_vtr_conf')</h4>
                         </div>
                         <div class="tpprocess-shape-two d-none d-lg-block">
                             <svg width="112" height="15" viewBox="0 0 112 15" fill="none"
@@ -147,7 +138,7 @@
                     <div class="tpprocess__item p-relative ml-55 mb-40">
                         <div class="tpprocess__wrapper tpprocess__three">
                             <span class="tpprocess__count mb-25">3</span>
-                            <h4 class="tpprocess__title">Intégrez nos solutions en ligne</h4>
+                            <h4 class="tpprocess__title">@lang('property.int_solu')</h4>
                         </div>
                         <div class="tpprocess-shape-three d-none d-md-block">
                             <svg width="112" height="15" viewBox="0 0 112 15" fill="none"
@@ -162,7 +153,7 @@
                     <div class="tpprocess__item d-flex justify-content-end mb-40">
                         <div class="tpprocess__wrapper tpprocess__four">
                             <span class="tpprocess__count mb-25">4</span>
-                            <h4 class="tpprocess__title">Effectuez des règlements directs ou multiples.</h4>
+                            <h4 class="tpprocess__title">@lang('property.eff_reg_mul')</h4>
                         </div>
                     </div>
                 </div>
@@ -200,7 +191,7 @@
                                     </svg>
                                 </i>
                             </div>
-                            <h2 class="tpsection-title tpsection-title-white mb-15">Nous croyons en votre succès</h2>
+                            <h2 class="tpsection-title tpsection-title-white mb-15">@lang('property.ncr_succ')</h2>
                         </div>
                     </div>
                 </div>
@@ -213,21 +204,21 @@
                 <div class="row justify-content-center">
                     <div class="col-lg-5">
                         <div class="tpfunfact-wrapper text-center mb-50">
-                            <span class="tpfunfact-title">Transactions</span>
+                            <span class="tpfunfact-title">@lang('property.trx')</span>
                             <h5 class="tpfunfact-count mb-15">802 302</h5>
                             <div class="tpfunfact-tag">
-                                <span><i><img src="{{ asset('img/shape/funfact-icon-1.png') }}" alt=""></i>8 Pays</span>
+                                <span><i><img src="{{ asset('img/shape/funfact-icon-1.png') }}" alt=""></i>@lang('property.htp')</span>
                                 <span><i><img src="{{ asset('img/shape/funfact-icon-2.png') }}" alt=""></i>4
-                                    Devises</span>
+                                    @lang('property.dvse')</span>
                             </div>
                         </div>
                     </div>
                     <div class="col-lg-5">
                         <div class="tpfunfact-wrapper text-center mb-50">
-                            <span class="tpfunfact-title">Montant des règlements</span>
-                            <h5 class="tpfunfact-count mb-15">3,<span>7 Milliards</span></h5>
+                            <span class="tpfunfact-title">@lang('property.mt_rgl')</span>
+                            <h5 class="tpfunfact-count mb-15">3,<span>@lang('property.mld')</span></h5>
                             <div class="tpfunfact-tag">
-                                <span><i><img src="{{ asset('img/shape/funfact-icon-3.png') }}" alt=""></i>99% de taux de succès</span>
+                                <span><i><img src="{{ asset('img/shape/funfact-icon-3.png') }}" alt=""></i>@lang('property.taux_suc')</span>
                             </div>
                         </div>
                     </div>
@@ -241,12 +232,8 @@
     <div class="container">
         <div class="row justify-content-center align-items-center">
             <div class="col-md-7  order-0">
-                <h4 class="fw-bold fs-3">Un contrat unique pour accéder à tous les moyens de règlement et paiement</h4>
-                <p>Nous offrons tous les moyens de paiement et de règlement du pays par le biais d’un seul contrat.
-                    Ainsi, vous disposez d’un point central pour toutes vos questions concernant les règlements et
-                    paiements.
-                    Tous ces modes de règlement et paiement sont sécurisés, stables et adaptés à un volume important de
-                    transactions sur votre site.
+                <h4 class="fw-bold fs-3">@lang('property.mld')</h4>
+                <p>@lang('property.ns_offrons')
                 </p>
             </div>
             <div class="col-md-5 text-end">
@@ -269,9 +256,8 @@
                 <div class="col-lg-7">
                     <div class="tpdrive-wrapper mt-10 ml-55 mr-95">
                         <div class="tpdrive-content">
-                            <h5 class="tpdrive-title mb-20">Gérez votre activité en toute simplicité</h5>
-                            <p>Effectuez des remboursements, suivez vos paiements et gardez un oeil sur votre chiffre
-                                d’affaires où que vous soyez.</p>
+                            <h5 class="tpdrive-title mb-20">@lang('property.gest_simpl')</h5>
+                            <p>@lang('property.eff_remb')</p>
                         </div>
                     </div>
                 </div>
@@ -298,8 +284,8 @@
                 <div class="col-lg-7">
                     <div class="tpdrive-wrapper ml-100">
                         <div class="tpdrive-content">
-                            <h5 class="tpdrive-title mb-15">Trouvez n’importe quelle transaction ?</h5>
-                            <p>Nous nous sommes assurés de vous offrir de nombreuses façons de localiser des transactions spécifiques. grâce au dashboard mis à votre disposition, recherchez pour une une période donnée, une transaction avec les critères suivants, le numéro de commande, le montant payé, le nom du client, statut, mode de paiement.</p>
+                            <h5 class="tpdrive-title mb-15">@lang('property.trv_pt')</h5>
+                            <p>@lang('property.ns_assr')</p>
                         </div>
                     </div>
                 </div>
@@ -320,10 +306,8 @@
                 <div class="col-lg-8">
                     <div class="tpdrive-wrapper mt-10 ml-55 mr-95">
                         <div class="tpdrive-content text-center">
-                            <h5 class="tpdrive-title mb-20">Présence locale et internationale</h5>
-                            <p>37 moyens d’encaissement ainsi que 20 moyens de règlements sont mis à la dispositions de
-                                nos clients dans les pays suivants : Côte d'Ivoire, Sénégal, Cameroun, Guinée-Conakry,
-                                Mali, Bénin, Togo, Burkina Faso.</p>
+                            <h5 class="tpdrive-title mb-20">@lang('property.pr_loc_inter')</h5>
+                            <p>@lang('property.plsr_moy_pay')</p>
                         </div>
                     </div>
                 </div>
@@ -355,9 +339,9 @@
                 <div class="col-lg-7">
                     <div class="tpdrive-wrapper ml-100">
                         <div class="tpdrive-content">
-                            <h5 class="tpdrive-title mb-15">Depuis votre ordinateur ou votre smartphone</h5>
+                            <h5 class="tpdrive-title mb-15">@lang('property.dp_ordi')</h5>
                             <p>
-                                Nous croyons qu’il est important de travailler comme vous le souhaitez et où vous le souhaitez. Pour vous permettre de rester mobile, nous avons rendu votre tableau de bord responsive afin qu’il soit explicable sur tous les appareils. Que vous soyez au bureau ou en déplacement, vous pouvez utiliser toutes les fonctions de votre tableau de bord.
+                                @lang('property.ns_cyons')
                             </p>
                         </div>
                     </div>

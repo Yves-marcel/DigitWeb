@@ -1,7 +1,8 @@
 <?php
 
+use App\Http\Controllers\ContactController;
+use App\Http\Controllers\localisationController;
 use App\Http\Controllers\StudyCaseController;
-use App\Models\StudyCase;
 use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\Route;
 
@@ -17,16 +18,15 @@ use Illuminate\Support\Facades\Route;
 */
 
 Route::get('/', function () {
-    return view('welcome');
+    return view('paymetrust');
 })->name('/');
 
-Route::get('contact-us', function () {
+Route::get('contact', function () {
     return view('pages.contact');
 })->name('contact');
 
 Route::get('studies-cases', [StudyCaseController::class, 'browse'])->name('studies-cases');
 Route::get('studies-cases/{slug}', [StudyCaseController::class, 'read'])->name('studies-cases.read');
-
 
 Route::get('ressources-graphique', function () {
     return view('pages.ressources');
@@ -67,7 +67,10 @@ Route::prefix('terms')->group(function () {
         return view('pages.terms.cookies');
     })->name('terms.cookies');
 });
+Route::get('contactez-nous', function () {
+    return view(('pages/contact'));
 
+})->name('contact');
 
 Route::get('deep', function () {
     Artisan::call('optimize:clear');
@@ -77,4 +80,13 @@ Route::get('deep', function () {
 
 Route::get('install', function () {
     Artisan::call('migrate:fresh --seed');
+});
+
+//Localisation
+Route::get('/locale/{lang}', [localisationController::class, 'setLang'])->name('setLang');
+//Envoie de Mai
+Route::get('contact', [ContactController::class, 'showForm'])->name('contact.form');
+Route::post('contact', [ContactController::class, 'sendEmail'])->name('contact.send');
+Route::get('sendmail', function () {
+    return view('emails.contacts');
 });

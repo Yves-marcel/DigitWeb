@@ -3,7 +3,6 @@
 namespace App\Filament\Resources;
 
 use App\Filament\Resources\StudyCaseResource\Pages;
-use App\Filament\Resources\StudyCaseResource\RelationManagers;
 use App\Models\StudyCase;
 use Filament\Forms;
 use Filament\Forms\Components\FileUpload;
@@ -32,23 +31,23 @@ class StudyCaseResource extends Resource
                     ->relationship('product', 'name')
                     ->required(),
                 Forms\Components\Select::make('sector_id')
-                ->label("Secteur d'activité")
+                    ->label("Secteur d'activité")
                     ->relationship('sector', 'name')
                     ->required(),
                 Forms\Components\TextInput::make('name')
-                ->label('Titre')
+                    ->label('Titre')
                     ->required()
                     ->maxLength(255)->columnSpanFull(),
                 FileUpload::make('cover')->label('Couverture')->required()->columnSpanFull(),
                 RichEditor::make('content')->required()
-                ->columnSpanFull(),
+                    ->columnSpanFull(),
                 Select::make('status')
-                ->required()
-                ->options([
-                    'draft' => 'Draft',
-                    'reviewing' => 'Reviewing',
-                    'published' => 'Published',
-                ]),
+                    ->required()
+                    ->options([
+                        'draft' => 'Draft',
+                        'reviewing' => 'Reviewing',
+                        'published' => 'Published',
+                    ]),
             ]);
     }
 
@@ -64,13 +63,13 @@ class StudyCaseResource extends Resource
                     ->searchable()->label('Titre'),
                 ImageColumn::make('cover'),
                 Tables\Columns\TextColumn::make('status')
-                ->label('Statut')
-                ->color(fn (string $state): string => match ($state) {
-                    'draft' => 'gray',
-                    'reviewing' => 'warning',
-                    'published' => 'success',
-                    'rejected' => 'danger',
-                }),
+                    ->label('Statut')
+                    ->color(fn (string $state): string => match ($state) {
+                        'draft' => 'gray',
+                        'reviewing' => 'warning',
+                        'published' => 'success',
+                        'rejected' => 'danger',
+                    }),
                 Tables\Columns\TextColumn::make('deleted_at')
                     ->dateTime()
                     ->sortable()->toggleable(isToggledHiddenByDefault: true),
