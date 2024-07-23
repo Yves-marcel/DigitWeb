@@ -99,7 +99,7 @@ return [
     */
 
     'from' => [
-        'address' => env('MAIL_FROM_ADDRESS', 'yves.mangoua@paymetrust.net'),
+        'address' => env('MAIL_FROM_ADDRESS', 'contact@paymetrust.net'),
         'name' => env('MAIL_FROM_NAME', 'PaymeTrust'),
     ],
 

@@ -3,10 +3,6 @@
 @section('title', 'Contacter notre équipe')
 
 @section('content')
-      
-
-     
-     
 
 {{-- @php
         //$settings = \App\Tools\Website::settings();
@@ -19,35 +15,6 @@
                  <div class="contact-content mb-30">
                     <h4 class="contact-title">@lang('property.ct_des')</h4>
                     <p>@lang('property.ct_pro')</p>
-                    {{-- <div class="contact-info">
-                       <a href="mailto:{{ \App\Tools\Website::getSetting('sales_email', $settings) }}" class="contact-mail mb-15">
-                          <span>
-                             <svg width="22" height="17" viewBox="0 0 22 17" fill="none"
-                                xmlns="http://www.w3.org/2000/svg">
-                                <path opacity="0.5" d="M21 0.5L11 10.2778L1 0.5H21Z" fill="#9A9DB0" />
-                                <path d="M21 0.5L11 10.2778L1 0.5" stroke="#565764" stroke-linecap="round"
-                                   stroke-linejoin="round" />
-                                <path
-                                   d="M1 0.5H21V15.6111C21 15.8469 20.9122 16.073 20.7559 16.2397C20.5996 16.4064 20.3877 16.5 20.1667 16.5H1.83333C1.61232 16.5 1.40036 16.4064 1.24408 16.2397C1.0878 16.073 1 15.8469 1 15.6111V0.5Z"
-                                   stroke="#565764" stroke-linecap="round" stroke-linejoin="round" />
-                                <path d="M9.18229 8.5L1.26562 16.2444" stroke="#565764" stroke-linecap="round"
-                                   stroke-linejoin="round" />
-                                <path d="M20.7526 16.2444L12.8359 8.5" stroke="#565764" stroke-linecap="round"
-                                   stroke-linejoin="round" />
-                             </svg>
-                          </span>
-                          {{ \App\Tools\Website::getSetting('sales_email', $settings) }}
-                          <i>
-                             <svg width="14" height="14" viewBox="0 0 14 14" fill="none"
-                                xmlns="http://www.w3.org/2000/svg">
-                                <path d="M1 7H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
-                                   stroke-linejoin="round" />
-                                <path d="M7 1L13 7L7 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
-                                   stroke-linejoin="round" />
-                             </svg>
-                          </i>
-                       </a>
-                    </div> --}}
                     <div class="contact-social">
                        <a href="https://www.facebook.com/paymetrust"><i class="fa-brands fa-facebook-f"></i></a>
                        <a href="https://www.linkedin.com/company/paymetrust"><i class="fa-brands fa-linkedin-in"></i></a>
