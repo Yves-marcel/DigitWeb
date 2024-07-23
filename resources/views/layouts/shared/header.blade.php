@@ -18,7 +18,7 @@
                                <a href="#">@lang('property.solutions')</a>
                                <div class="tp-submenu submenu has-homemenu tp-mega-menu solutions">
                                   <div class="row gx-6 row-cols-1 row-cols-md-2 row-cols-xl-5">
-                                    <a href="{{ route('products.payment') }}" class="col-md-4 homemenu">
+                                    <a href="{{ route('products.payment') }}" class="col-md-4 homemenu has-mega-menu">
                                         <img class="rounded" width="100" src="{{ asset('images/products/payment.svg') }}" alt="Paiement en ligne">
                                         <div class="demo-name">
                                             <span>@lang('property.payement_marchand')</span>
@@ -46,7 +46,7 @@
                                 <a href="{{ route('pricing') }}"> @lang('property.tarifs')</a>
                              </li>
                             <li class="has-mega-menu">
-                               <a href="#">@lang('property.ressources')</a>
+                               <a href="{{ route('ressources') }}">@lang('property.ressources')</a>
                                <div class="tp-mega-menu tp-submenu submenu">
                                   <div class="row">
                                      <div class="col-xl-6">
@@ -111,9 +111,12 @@
                               <button  class="offcanvas-open-btn"><i class="fa-solid fa-bars"></i></button>
                            </div>
                         </div>
-                        <a href="{{route('contact')}}">
-                        <button type="button" class="light-blue-btn mr-20">@lang('property.contact')</button>
-                        </a>
+                        
+                        <div class="d-none d-md-block ">
+                           <a href="{{route('contact')}}">
+                              <button type="button" class="light-blue-btn mr-20">@lang('property.contact')</button>
+                              </a>
+                       </div>
                          <div id="lang" class="dropdown">
                            
                            <button id="languageDropdown" class="btn btn-light dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
@@ -162,11 +165,11 @@
               </div>
               <div class="tp-main-menu-mobile mb-35"></div>
                 <div class="offcanvas__btn">
-                    <a href="#" class="tp-btn w-100 bg-white text-primary">Connexion</a>
-                    <a href="#" class="tp-btn w-100">Ouvrir un compte</a>
+                    <a href="https://dashboard.paymetrust.net/login" class="tp-btn w-100 bg-white text-primary">@lang('property.conect')</a>
+                    <a href="{{route('contact')}}" class="tp-btn w-100">@lang('property.contact')</a>
                 </div>
               <div class="offcanvas__contact mb-40">
-                 <p class="offcanvas__contact-mail"><a href="mailto:{{ \App\Tools\Website::getSetting('sales_email', $settings) }}">{{ \App\Tools\Website::getSetting('sales_email', $settings) }}</a></p>
+                 <p class="offcanvas__contact-mail"><a href="mailto:{{ \App\Tools\Website::getSetting('sales_email', $settings) }}"></a></p>
               </div>
               <div class="offcanvas__social">
                  <a href="https://www.facebook.com/paymetrust"><i class="fab fa-facebook-f"></i></a>

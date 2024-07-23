@@ -23,14 +23,6 @@ class ContactMail extends Mailable
         //
     }
 
-    /*public function build()
-    {
-        dd($this->details);
-                    return $this->subject($this->details['subject'])
-                    ->view('emails.contacts')
-                    ->with('details', $this->details);
-    }*/
-
     /**
      * Get the message envelope.
      */

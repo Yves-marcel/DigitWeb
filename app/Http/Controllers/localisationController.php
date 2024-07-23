@@ -6,16 +6,6 @@ namespace App\Http\Controllers;
 use Illuminate\Support\Facades\App;
 use Illuminate\Support\Facades\Session;
 
-/*class localisationController extends Controller
-{
-   public function setLang($locale){
-    App::setLocale($locale);
-    Session::put("locale", $locale);
-    return redirect()->back();
-
-   }
-}*/
-
 class LocalisationController extends Controller
 {
     public function setLang($lang)
