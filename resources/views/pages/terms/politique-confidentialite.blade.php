@@ -26,7 +26,7 @@
             <p>@lang('property.plc_poli_con').</p>
             <p>@lang('property.plc_rai')&nbsp;</p>
             <p>@lang('property.plc_cet')
-                («&nbsp;@lang('property.apli')&nbsp;») @lang('property.plc_etp')(«&nbsp;@lang('property.plc_pla')&nbsp;») @lang('property.plc_propo') «&nbsp;@lang('property.plc_serv')&nbsp;».</p>
+                «&nbsp;@lang('property.plc_apli')&nbsp;» @lang('property.plc_etp')(«&nbsp;@lang('property.plc_pla')&nbsp;») @lang('property.plc_propo') «&nbsp;@lang('property.plc_serv')&nbsp;».</p>
             <p>@lang('property.plc_ntr_of')</p>
             <p>@lang('property.plc_avo')&nbsp;@lang('property.plc_def').</p>
             <p>@lang('property.plc_cn')</p>
@@ -45,8 +45,8 @@
                 </li>
             </ol>
             <p>@lang('property.plc_mar')&nbsp;@lang('property.plc_des'): </p>
-            <p>@lang('property.')Cookie&nbsp;@lang('property.plc_cki')</p>
-            <p>@lang('property.')PAYMETRUST&nbsp;@lang('property.plc_despm')</p>
+            <p>@lang('property.cki')&nbsp;@lang('property.plc_cki')</p>
+            <p>PAYMETRUST&nbsp;@lang('property.plc_despm')</p>
             <p>@lang('property.plc_iper')&nbsp;@lang('property.plc_desi')&nbsp;@lang('property.plc_cpte')&nbsp;@lang('property.plc_betc')&nbsp;@lang('property.plc_pe');</p>
             <p>@lang('property.plc_st')&nbsp;@lang('property.plc_desig'):</p>
             <p>@lang('property.plc_us')&nbsp;@lang('property.plc_des_per'): </p>
@@ -63,7 +63,7 @@
                     <p>@lang('property.plc_pres')&nbsp;@lang('property.plc_souh')</p>
                 </li>
                 <li>
-                    <p>@lang('property.pls_secu')&nbsp;@lang('property.plc_infper')&nbsp;: @lang('property.plc_pmtc')&nbsp;@lang('property.plc_pren')&nbsp;;</p>
+                    <p>@lang('property.plc_secu')&nbsp;@lang('property.plc_infper')&nbsp;: @lang('property.plc_pmtc')&nbsp;@lang('property.plc_pren')&nbsp;;</p>
                 </li>
                 <li>
                     <p>@lang('property.plc_princi')&nbsp;@lang('property.plc_pk')</p>
@@ -84,7 +84,7 @@
                     <p>@lang('property.plc_exa')&nbsp;@lang('property.plc_dper')</p>
                 </li>
                 <li>
-                    <p>@lang('property.plc_pconfi')&nbsp;@lang('property.tcp')</p>
+                    <p>@lang('property.plc_pconfi')&nbsp;@lang('property.plc_tcp')</p>
                 </li>
             </ul>
             <p>@lang('property.plc_col') «&nbsp;@lang('property.plc_bescol')&nbsp;»&nbsp;@lang('property.plc_pmtinh')&nbsp;@lang('property.plc_mer')</p>
@@ -112,7 +112,7 @@
                     <p>@lang('property.plc_fin')&nbsp;@lang('property.plc_infkl')</p>
                 </li>
                 <li>
-                    <p>@lang('property.injp')&nbsp;/@lang('property.plc_dtrans')&nbsp;: @lang('property.plc_il')</p>
+                    <p>@lang('property.plc_injp')&nbsp;/@lang('property.plc_dtrans')&nbsp;: @lang('property.plc_il')</p>
                 </li>
                 <li>
                     <p>@lang('property.plc_mak')&nbsp;: @lang('property.plc_cela')</p>
@@ -220,7 +220,7 @@
             <p>@lang('property.plc_secuinfo')&nbsp;@lang('property.plc_nseng')&nbsp;@lang('property.plc_nmaint')</p>
             <p>@lang('property.plc_dotr')</p>
             <p>@lang('property.plc_lsq')</p>
-            <p>@lang('property.plc_nsnseng')&nbsp;@lang('property.nsprednd')</p>
+            <p>@lang('property.plc_nsnseng')&nbsp;@lang('property.plc_nsprendnd')</p>
             <p>&nbsp;</p>
             <ol start="11">
                 <li>
@@ -242,7 +242,7 @@
             <p>@lang('property.plc_bnfoi')&nbsp;:</p>
             <ul>
                 <li>
-                    <p>@lang('property.')satisfaire à toute loi, réglementation, procédure légale ou demande gouvernementale exécutoire,
+                    <p>@lang('property.plc_sa')
                     </p>
                 </li>
                 <li>

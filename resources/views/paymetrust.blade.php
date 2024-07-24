@@ -15,10 +15,6 @@
                         <p class="pt-5 fs-6">
                                 @lang('property.tans_enc')
                         </p>
-                        {{-- <div class="banner-4-btn mb-30">
-                            <a class="blue-btn" href="javascript();" data-tf-slider="NV2uL3oh" data-tf-position="right" data-tf-opacity="100"
-                            data-tf-iframe-props="title=Contactez notre équipe" data-tf-transitive-search-params data-tf-medium="snippet">@lang('property.cne')</a>
-                        </div> --}}
                         <div>
                             <a href="{{route('contact')}}">
                                 <button  type="button" class="light-blue-btn mr-20">@lang('property.contact')</button>

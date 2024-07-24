@@ -49,7 +49,7 @@
                 <div class="services-item-4 text-center">
                     <div class="services-content-4">
                         <h5 class="title text-white">@lang('property.moy_mo')</h5>
-                        <p class="text-white">@lang('property.meil_ac') <br> @lang('property.exp_cli')</p>
+                        <p class="text-white">@lang('property.meil_ac') <br> @lang('property.ex_cli')</p>
                     </div>
                 </div>
             </div>

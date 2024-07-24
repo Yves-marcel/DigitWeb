@@ -33,7 +33,7 @@
                     <p>@lang('property.prop_int')</p>
                 </li>
             </ol>
-            <p>@lang('property.sauf_indi')&nbsp;</p>
+            <p>@lang('property.except_indi')&nbsp;</p>
             <p><br></p>
             <ol start="3">
                 <li>
@@ -66,7 +66,7 @@
                     <p>@lang('property.close_lim')</p>
                 </li>
             </ol>
-            <p>@lang('property.acep_lim') &nbsp;@lang('property.pmt-restri')</p>
+            <p>@lang('property.acep_lim') &nbsp;@lang('property.pmt_restri')</p>
             <p>@lang('property.cnd_hypo')</p>
             <p><br></p>
             <ol start="7">
@@ -363,7 +363,7 @@
                     <p>@lang('property.outils_contou')</p>
                 </li>
                 <li>
-                    <p>@lang('property.expe_men')</p>
+                    <p>@lang('property.exp_men')</p>
                 </li>
                 <li>
                     <p>@lang('property.usi_ess')</p>
@@ -378,19 +378,19 @@
                     <p>@lang('property.av_fond')</p>
                 </li>
                 <li>
-                    <p>@lang('property.enc_chqu')</p>
+                    <p>@lang('property.enc_chu')</p>
                 </li>
                 <li>
-                    <p>@lang('property.bureau_in')</p>
+                    <p>@lang('property.bureau')</p>
                 </li>
                 <li>
-                    <p>@lang('property.')</p>
+                    <p>@lang('property.vent_ech')</p>
                 </li>
                 <li>
                     <p>@lang('property.entr_trans')</p>
                 </li>
                 <li>
-                    <p>@lang('property.frsseurvend')</p>
+                    <p>@lang('property.fourrevend')</p>
                 </li>
                 <li>
                     <p>@lang('property.qua_cast')</p>
@@ -405,7 +405,7 @@
                     <p>@lang('property.garan_fonct')</p>
                 </li>
                 <li>
-                    <p>@lang('property.ctr_dis')</p>
+                    <p>@lang('property.ctr_disp')</p>
                 </li>
                 <li>
                     <p>@lang('property.acty_eta')</p>
@@ -426,7 +426,7 @@
                     <p>@lang('property.jill')</p>
                 </li>
                 <li>
-                    <p>@lang('property.jarg')</p>
+                    <p>@lang('property.jard')</p>
                 </li>
                 <li>
                     <p>@lang('property.jlegal')</p>
@@ -663,7 +663,7 @@
                     <p>@lang('property.pil_amai')</p>
                 </li>
                 <li>
-                    <p>@lang('property.')Pilules énergétiques accrues</p>
+                    <p>@lang('property.pl_ener')</p>
                 </li>
                 <li>
                     <p>@lang('property.serv_phy')</p>
@@ -820,8 +820,8 @@
                     <p>@lang('property.mds_sou_mds')</p>
                 </li>
             </ol>
-            <p>@lang('property.af_ser_pmt')&nbsp;@lang('property.cdtion')&nbsp;@lang('property.') @lang('property.ett') &nbsp;@lang('property.poli_confidem')&nbsp;</p>
-            <p>@lang('property.ts_fond')&nbsp;@lang('property.conditio_uti_pmt')</p>
+            <p>@lang('property.af_ser_pmt')&nbsp;@lang('property.cdtion')&nbsp;@lang('property.') @lang('property.ett') &nbsp;@lang('property.politi_confodem')&nbsp;</p>
+            <p>@lang('property.ts_fond')&nbsp;@lang('property.condition_uti_pmt')</p>
             <p>@lang('property.vvcomp')&nbsp;<a
                     href="http://www.paymetrust.net">www.paymetrust.net</a> et&nbsp;<a
                     href="mailto:contact@paymetrust.net">contact@paymetrust.net</a>.&nbsp;</p>

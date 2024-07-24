@@ -4,10 +4,10 @@ return [
     'solutions' => 'Our solutions',
     'payement_marchand' => 'Merchant payment',
     'transfert_marchand' => 'Merchant payments',
-    'transfert_argent' => 'money transfer',
+    'transfert_argent' => 'Money transfer',
     'dev' => 'Developers',
     'api' => 'Direct API',
-    'tarifs' => 'Price',
+    'tarifs' => 'Pricing',
     'ressources' => 'Resources',
     'guide_utilisateur' => 'User guide',
     'etude_cas' => 'Case study',
@@ -60,7 +60,7 @@ return [
     'ges_simpl' => 'Manage your business with ease',
     'eff_remb' => 'Make refunds, track your payments, and keep an eye on your turnover wherever you are.',
     'g_temps' => 'Saving time, saving money.',
-    'inter_simpl' => 'Simply integrate Paymetrust Payment and Paymetrust Settlement on your site with our free plugins and API.',
+    'inter_simpl' => 'Simply integrate Paymetrust Payment and Paymetrust Settlement on your site with our free plugins and SDK.',
     'mdl' => 'Modules',
     'inte' => 'integrations',
     'posi_inte' => 'Endless integration possibilities',
@@ -181,10 +181,11 @@ return [
  integrating all the most common payment methods.',
     'ovr_fr' => 'Open your borders',
     'carte_cre' => 'Debit and credit card',
-    'carte_cre' => 'Accept payments by VISA / Mastercard anywhere in the world with Paymetrust.',
+    'carte_cre' => 'Debit and credit card',
+    'pay_visa'=>'Accept payments by VISA / Mastercard anywhere in the world with Paymetrust.',
     'moy_pay_lo' => 'Local payment methods',
-    'momo' => 'Mobile Mone',
-    'momo' => 'Use popular payment methods for a local experience.',
+    'momo' => 'Mobile Money',
+    'uti_pay' => 'Use popular payment methods for a local experience.',
     'cmt_uti' => 'How to use our payment solution?',
     'gest_compt_mar' => 'Create your merchant account',
     'eff_vtr_conf' => 'Perform your compliance check',
@@ -278,7 +279,7 @@ return [
  BOUND BY THESE TERMS.',
     'res_age' => 'Age restriction',
     'pour_serv' => 'To use payment services, you must have more than',
-    'cnd_ag' => '18 years old.',
+    '' => '18 years old.',
     'prop_int' => 'Intellectual property',
     'except_indi' => 'Unless otherwise stated, PAYMETRUST holds the intellectual property rights
  on the elements of the website subject to the license below. We do not grant you
@@ -292,7 +293,7 @@ return [
  services.',
     'serv_prote' => 'The Services are protected by copyright, trademark and other laws
  countries where PAYMETRUST is present or foreign countries. Nothing in the
- these Terms do not give you the right to use the name PAYMETRUST or any
+ these Terms do not give you the right to use the name PAYMETRUST or
  any of the trademarks, logos, trade names and other distinctive characteristics of the
  PAYMETRUST brand. All right, title and interest in and to the Services are and
  will remain the exclusive property of PAYMETRUST.',
@@ -820,7 +821,7 @@ return [
  will provide a support service to assist the activity of your merchant account via',
 
     'uti' => 'You understand that you will access and manage your merchant account through PAYMETRUST (website
- and Application) property.expe_men and merchant account notifications will be sent by PAYMETRUST. PAYMETRUST
+ and Application) and merchant account notifications will be sent by PAYMETRUST. PAYMETRUST
  will provide a support service to assist the activity of your merchant account via',
 
     'auto_pay' => 'PAYMETRUST\'s privacy policy is available here',

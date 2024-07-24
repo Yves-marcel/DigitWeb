@@ -112,10 +112,11 @@
                            </div>
                         </div>
                         
-                        <div class="d-none d-md-block ">
-                           <a href="{{route('contact')}}">
-                              <button type="button" class="light-blue-btn mr-20">@lang('property.contact')</button>
-                              </a>
+                        <div class="tpcta-wrapper text-center">
+                           <a class="light-blue-btn mr-20" href="{{route('contact')}}"
+                           data-tf-position="right" data-tf-opacity="100"
+                           data-tf-iframe-props="title=Contactez notre équipe" data-tf-transitive-search-params
+                           data-tf-medium="snippet">@lang('property.cne')</a> 
                        </div>
                          <div id="lang" class="dropdown">
                            

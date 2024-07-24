@@ -104,10 +104,10 @@ return [
                     intégrant tous les moyens de paiement les plus courants.',
     'ovr_fr' => 'Ouvrez vos frontières',
     'carte_cre' => 'Carte de débit et de crédit',
-    'carte_cre' => 'Acceptez des paiements par VISA / Mastercard partout dans le monde avec Paymetrust.',
+    'pay_visa' => 'Acceptez des paiements par VISA / Mastercard partout dans le monde avec Paymetrust.',
     'moy_pay_lo' => 'Moyens de paiement local',
     'momo' => 'Mobile Mone',
-    'momo' => 'Utilisez des moyens de paiement populaires pour une expérience locale.',
+    'uti_pay' => 'Utilisez des moyens de paiement populaires pour une expérience locale.',
     'cmt_uti' => 'Comment utilisez notre solution d\'encaissement ?',
     'gest_compt_mar' => 'Créez votre compte marchand',
     'eff_vtr_conf' => 'Effectuez votre vérification de conformité',
@@ -202,7 +202,7 @@ return [
     'pour_serv' => 'Pour utiliser les services de paiement, vous devez avoir plus de',
     'cnd_ag' => '18 ans.',
     'prop_int' => 'Propriété intellectuelle',
-    'sauf_indi' => 'Sauf indication contraire, PAYMETRUST détient les droits de propriété intellectuelle
+    'except_indi' => 'Sauf indication contraire, PAYMETRUST détient les droits de propriété intellectuelle
                 sur les éléments du site Web soumis à la licence ci-dessous. Nous ne vous accordons
                 aucun droit, licence, titre ou intérêt sur nos droits de propriété
                 intellectuelle auxquels vous pourriez avoir accès ou non.',
@@ -632,6 +632,7 @@ return [
     'pil_anti' => 'Pilules anti-âges',
     'nutri_sex' => 'Nutriments / stimulants sexuels',
     'pil_amai' => 'Pilules amaigrissantes / amaigrissante',
+    'pl_ener'=>'Pilules énergétiques accrues',
 
     'serv_phy' => 'Services psychiques (c.-à-d. Astrologie / carte de tarot / diseuse de bonne aventure /
                         sorts / sorcellerie)',
@@ -749,7 +750,7 @@ return [
                 fournira un service support pour assister l’activité de votre compte marchand via',
 
     'uti' => 'Vous comprenez que vous accéderez et gérez votre compte marchand via PAYMETRUST (site Web
-                et Application) property.expe_menet les notifications du compte marchand seront envoyés par PAYMETRUST. PAYMETRUST
+                et Application) et les notifications du compte marchand seront envoyés par PAYMETRUST. PAYMETRUST
                 fournira un service support pour assister l’activité de votre compte marchand via',
 
     'auto_pay' => 'La politique de confidentialité de PAYMETRUST est disponible ici',
@@ -914,7 +915,7 @@ return [
     'plc_us' => 'Utilisateur',
     'plc_des_per' => 'désigne une personne physique qui utilise les Services ou accède aux Sites et a
                 accepté d\'utiliser les services finaux de PAYMETRUST.',
-    'plc_cat' => 'Les catégories spéciales d\'informations personnelles&nbsp;@lang(\'property.\'): désignent des détails sur votre race ou votre
+    'plc_cat' => 'Les catégories spéciales d\'informations personnelles désignent des détails sur votre race ou votre
                 origine ethnique, vos convictions religieuses ou philosophiques, votre vie sexuelle, votre orientation
                 sexuelle, vos opinions politiques, votre appartenance à un syndicat, des informations sur votre santé et
                 vos données génétiques et biométriques.',
@@ -1069,7 +1070,7 @@ return [
                         (Know your customers / Connaître son client et évaluation des risques, la lutte contre le
                         blanchiment d\'argent, la lutte contre la corruption et les exigences de filtrage des sanctions),
                         ou tel que requis par toute procédure judiciaire, application de la loi ou agence
-                        gouvernementale ayant ou prétendant avoir une compétence &nbsp;@lang(\'property.\')juridictionnelle sur PAYMETRUST
+                        gouvernementale ayant ou prétendant avoir une compétence juridictionnelle sur PAYMETRUST
                         ou les sociétés affiliées de PAYMETRUST ;',
     'plc_uti' => 'Pour utiliser l\'analyse de données pour améliorer notre site Web, nos produits ou services et les
                         expériences des utilisateurs.',
@@ -1123,6 +1124,7 @@ return [
                 appropriée',
     'plc_bnfoi' => 'Nous pensons de bonne foi que l\'accès, l\'utilisation, la conservation ou la divulgation de ces
                 informations est raisonnablement nécessaire pour',
+    'plc_sa'=>'satisfaire à toute loi, réglementation, procédure légale ou demande gouvernementale exécutoire,',  
     'plc_appcond' => 'appliquer les conditions d\'utilisation applicables, y compris les enquêtes sur les violations
                         potentielles de celles-ci,',
     'plc_dect' => 'détecter, prévenir ou résoudre les problèmes de fraude, de sécurité ou techniques, ou',
