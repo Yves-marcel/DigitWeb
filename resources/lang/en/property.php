@@ -182,7 +182,7 @@ return [
     'ovr_fr' => 'Open your borders',
     'carte_cre' => 'Debit and credit card',
     'carte_cre' => 'Debit and credit card',
-    'pay_visa'=>'Accept payments by VISA / Mastercard anywhere in the world with Paymetrust.',
+    'pay_visa' => 'Accept payments by VISA / Mastercard anywhere in the world with Paymetrust.',
     'moy_pay_lo' => 'Local payment methods',
     'momo' => 'Mobile Money',
     'uti_pay' => 'Use popular payment methods for a local experience.',

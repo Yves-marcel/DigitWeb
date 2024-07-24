@@ -76,7 +76,7 @@ return [
     'bs_inte' => 'Besoin de plus d\'information ?',
     'ct_ntr' => 'Contactez notre',
     'eq' => 'équipe',
-    'cne' => 'Contactez notre équipe',
+    'cne' => 'Contactez nous',
     'cm_col_pay' => 'Commencez à collecter des paiements en ligne',
     'cvma' => 'Créez votre compte marchand',
 
@@ -632,7 +632,7 @@ return [
     'pil_anti' => 'Pilules anti-âges',
     'nutri_sex' => 'Nutriments / stimulants sexuels',
     'pil_amai' => 'Pilules amaigrissantes / amaigrissante',
-    'pl_ener'=>'Pilules énergétiques accrues',
+    'pl_ener' => 'Pilules énergétiques accrues',
 
     'serv_phy' => 'Services psychiques (c.-à-d. Astrologie / carte de tarot / diseuse de bonne aventure /
                         sorts / sorcellerie)',
@@ -1124,7 +1124,7 @@ return [
                 appropriée',
     'plc_bnfoi' => 'Nous pensons de bonne foi que l\'accès, l\'utilisation, la conservation ou la divulgation de ces
                 informations est raisonnablement nécessaire pour',
-    'plc_sa'=>'satisfaire à toute loi, réglementation, procédure légale ou demande gouvernementale exécutoire,',  
+    'plc_sa' => 'satisfaire à toute loi, réglementation, procédure légale ou demande gouvernementale exécutoire,',
     'plc_appcond' => 'appliquer les conditions d\'utilisation applicables, y compris les enquêtes sur les violations
                         potentielles de celles-ci,',
     'plc_dect' => 'détecter, prévenir ou résoudre les problèmes de fraude, de sécurité ou techniques, ou',
