@@ -18,10 +18,11 @@
                         <div>
                             <a href="{{route('contact')}}">
                                 <button  type="button" class="light-blue-btn mr-20">@lang('property.contact')</button>
-                                </a> 
+                                </a>
                         </div>
                     </div>
                 </div>
+                <br>
                 <div class="barnda-area">
                     <div class="container">
                         <div class="row">
@@ -434,7 +435,7 @@
                                 <div class="flex-shrink-0">
                                     <a href="https://woocommerce.com" target="_blank">
                                     <img src="{{ asset('images/mip/woocommerce.png') }}" width="50"
-                                        alt="Woocommerce" class="img-mip"> 
+                                        alt="Woocommerce" class="img-mip">
                                 </div>
                                 <div class="flex-grow-1 ms-3 text-dark fw-bold">
                                     Woocommerce </a>
@@ -708,7 +709,7 @@
                     <a class="light-blue-btn mr-20" href="{{route('contact')}}"
                     data-tf-position="right" data-tf-opacity="100"
                     data-tf-iframe-props="title=Contactez notre équipe" data-tf-transitive-search-params
-                    data-tf-medium="snippet">@lang('property.cne')</a> 
+                    data-tf-medium="snippet">@lang('property.cne')</a>
                 </div>
             </div>
         </div>

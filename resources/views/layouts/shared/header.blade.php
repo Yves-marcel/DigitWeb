@@ -130,8 +130,8 @@
                               </svg>
                            </button>
                            <ul class="dropdown-menu">
-                             <li><a class="dropdown-item" href="{{route('setLang', ['lang'=>'fr'])}}"> 🇫🇷 @lang('property.français')</a></li>
-                             <li><a class="dropdown-item" href="{{route('setLang', ['lang'=>'en'])}}">🇺🇸 @lang('property.english')</a></li>
+                             <li><a id="fr" class="dropdown-item {{ Session::get('locale') == 'fr' ? 'disabled':'' }}" href="{{route('setLang', ['lang'=>'fr'])}}"> 🇫🇷 @lang('property.français')</a></li>
+                             <li><a id="en" class="dropdown-item {{ Session::get('locale') == 'en' ? 'disabled':'' }}" href="{{route('setLang', ['lang'=>'en'])}}">🇺🇸 @lang('property.english')</a></li>
                            </ul>
                          </div>
                      </div>
@@ -182,5 +182,4 @@
      </div>
      <div class="body-overlay"></div>
      <!-- offcanvas area end -->
-
      

@@ -18,6 +18,6 @@ class LocalisationController extends Controller
         }
 
         // Rediriger à la page précédente
-        return redirect()->back();
+        return redirect()->back()->with('lang', session::get('locale'));
     }
 }
