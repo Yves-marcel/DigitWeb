@@ -11,6 +11,7 @@ use Filament\Tables;
 use Filament\Tables\Table;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\SoftDeletingScope;
+use Filament\Forms\Components\Select;
 
 class SectorResource extends Resource
 {
@@ -26,6 +27,12 @@ class SectorResource extends Resource
                     ->label('Nom')
                     ->required()
                     ->maxLength(255),
+                    Select::make('langue')
+                    ->required()
+                    ->options([
+                        'fr' => 'fr',
+                        'en' => 'en',
+                    ]),
             ]);
     }
 
@@ -39,6 +46,8 @@ class SectorResource extends Resource
                 Tables\Columns\TextColumn::make('name')
                     ->label('Nom')
                     ->searchable(),
+                Tables\Columns\TextColumn::make('langue')
+                    ->label('Langue'),
                 Tables\Columns\TextColumn::make('deleted_at')
                     ->dateTime()
                     ->sortable()

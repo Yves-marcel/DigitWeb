@@ -18,6 +18,7 @@ class Product extends Model
         'name',
         'description',
         'logo',
+        'langue',
     ];
 
     public function getSlugOptions(): SlugOptions

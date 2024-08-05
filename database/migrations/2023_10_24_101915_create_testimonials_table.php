@@ -19,6 +19,7 @@ return new class extends Migration
             $table->string('position');
             $table->mediumText('content');
             $table->boolean('status')->default(false);
+            $table->string('langue')->nullable();
             $table->timestamps();
         });
     }

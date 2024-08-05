@@ -39,7 +39,8 @@
                                     <a class="brand-5-item pe-5" href="{{ $partner['website'] }}" target="_blank">
                                         <img width="130" src="{{ str_contains($partner['logo'], 'http') ? $partner['logo'] : asset('/storage/'. $partner['logo']) }}" alt="{{ $partner['name'] }}">
                                     </a>
-                                    @endforeach
+                                    @endforeach 
+                            
                                 </div>
                             </div>
                         </div>

@@ -13,6 +13,7 @@ use Filament\Tables\Columns\ImageColumn;
 use Filament\Tables\Table;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\SoftDeletingScope;
+use Filament\Forms\Components\Select;
 
 class ProductResource extends Resource
 {
@@ -31,6 +32,12 @@ class ProductResource extends Resource
                 Forms\Components\TextInput::make('description')
                     ->maxLength(255),
                 FileUpload::make('logo')->required(),
+                Select::make('langue')
+                    ->required()
+                    ->options([
+                        'fr' => 'fr',
+                        'en' => 'en',
+                    ]),
             ]);
     }
 
@@ -47,6 +54,8 @@ class ProductResource extends Resource
                 Tables\Columns\TextColumn::make('description')
                     ->searchable(),
                 ImageColumn::make('logo'),
+                
+                Tables\Columns\TextColumn::make('langue')->searchable(),
                 Tables\Columns\TextColumn::make('deleted_at')
                     ->dateTime()
                     ->sortable()
@@ -99,5 +108,11 @@ class ProductResource extends Resource
             ->withoutGlobalScopes([
                 SoftDeletingScope::class,
             ]);
+    }
+
+    public static function create(Form $form)
+    {
+        $data = $form->getState();
+        dd($data); // Affichera les données soumises
     }
 }

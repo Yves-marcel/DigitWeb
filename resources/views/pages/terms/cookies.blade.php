@@ -37,7 +37,7 @@
             <p>@lang('property.anlise')&nbsp;: @lang('property.cki_suv')</p>
             </li>
             <li>
-            <p>@lang('property.ns_cokci')&nbsp;: @lang('property.cki_inter')</p>
+            <p>@lang('property.ns-cokci')&nbsp;: @lang('property.cki_inter')</p>
             </li>
             <li>
             <p>@lang('property.cki_persona')&nbsp;: @lang('property.cki_reco_vi')</p>

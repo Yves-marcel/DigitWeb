@@ -21,6 +21,7 @@ class StudyCase extends Model
         'name',
         'cover',
         'content',
+        'langue',
         'status',
     ];
 

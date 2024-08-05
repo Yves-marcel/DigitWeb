@@ -13,6 +13,7 @@ use Filament\Tables\Columns\ImageColumn;
 use Filament\Tables\Table;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\SoftDeletingScope;
+use Filament\Forms\Components\Select;
 
 class TestimonialResource extends Resource
 {
@@ -37,6 +38,12 @@ class TestimonialResource extends Resource
                 Forms\Components\Textarea::make('content')
                     ->required()
                     ->columnSpanFull(),
+                    Select::make('Langue')
+                    ->required()
+                    ->options([
+                        'fr' => 'fr',
+                        'eng' => 'eng',
+                    ]),
                 Forms\Components\Toggle::make('status')
                     ->required(),
             ]);
@@ -56,6 +63,12 @@ class TestimonialResource extends Resource
                 ImageColumn::make('avatar'),
                 Tables\Columns\TextColumn::make('position')
                     ->searchable(),
+                Tables\Columns\TextColumn::make('langue')
+                    ->label('Langue')
+                    ->color(fn (string $lg): string => match ($lg) {
+                        'fr' => 'fr',
+                        'eng' => 'eng',
+                    }),
                 Tables\Columns\IconColumn::make('status')
                     ->label('Statut')
                     ->boolean(),

@@ -7,6 +7,8 @@ use App\Models\Setting;
 use App\Models\StudyCase;
 use App\Models\Testimonial;
 use Illuminate\Support\Facades\Cache;
+use Illuminate\Support\Facades\Session;
+
 
 class Website
 {
@@ -26,7 +28,8 @@ class Website
 
     public static function studycases()
     {
-        return StudyCase::where('status', 'published')->orderBy('created_at', 'DESC')->limit(10)->get();
+        $selectedLanguage=(Session::get('locale'));
+        return StudyCase::where('status', 'published')->where('langue', $selectedLanguage)->orderBy('created_at', 'DESC')->limit(10)->get();
     }
 
     public static function settings()

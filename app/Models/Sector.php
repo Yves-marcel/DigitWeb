@@ -16,6 +16,7 @@ class Sector extends Model
     protected $fillable = [
         'slug',
         'name',
+        'langue',
     ];
 
     public function getSlugOptions(): SlugOptions

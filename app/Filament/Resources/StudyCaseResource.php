@@ -48,6 +48,12 @@ class StudyCaseResource extends Resource
                         'reviewing' => 'Reviewing',
                         'published' => 'Published',
                     ]),
+                Select::make('langue')
+                    ->required()
+                    ->options([
+                        'fr' => 'fr',
+                        'en' => 'en',
+                    ]),
             ]);
     }
 
@@ -62,6 +68,7 @@ class StudyCaseResource extends Resource
                 Tables\Columns\TextColumn::make('name')
                     ->searchable()->label('Titre'),
                 ImageColumn::make('cover'),
+                Tables\Columns\TextColumn::make('langue')->searchable(),
                 Tables\Columns\TextColumn::make('status')
                     ->label('Statut')
                     ->color(fn (string $state): string => match ($state) {
