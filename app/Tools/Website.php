@@ -9,7 +9,6 @@ use App\Models\Testimonial;
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\Session;
 
-
 class Website
 {
     public static function partners()
@@ -28,7 +27,8 @@ class Website
 
     public static function studycases()
     {
-        $selectedLanguage=(Session::get('locale'));
+        $selectedLanguage = (Session::get('locale'));
+
         return StudyCase::where('status', 'published')->where('langue', $selectedLanguage)->orderBy('created_at', 'DESC')->limit(10)->get();
     }
 

@@ -14,7 +14,7 @@ return new class extends Migration
         Schema::table('testimonials', function (Blueprint $table) {
 
             $table->string('langue')->nullable();
-            
+
             //
         });
     }

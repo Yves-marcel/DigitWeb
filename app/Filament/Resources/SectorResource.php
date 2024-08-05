@@ -5,13 +5,13 @@ namespace App\Filament\Resources;
 use App\Filament\Resources\SectorResource\Pages;
 use App\Models\Sector;
 use Filament\Forms;
+use Filament\Forms\Components\Select;
 use Filament\Forms\Form;
 use Filament\Resources\Resource;
 use Filament\Tables;
 use Filament\Tables\Table;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\SoftDeletingScope;
-use Filament\Forms\Components\Select;
 
 class SectorResource extends Resource
 {
@@ -27,7 +27,7 @@ class SectorResource extends Resource
                     ->label('Nom')
                     ->required()
                     ->maxLength(255),
-                    Select::make('langue')
+                Select::make('langue')
                     ->required()
                     ->options([
                         'fr' => 'fr',
