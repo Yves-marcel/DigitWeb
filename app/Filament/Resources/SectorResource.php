@@ -29,10 +29,7 @@ class SectorResource extends Resource
                     ->maxLength(255),
                 Select::make('langue')
                     ->required()
-                    ->options([
-                        'fr' => 'Français',
-                        'en' => 'English',
-                    ]),
+                    ->options(config('studycase.lang'))
             ]);
     }
 
