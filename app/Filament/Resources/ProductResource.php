@@ -34,10 +34,7 @@ class ProductResource extends Resource
                 FileUpload::make('logo')->required(),
                 Select::make('langue')
                     ->required()
-                    ->options([
-                        'fr' => 'fr',
-                        'en' => 'en',
-                    ]),
+                    ->options(config('studycase.lang'))
             ]);
     }
 
@@ -88,7 +85,7 @@ class ProductResource extends Resource
     public static function getRelations(): array
     {
         return [
-            //
+            
         ];
     }
 
@@ -113,6 +110,6 @@ class ProductResource extends Resource
     public static function create(Form $form)
     {
         $data = $form->getState();
-        dd($data); // Affichera les données soumises
+        $data; 
     }
 }

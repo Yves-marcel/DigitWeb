@@ -12,10 +12,10 @@ use Filament\Forms\Form;
 use Filament\Resources\Resource;
 use Filament\Tables;
 use Filament\Tables\Columns\ImageColumn;
+use App\Utils\Enum\Color;
 use Filament\Tables\Table;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\SoftDeletingScope;
-
 class StudyCaseResource extends Resource
 {
     protected static ?string $model = StudyCase::class;
@@ -43,22 +43,17 @@ class StudyCaseResource extends Resource
                     ->columnSpanFull(),
                 Select::make('status')
                     ->required()
-                    ->options([
-                        'draft' => 'Draft',
-                        'reviewing' => 'Reviewing',
-                        'published' => 'Published',
-                    ]),
+                    ->options(config("studycase.status")),
                 Select::make('langue')
                     ->required()
-                    ->options([
-                        'fr' => 'fr',
-                        'en' => 'en',
-                    ]),
+                    ->options(config('studycase.lang')),
             ]);
     }
-
+     
+       
     public static function table(Table $table): Table
     {
+        
         return $table
             ->columns([
                 Tables\Columns\TextColumn::make('id')->toggleable(isToggledHiddenByDefault: true),
@@ -72,11 +67,12 @@ class StudyCaseResource extends Resource
                 Tables\Columns\TextColumn::make('status')
                     ->label('Statut')
                     ->color(fn (string $state): string => match ($state) {
-                        'draft' => 'gray',
-                        'reviewing' => 'warning',
-                        'published' => 'success',
-                        'rejected' => 'danger',
+                        'draft' => Color::GRAY->value,
+                        'reviewing' =>Color::WARNING->value,
+                        'published' =>Color::SUCCESS->value,
+                        'rejected' => Color::DANGER->value,
                     }),
+
                 Tables\Columns\TextColumn::make('deleted_at')
                     ->dateTime()
                     ->sortable()->toggleable(isToggledHiddenByDefault: true),
@@ -108,7 +104,7 @@ class StudyCaseResource extends Resource
     public static function getRelations(): array
     {
         return [
-            //
+            
         ];
     }
 

@@ -30,8 +30,8 @@ class SectorResource extends Resource
                 Select::make('langue')
                     ->required()
                     ->options([
-                        'fr' => 'fr',
-                        'en' => 'en',
+                        'fr' => 'Français',
+                        'en' => 'English',
                     ]),
             ]);
     }
@@ -80,7 +80,7 @@ class SectorResource extends Resource
     public static function getRelations(): array
     {
         return [
-            //
+        
         ];
     }
 

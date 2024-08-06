@@ -40,10 +40,7 @@ class TestimonialResource extends Resource
                     ->columnSpanFull(),
                 Select::make('Langue')
                     ->required()
-                    ->options([
-                        'fr' => 'fr',
-                        'eng' => 'eng',
-                    ]),
+                    ->options(config('studycase.lang')),
                 Forms\Components\Toggle::make('status')
                     ->required(),
             ]);
@@ -66,8 +63,8 @@ class TestimonialResource extends Resource
                 Tables\Columns\TextColumn::make('langue')
                     ->label('Langue')
                     ->color(fn (string $lg): string => match ($lg) {
-                        'fr' => 'fr',
-                        'eng' => 'eng',
+                        'fr' => 'Français',
+                        'en' => 'English',
                     }),
                 Tables\Columns\IconColumn::make('status')
                     ->label('Statut')
@@ -101,7 +98,7 @@ class TestimonialResource extends Resource
     public static function getRelations(): array
     {
         return [
-            //
+            
         ];
     }
 
