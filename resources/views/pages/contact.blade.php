@@ -41,7 +41,7 @@
                           <textarea name="message" placeholder="@lang('property.ct_mes') *" name="message" required>{{ old('message') }}</textarea>
                        </div>
                        <div class="contact-form-btn">
-                          <button type="submit" class="light-blue-btn mr-20" data-bs-dismiss="alert" aria-label="Close">@lang('property.ct_sd')</button>
+                          <button type="submit" class="light-blue-btn mr-20" aria-label="Close">@lang('property.ct_sd')</button>
                        </div>
                     </form>
                  </div>
