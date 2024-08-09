@@ -29,16 +29,16 @@
                     <form id="contact-form" method="POST" action="{{route('contact.send')}}">
                      @csrf
                        <div class="contact-form-input">
-                          <input name="name" type="text" placeholder="@lang('property.ct_np')" value="{{ old('name') }}" required>
+                          <input name="name" type="text" placeholder="@lang('property.ct_np') *" value="{{ old('name') }}" required>
                        </div>
                        <div class="contact-form-input">
-                          <input name="email" type="email" placeholder="@lang('property.ct_em')" value="{{ old('email') }}" required>
+                          <input name="email" type="email" placeholder="@lang('property.ct_em') *" value="{{ old('email') }}" required>
                        </div>
                        <div class="contact-form-input">
-                          <input name="subject" type="text" placeholder="@lang('property.ct_sub')" value="{{ old('subject') }}" required>
+                          <input name="subject" type="text" placeholder="@lang('property.ct_sub') *" value="{{ old('subject') }}" required>
                        </div>
                        <div class="contact-form-input">
-                          <textarea name="message" placeholder="@lang('property.ct_mes')" name="message" required>{{ old('message') }}</textarea>
+                          <textarea name="message" placeholder="@lang('property.ct_mes') *" name="message" required>{{ old('message') }}</textarea>
                        </div>
                        <div class="contact-form-btn">
                           <button type="submit" class="light-blue-btn mr-20" data-bs-dismiss="alert" aria-label="Close">@lang('property.ct_sd')</button>

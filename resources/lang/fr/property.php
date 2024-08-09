@@ -12,7 +12,7 @@ return [
     'guide_utilisateur' => 'Guide utilisateur',
     'etude_cas' => 'Étude de cas',
     'carriere' => 'Carriere',
-    'contact' => 'Contactez nous',
+    'contact' => 'Contactez-nous',
     'decouvrez' => 'Découvrez comment paymetrust',
     'decouvrez_cmt' => 'peut améliorer votre business',
     'en_savoir_plus' => 'En savoir plus',
@@ -76,7 +76,7 @@ return [
     'bs_inte' => 'Besoin de plus d\'information ?',
     'ct_ntr' => 'Contactez notre',
     'eq' => 'équipe',
-    'cne' => 'Contactez nous',
+    'cne' => 'Contactez-nous',
     'cm_col_pay' => 'Commencez à collecter des paiements en ligne',
     'cvma' => 'Créez votre compte marchand',
 

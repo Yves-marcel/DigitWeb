@@ -112,7 +112,7 @@
                            </div>
                         </div>
                         
-                        <div class="tpcta-wrapper text-center">
+                        <div class="tpcta-wrapper text-center tpheader-btn-5 d-none d-md-block ms-2">
                            <a class="light-blue-btn mr-20" href="{{route('contact')}}"
                            data-tf-position="right" data-tf-opacity="100"
                            data-tf-iframe-props="title=Contactez notre équipe" data-tf-transitive-search-params
