@@ -16,9 +16,9 @@
                     <h4 class="contact-title">@lang('property.ct_des')</h4>
                     <p>@lang('property.ct_pro')</p>
                     <div class="contact-social">
-                       <a href="https://www.facebook.com/paymetrust"><i class="fa-brands fa-facebook-f"></i></a>
-                       <a href="https://www.linkedin.com/company/paymetrust"><i class="fa-brands fa-linkedin-in"></i></a>
-                       <a href="https://github.com/Paymetrust"><i class="fa-brands fa-github"></i></a>
+                       <a href="https://www.facebook.com/paymetrust" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+                       <a href="https://www.linkedin.com/company/paymetrust" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+                       <a href="https://github.com/Paymetrust" target="_blank"><i class="fa-brands fa-github"></i></a>
                     </div>
                  </div>
               </div>
