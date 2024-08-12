@@ -3,10 +3,10 @@
 namespace App\Filament\Resources;
 
 use App\Filament\Resources\TestimonialResource\Pages;
-use App\Filament\Resources\TestimonialResource\RelationManagers;
 use App\Models\Testimonial;
 use Filament\Forms;
 use Filament\Forms\Components\FileUpload;
+use Filament\Forms\Components\Select;
 use Filament\Forms\Form;
 use Filament\Resources\Resource;
 use Filament\Tables;
@@ -38,6 +38,9 @@ class TestimonialResource extends Resource
                 Forms\Components\Textarea::make('content')
                     ->required()
                     ->columnSpanFull(),
+                Select::make('Langue')
+                    ->required()
+                    ->options(config('studycase.lang')),
                 Forms\Components\Toggle::make('status')
                     ->required(),
             ]);
@@ -49,14 +52,20 @@ class TestimonialResource extends Resource
             ->columns([
                 Tables\Columns\TextColumn::make('id')->toggleable(isToggledHiddenByDefault: true),
                 Tables\Columns\TextColumn::make('product.name')
-                ->label('Produit')
-                ->toggleable(isToggledHiddenByDefault: true),
+                    ->label('Produit')
+                    ->toggleable(isToggledHiddenByDefault: true),
                 Tables\Columns\TextColumn::make('name')
                     ->label('Nom')
                     ->searchable(),
                 ImageColumn::make('avatar'),
                 Tables\Columns\TextColumn::make('position')
                     ->searchable(),
+                Tables\Columns\TextColumn::make('langue')
+                    ->label('Langue')
+                    ->color(fn (string $lg): string => match ($lg) {
+                        'fr' => 'Français',
+                        'en' => 'English',
+                    }),
                 Tables\Columns\IconColumn::make('status')
                     ->label('Statut')
                     ->boolean(),
@@ -89,7 +98,7 @@ class TestimonialResource extends Resource
     public static function getRelations(): array
     {
         return [
-            //
+            
         ];
     }
 

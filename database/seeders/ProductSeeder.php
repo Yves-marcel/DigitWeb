@@ -3,7 +3,6 @@
 namespace Database\Seeders;
 
 use App\Models\Product;
-use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
 
 class ProductSeeder extends Seeder
@@ -18,19 +17,19 @@ class ProductSeeder extends Seeder
                 'slug' => 'payin',
                 'name' => 'Paiement marchand',
                 'description' => 'Do ut ex laboris aliqua aliqua ut eu.',
-                'logo' => url('images/products/payment.svg')
+                'logo' => url('images/products/payment.svg'),
             ],
             [
                 'slug' => 'payout',
                 'name' => 'Paiement de masse',
                 'description' => 'Do ut ex laboris aliqua aliqua ut eu.',
-                'logo' => url('images/products/payout.svg')
+                'logo' => url('images/products/payout.svg'),
             ],
             [
                 'slug' => 'api',
                 'name' => 'API Direct',
                 'description' => 'Do ut ex laboris aliqua aliqua ut eu.',
-                'logo' => url('images/products/api.svg')
+                'logo' => url('images/products/api.svg'),
             ],
         ];
         foreach ($items as $item) {

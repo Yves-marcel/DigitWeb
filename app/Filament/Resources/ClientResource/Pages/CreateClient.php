@@ -3,7 +3,6 @@
 namespace App\Filament\Resources\ClientResource\Pages;
 
 use App\Filament\Resources\ClientResource;
-use Filament\Actions;
 use Filament\Resources\Pages\CreateRecord;
 use Illuminate\Support\Facades\Artisan;
 
@@ -14,6 +13,7 @@ class CreateClient extends CreateRecord
     protected function mutateFormDataBeforeCreate(array $data): array
     {
         Artisan::call('optimize:clear');
+
         return $data;
     }
 }

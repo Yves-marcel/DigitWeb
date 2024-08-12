@@ -21,7 +21,7 @@
                 </div>
                 <div class="col-lg-6">
                     <div class="about-inner-content">
-                        <h4 class="about-inner-title">Nous facilitons les transactions en Afrique et dans le monde.</h4>
+                        <h4 class="about-inner-title">@lang('property.ab_fa')</h4>
                     </div>
                 </div>
             </div>
@@ -38,7 +38,7 @@
             <div class="col-lg-2 offset-lg-5 col-md-4">
                 <div class="brand-wrapper ">
                     <div class="brand-inner-content">
-                        <h4 class="brand-inner-title">Faites défiler <br> vers le bas</h4>
+                        <h4 class="brand-inner-title">@lang('property.ab_def') <br> @lang('property.ab_ba')</h4>
                         <a href="#our-misson">
                             <i>
                                 <svg width="20" height="30" viewBox="0 0 20 30" fill="none"
@@ -74,13 +74,7 @@
             <div class="col-md-10">
                 <div class="card">
                     <div class="card-body m-4">
-                        <p class="fw-semibold fs-5 line-custom text-dark">Paymetrust est une entreprise spécialisée dans les solutions de paiement et de transfert multicanaux.
-
-                            Agrégateur de services financiers digitaux simples, fiables et sécurisé. Paymetrust se positionne comme acteur majeur dans l’évolution digitale de ses partenaires.
-
-                            Nous proposons nos solutions de paiement et de transfert à la clientèle entreprise évoluant dans des secteurs d’activités divers.
-
-                            Nous sommes opérationnels dans 09 pays qui sont: la Côte d’Ivoire, le Sénégal, le Burkina Faso, le Mali, la Guinée Conakry, le Bénin le Cameroun, le Togo, et bientôt, l’extension  de notre réseau au Gabon, au Niger et en Guinée-Bissau
+                        <p class="fw-semibold fs-5 line-custom text-dark">@lang('property.ab_pmt')
                         </p>
                     </div>
                 </div>
@@ -118,17 +112,17 @@
             <div class="col-lg-4 col-md-6">
                <div class="services-inner-2 mb-30">
                   <div class="services-inner-2-content text-center">
-                     <h4 class="services-inner-2-title">Notre vision</h4>
-                     <p>Bâtir le Hub de Paiement et de Transfert d’argent le plus fiable couvrant les 15 pays d’Afrique francophone à l’horizon 2025.</p>
+                     <h4 class="services-inner-2-title">@lang('property.ab_vi')</h4>
+                     <p>@lang('property.ab_hu')</p>
                   </div>
                </div>
             </div>
             <div class="col-lg-4 col-md-6">
                <div class="services-inner-2 mb-30">
                   <div class="services-inner-2-content text-center">
-                     <h4 class="services-inner-2-title">Notre mission</h4>
+                     <h4 class="services-inner-2-title">@lang('property.ab_vi')</h4>
                      <p>
-                        Nous nous sommes donnés pour mission de garantir un traitement continu, rapide et sécurisé des transactions que nous confient nos partenaires afin d’impacter positivement la croissance de leurs activités.
+                        @lang('property.ab_ns_sm')
                      </p>
                   </div>
                </div>
@@ -136,8 +130,8 @@
             <div class="col-lg-4 col-md-6">
                <div class="services-inner-2 mb-30">
                   <div class="services-inner-2-content text-center">
-                     <h4 class="services-inner-2-title">Nos Valeurs</h4>
-                     <p>Innovation <br> Transparence <br> Sécurité</p>
+                     <h4 class="services-inner-2-title">@lang('property.ab_va')</h4>
+                     <p>@lang('property.ab_ino') <br> @lang('property.ab_trs') <br> @lang('property.ab_secur')</p>
                   </div>
                </div>
             </div>

@@ -11,7 +11,7 @@ use Spatie\Sluggable\SlugOptions;
 
 class HelpdeskCategory extends Model
 {
-    use HasFactory, SoftDeletes, HasUuids, HasSlug;
+    use HasFactory, HasSlug, HasUuids, SoftDeletes;
 
     protected $table = 'helpdesk_categories';
 
@@ -24,15 +24,17 @@ class HelpdeskCategory extends Model
         'status',
     ];
 
-    public function getFaqByCategoryId(){
+    public function getFaqByCategoryId()
+    {
         return HelpdeskQuestion::where('category_id', $this->category_id)->where('status', true)->orderBy('order', 'DESC')->limit(5)->get();
     }
 
-    public function countFaqByCategoryId(){
+    public function countFaqByCategoryId()
+    {
         return HelpdeskQuestion::where('category_id', $this->category_id)->where('status', true)->orderBy('order', 'DESC')->count();
     }
 
-    public function getSlugOptions() : SlugOptions
+    public function getSlugOptions(): SlugOptions
     {
         return SlugOptions::create()
             ->generateSlugsFrom('name')

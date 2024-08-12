@@ -12,7 +12,7 @@ use Spatie\Sluggable\SlugOptions;
 
 class StudyCase extends Model
 {
-    use HasFactory, SoftDeletes, HasSlug, HasUuids;
+    use HasFactory, HasSlug, HasUuids, SoftDeletes;
 
     protected $fillable = [
         'product_id',
@@ -21,18 +21,21 @@ class StudyCase extends Model
         'name',
         'cover',
         'content',
+        'langue',
         'status',
     ];
 
-    public function product(): BelongsTo {
+    public function product(): BelongsTo
+    {
         return $this->belongsTo(Product::class);
     }
 
-    public function sector(): BelongsTo {
+    public function sector(): BelongsTo
+    {
         return $this->belongsTo(Sector::class);
     }
 
-    public function getSlugOptions() : SlugOptions
+    public function getSlugOptions(): SlugOptions
     {
         return SlugOptions::create()
             ->generateSlugsFrom('name')

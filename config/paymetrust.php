@@ -6,23 +6,23 @@ return [
         [
             'name' => 'Lonaci',
             'logo' => 'images/partners/lonaci.jpeg',
-            'website' => '#'
+            'website' => '#',
         ],
         [
             'name' => '1xBet',
             'logo' => 'images/partners/1xbet.png',
-            'website' => '#'
+            'website' => '#',
         ],
         [
             'name' => 'PremierBet',
             'logo' => 'images/partners/premierbet.png',
-            'website' => '#'
+            'website' => '#',
         ],
         [
             'name' => 'Editec',
             'logo' => 'images/partners/editec.png',
-            'website' => '#'
-        ]
-    ]
+            'website' => '#',
+        ],
+    ],
 
 ];
