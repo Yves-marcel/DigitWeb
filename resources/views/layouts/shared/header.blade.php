@@ -46,7 +46,7 @@
                                 <a href="{{ route('pricing') }}"> @lang('property.tarifs')</a>
                              </li>
                             <li class="has-mega-menu">
-                               <a href="{{ route('ressources') }}">@lang('property.ressources')</a>
+                               <a href="#">@lang('property.ressources')</a>
                                <div class="tp-mega-menu tp-submenu submenu">
                                   <div class="row">
                                      <div class="col-xl-6">
@@ -161,6 +161,7 @@
                  <div class="offcanvas__logo logo">
                     <a href="{{ route('/') }}">
                        <img src="{{ asset('brand/logo.png') }}" width="200" alt="Logo">
+
                     </a>
                  </div>
               </div>
