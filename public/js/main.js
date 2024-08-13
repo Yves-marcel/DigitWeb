@@ -185,20 +185,19 @@
         let mobileNavContainer = document.querySelector(".tp-main-menu-mobile");
         mobileNavContainer.innerHTML = navContent;
 
-        $(".has-mega-menu").hover(
-            function () {
-                var submenu = $(this).children(".submenu").fadeIn(800);
-                submenu.attr("style", function (i, style) {
-                    return style + "display: inline-block !important;";
-                });
-            },
-            function () {
-                var submenu = $(this).children(".submenu").fadeOut(800);
+        $(".has-mega-menu").on("click", function (e) {
+            var submenu = $(this).children(".submenu");
+
+            if (submenu.is(":visible")) {
                 submenu.attr("style", function (i, style) {
                     return style + "display: none !important;";
                 });
+            } else {
+                submenu.attr("style", function (i, style) {
+                    return style + "display: inline-block !important;";
+                });
             }
-        );
+        });
 
         let arrow = $(".tp-main-menu-mobile .has-dropdown > a");
 
