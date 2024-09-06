@@ -3264,7 +3264,7 @@ div.test img {
 
 @media only screen and (min-width: 992px) and (max-width: 1199px),
     only screen and (min-width: 768px) and (max-width: 991px),
-    (max-width: 767px),
+    (max-width: 900px),
     only screen and (min-width: 576px) and (max-width: 767px) {
     .header-1 .tp-header-top {
         padding: 20px 0;
@@ -3852,7 +3852,8 @@ div.test img {
 }
 @media only screen and (min-width: 1200px) and (max-width: 1399px) {
     .tptransparent__header-4 .header-sticky {
-        width: 1140px;
+        /* width: 1140px; */
+        width: 140px;
     }
 }
 @media only screen and (min-width: 992px) and (max-width: 1199px) {
@@ -3897,7 +3898,6 @@ div.test img {
         margin-left: -15px;
     }
 }
-
 .tpheader-btn-5 a {
     background: #377dff;
     border-radius: 4px;

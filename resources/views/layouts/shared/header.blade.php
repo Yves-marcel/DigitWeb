@@ -1,5 +1,5 @@
 <header>
-    <div id="header-sticky" class="tptransparent__header header-green header-spaces">
+    <div id="header-sticky" class="tptransparent__header header-green header-spaces col-lg-12">
        <div class="container">
           <div class="tp-mega-menu-wrapper">
              <div class="row align-items-center">
@@ -10,14 +10,14 @@
                       </a>
                    </div>
                 </div>
-                <div class="col-xl-5 col-lg-5  d-none d-xl-block">
+                <div class="col-xl-6 col-lg-5  d-none d-xl-block">
                    <div class="tpmenu__area main-mega-menu ms-1">
                       <nav class="tp-main-menu-content">
                          <ul> 
                             <li class="has-mega-menu">
                                <a href="#">@lang('property.solutions')</a>
                                <div class="tp-submenu submenu has-homemenu tp-mega-menu solutions">
-                                  <div class="row gx-6 row-cols-1 row-cols-md-2 row-cols-xl-5">
+                                  <div class="row gx-6 row-cols-1 row-cols-md-2 row-cols-xl-4">
                                     <a href="{{ route('products.payment') }}" class="col-md-4 homemenu has-mega-menu">
                                         <img class="rounded" width="100" src="{{ asset('images/products/payment.svg') }}" alt="Paiement en ligne">
                                         <div class="demo-name">
@@ -30,12 +30,12 @@
                                             <span>@lang('property.transfert_argent')</span>
                                         </div>
                                     </a>
-                                    <a target="_blank" href="https://documenter.getpostman.com/view/16390052/Tzedg4ca" class="col-md-4 homemenu">
+                                    {{-- <a target="_blank" href="https://documenter.getpostman.com/view/16390052/Tzedg4ca" class="col-md-4 homemenu">
                                         <img class="rounded" width="100" src="{{ asset('images/products/api.svg') }}" alt="API Direct">
                                         <div class="demo-name">
                                             <span>@lang('property.api')</span>
                                         </div>
-                                    </a>
+                                    </a> --}}
                                   </div>
                                </div>
                             </li>
@@ -45,9 +45,16 @@
                              <li>
                                 <a href="{{ route('pricing') }}"> @lang('property.tarifs')</a>
                              </li>
-                            <li class="has-mega-menu">
+                             <li>
+                              <a href="https://paymetrust.breezy.hr" target="_blank"> @lang('property.carriere')</a>
+                            </li>
+                            <li>
+                              <a href="{{ route('studies-cases') }}"> @lang('property.etude_cas')</a>
+                            </li>
+
+                            {{-- <li class="has-mega-menu">
                                <a href="#">@lang('property.ressources')</a>
-                               <div class="tp-mega-menu tp-submenu submenu">
+                               {{-- <div class="tp-mega-menu tp-submenu submenu">
                                   <div class="row">
                                      <div class="col-xl-6">
                                         <div class="tp-menu-banner">
@@ -95,13 +102,13 @@
                                         </div>
                                      </div>
                                   </div>
-                               </div>
-                            </li>
+                               </div> 
+                            </li> --}}
                          </ul>
                       </nav>
                    </div>
                 </div>
-                <div class="col-xl-5 col-lg-6 col-sm-8 col-6">
+                <div class="col-xl-4 col-lg-6 col-sm-8 col-6">
                     <div class="tpheader__right  d-flex align-items-center justify-content-end">
                         <div class="d-flex align-items-center">
                             <div class="tpheader-btn-5 d-none d-md-block ms-2">
