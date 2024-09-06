@@ -74,7 +74,7 @@
             </div>
         </div>
         <div class="row">
-            <div class="col-lg-4 col-sm-6">
+            <div class="col-lg-6 col-sm-6">
                 <div class="tpseo p-relative mb-40">
                     <div class="tpseo-bg"></div>
                     <div class="tpseo-content">
@@ -92,7 +92,7 @@
                     </div>
                 </div>
             </div>
-            <div class="col-lg-4 col-sm-6">
+            <div class="col-lg-6 col-sm-6">
                 <div class="tpseo p-relative mb-40">
                     <div class="tpseo-bg tpseo-bg2"></div>
                     <div class="tpseo-content">
@@ -110,7 +110,7 @@
                     </div>
                 </div>
             </div>
-            <div class="col-lg-4 col-sm-6">
+            {{-- <div class="col-lg-4 col-sm-6">
                 <div class="tpseo p-relative mb-40">
                     <div class="tpseo-bg tpseo-bg3"></div>
                     <div class="tpseo-content">
@@ -126,7 +126,7 @@
                         <img src="{{ asset('images/products/api.svg') }}" width="150" alt="API Direct">
                     </div>
                 </div>
-            </div>
+            </div> --}}
         </div>
     </div>
 </section>
@@ -145,35 +145,43 @@
             </div>
         </div>
         <div class="row">
-            <div class="col-lg-4 col-md-4">
+            <div class="col-lg-3 col-md-4">
                 <div class="funfact d-flex align-items-start justify-content-center mb-30">
                     <div class="funfact-content">
-                        <h3 class="funfact-count">
-                            <span data-purecounter-duration="1" data-purecounter-end="890" class="purecounter"></span>
-                            M+
-                        </h3>
-                        <p><span>@lang('property.enc') </span> @lang('property.effec')</p>
+                        <h4 class="funfact-count">
+                           +<span data-purecounter-duration="1" data-purecounter-end="5" class="purecounter"></span>
+                            M
+                        </h4>
+                        <p><span>@lang('property.enc') </span></p>
                     </div>
                 </div>
             </div>
-            <div class="col-lg-4 col-md-4">
+            <div class="col-lg-3 col-md-4">
                 <div class="funfact d-flex align-items-start justify-content-center mb-30">
                     <div class="funfact-content">
-                        <h3 class="funfact-count">
-                            <span data-purecounter-duration="1" data-purecounter-end="200" class="purecounter"></span>
-                            M+
-                        </h3>
-                        <p><span> @lang('property.regl')</span> @lang('property.effec')</p>
+                        <h4 class="funfact-count">
+                            +<span data-purecounter-duration="1" data-purecounter-end="11" class="purecounter"></span>
+                        </h4>
+                        <p><span> @lang('property.regl')</span></p>
                     </div>
                 </div>
             </div>
-            <div class="col-lg-4 col-md-4">
+            <div class="col-lg-3 col-md-4">
                 <div class="funfact d-flex align-items-start justify-content-center mb-30">
                     <div class="funfact-content">
-                        <h3 class="funfact-count">
-                            <span data-purecounter-duration="1" data-purecounter-end="99" class="purecounter"></span>
-                            +
-                        </h3>
+                        <h4 class="funfact-count">
+                            +<span data-purecounter-duration="1" data-purecounter-end="65" class="purecounter"></span>
+                        </h4>
+                        <p><span> @lang('property.npay') </span></p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-4">
+                <div class="funfact d-flex align-items-start justify-content-center mb-30">
+                    <div class="funfact-content">
+                        <h4 class="funfact-count">
+                            <span data-purecounter-duration="1" data-purecounter-end="95" class="purecounter"></span>%
+                        </h4>
                         <p><span> @lang('property.ts') </span></p>
                     </div>
                 </div>
@@ -199,7 +207,7 @@
             <div class="row">
                 <div class="col-lg-3 col-md-6">
                     <div class="tpprocess__item p-relative mb-40">
-                        <div class="tpprocess__wrapper">
+                        <div class="tpprocess__wrapper tpprocess__one">
                             <span class="tpprocess__count mb-25">1</span>
                             <h4 class="tpprocess__title fw-bold">
                                 @lang('property.p_en_moin')
@@ -219,6 +227,23 @@
                         <div class="tpprocess__wrapper tpprocess__two">
                             <span class="tpprocess__count mb-25">2</span>
                             <h4 class="tpprocess__title fw-bold">
+                                @lang('property.Intg')
+                            </h4>
+                        </div>
+                        <div class="tpprocess-shape-two d-none d-lg-block">
+                            <svg width="112" height="15" viewBox="0 0 112 15" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path class="line-dash-path" d="M1 6.43536C18.4695 13.1544 64.9267 21.5244 111 1.25212"
+                                    stroke="#A6A8B0" stroke-dasharray="4 5" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="tpprocess__item p-relative ml-30 mb-40">
+                        <div class="tpprocess__wrapper tpprocess__three">
+                            <span class="tpprocess__count mb-25">3</span>
+                            <h4 class="tpprocess__title fw-bold">
                                 @lang('property.rever_fond')
                             </h4>
                         </div>
@@ -233,8 +258,8 @@
                 </div>
                 <div class="col-lg-3 col-md-6">
                     <div class="tpprocess__item p-relative ml-55 mb-40">
-                        <div class="tpprocess__wrapper tpprocess__three">
-                            <span class="tpprocess__count mb-25">3</span>
+                        <div class="tpprocess__wrapper tpprocess__four">
+                            <span class="tpprocess__count mb-25">4</span>
                             <h4 class="tpprocess__title fw-bold">
                                 @lang('property.moyen_mult')
                             </h4>
@@ -250,8 +275,8 @@
                 </div>
                 <div class="col-lg-3 col-md-6">
                     <div class="tpprocess__item d-flex justify-content-end mb-40">
-                        <div class="tpprocess__wrapper tpprocess__four">
-                            <span class="tpprocess__count mb-25">4</span>
+                        <div class="tpprocess__wrapper tpprocess__five">
+                            <span class="tpprocess__count mb-25">5</span>
                             <h4 class="tpprocess__title fw-bold">
                                 @lang('property.accep')
                             </h4>
@@ -262,6 +287,39 @@
         </div>
     </div>
 </section>
+<div class="container-fluid bg-light py-5">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-8 text-center text-white">
+                <h2 class="fs-1 fw-bold text-dark">@lang('property.pkoi_solu')</h2>
+            </div>
+        </div>
+        <div class="row py-4">
+            <div class="col text-center">
+                <a href="#" class="py-2 text-decoration-none">
+                    <img src="{{ asset('images/icons/fast.png') }}" width="120" alt="Intégration rapide.">
+                    <h6 class="mb-0 fw-bold text-secondary pt-3">@lang('property.int_ra') <span class="text-secondary fw-normal">
+                        @lang('property.int_low')</span></h6>
+                </a>
+            </div>
+            <div class="col text-center">
+                <a href="#" class="py-2 text-decoration-none">
+                    <img src="{{ asset('images/icons/transparent.png') }}" width="120"
+                        alt="Tarification simple et transparente">
+                    <h6 class="mb-0 fw-bold text-secondary pt-3">@lang('property.tari_sim_tr') <span
+                            class="text-secondary fw-normal">@lang('property.frai_inte')</span></h6>
+                </a>
+            </div>
+            <div class="col text-center">
+                <a href="#" class="py-2 text-decoration-none">
+                    <img src="{{ asset('images/icons/conformite.png') }}" width="120" alt="Conformité parfaite.">
+                    <h6 class="mb-0 fw-bold text-secondary pt-3">@lang('property.con_par')<span
+                            class="text-secondary fw-normal"> @lang('property.solu_psd')</span></h6>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
 
 
 <section class="award-area tp-large-box award-bg pt-50 p-relative fix"
@@ -341,7 +399,7 @@
                         <div class="tpdrive-content text-center">
                             <h5 class="tpdrive-title mb-20">@lang('property.solu_pay') <br>@lang('property.afr_mondiale') </h5>
                             <div class="row pb-40">
-                                <div class="col-md-4">
+                                <div class="col-md-3">
                                     <div class="d-flex align-items-center">
                                         <i class="ti ti-circle-check-filled fs-2"></i>
                                         <p class="m-0 ms-2"> @lang('property.plus_p') </p>
@@ -353,7 +411,7 @@
                                         <p class="m-0 ms-2">@lang('property.plus_moyen_p')</p>
                                     </div>
                                 </div>
-                                <div class="col-md-4">
+                                <div class="col-md-5">
                                     <div class="d-flex align-items-center">
                                         <i class="ti ti-circle-check-filled fs-2"></i>
                                         <p class="m-0 ms-2">@lang('property.dev_en_compte')</p>
@@ -392,7 +450,7 @@
                     <div class="tpdrive-wrapper ml-100">
                         <div class="tpdrive-content">
                             <h5 class="tpdrive-title mb-15">@lang('property.ges_simpl')</h5>
-                            <p>@lang('property.eff_remb')</p>
+                            <p>@lang('property.eff_rembb')</p>
                         </div>
                     </div>
                 </div>
@@ -406,7 +464,7 @@
     </div>
 </section>
 
-<section class="bg-light">
+{{-- <section class="bg-light">
     <div class="container-fluid py-5 pb-0">
         <div class="container">
             <div class="row justify-content-center">
@@ -486,12 +544,12 @@
             </div>
         </div>
     </div>
-</section>
+</section> --}}
 
 <section class="drive-area p-relative drive-section-bottom pt-70">
     <div class="container">
         <div class="tp-drive-shape p-relative">
-            <div class="row drive-section-bottom mb-200">
+            {{-- <div class="row drive-section-bottom mb-200">
                 <div class="col-lg-6">
                     <div class="tpdrive-thumb p-relative ml-100">
                         <img src="{{ asset('images/integration.png') }}" width="300"
@@ -506,13 +564,13 @@
                         </div>
                     </div>
                 </div>
-            </div>
+            </div> --}}
             <div class="drive-big-shape d-none d-lg-block">
-                <svg width="1172" height="600" viewBox="0 0 1172 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+                {{-- <svg width="1172" height="600" viewBox="0 0 1172 600" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <path class="line-dash-path"
                         d="M1 0V280.251C1 291.296 9.95431 300.251 21 300.251H1151C1162.05 300.251 1171 309.205 1171 320.251V600"
                         stroke="#BDC1C6" stroke-dasharray="5 5" />
-                </svg>
+                </svg> --}}
                 <div class="drive-shape">
                     <div class="drive-big-shape-one wow bounceIn" data-wow-delay=".5s" data-wow-duration=".3s">
                         <img src="{{ asset('img/shape/side-line-1.png') }}" alt="">
@@ -688,7 +746,7 @@
         <div class="row justify-content-center">
             <div class="col-lg-8">
                 <div class="tpsection-wrapper text-center mb-50">
-                    <p>@lang('property.bs_inte')</p>
+                    {{-- <p>@lang('property.bs_inte')</p> --}}
                     <h2 class="tpsection-title-two">@lang('property.ct_ntr')<br>
                         <span class="big-shape2">
                             @lang('property.eq')

@@ -44,7 +44,7 @@
                          <ul>
                             <li><a href="{{ route('pricing') }}">@lang('property.tarifs')</a></li>
                             <li><a target="_blank" href="https://documenter.getpostman.com/view/16390052/Tzedg4ca">@lang('property.dev')</a></li>
-                            <li><a href="{{ asset('documents/guide-back-office-marchand_FR_V2.6.pdf') }}" download>@lang('property.guide_utilisateur')</a></li>
+                            {{-- <li><a href="{{ asset('documents/guide-back-office-marchand_FR_V2.6.pdf') }}" download>@lang('property.guide_utilisateur')</a></li> --}}
                             <li><a href="{{ route('studies-cases') }}">@lang('property.etude_cas')</a></li>
                             <li><a href="{{ route('ressources') }}">@lang('property.re_gra')</a></li>
                          </ul>
@@ -60,8 +60,8 @@
                              <li><a href="https://paymetrust.breezy.hr/" target="_blank">@lang('property.carriere')</a></li>
                              <li><a href="{{ route('terms.cgu') }}">@lang('property.cdu')</a></li>
                              <li><a href="{{ route('terms.politique') }}">@lang('property.plt')</a></li>
-                             <li><a href="{{ route('terms.mentions') }}">@lang('property.ml')</a></li>
                              <li><a href="{{ route('terms.cookies') }}">@lang('property.cookies')</a></li>
+                             <li><a href="{{ route('terms.mentions') }}">@lang('property.ml')</a></li>
                           </ul>
                        </div>
                     </div>
@@ -93,7 +93,7 @@
              <div class="row">
                 <div class="col-lg-12">
                    <div class="footer-widget-copyright footer-widget-copyright2 text-center">
-                      <span>@lang('property.foot').</span>
+                      <span>© <?php echo date("Y");?> @lang('property.foot').</span>
                    </div>
                 </div>
              </div>

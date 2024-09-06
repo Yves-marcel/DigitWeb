@@ -118,14 +118,13 @@
                               <button  class="offcanvas-open-btn"><i class="fa-solid fa-bars"></i></button>
                            </div>
                         </div>
-                        
-                        <div class="tpcta-wrapper text-center tpheader-btn-5 d-none d-md-block ms-2">
-                           <a class="light-blue-btn mr-20" href="{{route('contact')}}"
+                        <div id="ctpmt" class="tpcta-wrapper text-center tpheader-btn-3 d-none d-md-block ms-2">
+                           <a class="light-blue-btn-head" href="{{route('contact')}}"
                            data-tf-position="right" data-tf-opacity="100"
                            data-tf-iframe-props="title=Contactez notre équipe" data-tf-transitive-search-params
                            data-tf-medium="snippet">@lang('property.cne')</a> 
                        </div>
-                         <div id="lang" class="dropdown">
+                        <div id="lang" class="dropdown">
                            
                            <button id="languageDropdown" class="btn btn-light dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
                               <svg class="child-1" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">

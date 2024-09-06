@@ -32,14 +32,17 @@
 <!-- breadcrumb-about-area-end -->
 
 <!-- brand-area-start -->
+<br>
+<br>
+<br>
 <section class="brand-area pb-50">
     <div class="container-fluid">
         <div class="row align-items-center">
             <div class="col-lg-2 offset-lg-5 col-md-4">
                 <div class="brand-wrapper ">
-                    <div class="brand-inner-content">
-                        <h4 class="brand-inner-title">@lang('property.ab_def') <br> @lang('property.ab_ba')</h4>
-                        <a href="#our-misson">
+                    {{-- <div class="brand-inner-content">
+                        {{-- <h4 class="brand-inner-title"> <br></h4> --}}
+                        {{-- <a href="#our-misson">
                             <i>
                                 <svg width="20" height="30" viewBox="0 0 20 30" fill="none"
                                     xmlns="http://www.w3.org/2000/svg">
@@ -49,8 +52,8 @@
                                         stroke-width="1.5" />
                                 </svg>
                             </i>
-                        </a>
-                    </div>
+                        </a> 
+                    </div> --}}
                 </div>
             </div>
             <div class="col-lg-5 col-md-8">
@@ -62,6 +65,12 @@
                     @endforeach
                 </div>
             </div>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
         </div>
     </div>
 </section>
@@ -109,6 +118,7 @@
             </div>
         </div>
         <div class="row mt-110">
+            {{-- <div><h3 class="text-center">Nous sommes le hub du paiement rapide et sécurisé</h3></div> --}}
             <div class="col-lg-4 col-md-6">
                <div class="services-inner-2 mb-30">
                   <div class="services-inner-2-content text-center">
@@ -120,7 +130,7 @@
             <div class="col-lg-4 col-md-6">
                <div class="services-inner-2 mb-30">
                   <div class="services-inner-2-content text-center">
-                     <h4 class="services-inner-2-title">@lang('property.ab_vi')</h4>
+                     <h4 class="services-inner-2-title">@lang('property.ab_mi')</h4>
                      <p>
                         @lang('property.ab_ns_sm')
                      </p>
@@ -143,3 +153,4 @@
 
 @push('scripts')
 @endpush
+
