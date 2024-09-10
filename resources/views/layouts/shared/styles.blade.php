@@ -11,7 +11,9 @@
 <link rel="stylesheet" href="{{ asset('css/style.css') }}">
 
 <!-- Start of paymetrust7753 Zendesk Widget script -->
-{!! env('ZENDESK_SNIPPET') !!}
+{{-- {!! env('ZENDESK_SNIPPET') !!} --}}
+<script id="ze-snippet" src="https://static.zdassets.com/ekr/snippet.js?key={!! env('ZENDESK_SNIPPET') !!}"></script>
+{{-- <script id="ze-snippet" src="https://static.zdassets.com/ekr/snippet.js?key=704383d5-7f4c-415c-bc94-8786714af471"> </script>  --}}
 <!-- End of paymetrust7753 Zendesk Widget script --> 
 
 {{-- <script type="text/javascript">window.$crisp=[];window.CRISP_WEBSITE_ID="11b14705-6d50-4730-81f6-851963c401c9";(function(){d=document;s=d.createElement("script");s.src="https://client.crisp.chat/l.js";s.async=1;d.getElementsByTagName("head")[0].appendChild(s);})();</script> --}}

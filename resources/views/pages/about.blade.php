@@ -122,6 +122,7 @@
             <div class="col-lg-4 col-md-6">
                <div class="services-inner-2 mb-30">
                   <div class="services-inner-2-content text-center">
+                    <img src="{{ asset('images/icons/fast.png') }}" width="120" alt="Intégration rapide.">
                      <h4 class="services-inner-2-title">@lang('property.ab_vi')</h4>
                      <p>@lang('property.ab_hu')</p>
                   </div>
@@ -130,6 +131,7 @@
             <div class="col-lg-4 col-md-6">
                <div class="services-inner-2 mb-30">
                   <div class="services-inner-2-content text-center">
+                    <img src="{{ asset('images/icons/fast.png') }}" width="120" alt="Intégration rapide.">
                      <h4 class="services-inner-2-title">@lang('property.ab_mi')</h4>
                      <p>
                         @lang('property.ab_ns_sm')
@@ -140,6 +142,7 @@
             <div class="col-lg-4 col-md-6">
                <div class="services-inner-2 mb-30">
                   <div class="services-inner-2-content text-center">
+                    <img src="{{ asset('images/icons/fast.png') }}" width="120" alt="Intégration rapide.">
                      <h4 class="services-inner-2-title">@lang('property.ab_va')</h4>
                      <p>@lang('property.ab_ino') <br> @lang('property.ab_trs') <br> @lang('property.ab_secur')</p>
                   </div>

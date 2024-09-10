@@ -10,15 +10,48 @@
            <div class="row">
               <div class="col-lg-12">
                 <div class="portfolio-inner-2 text-center mb-50">
-                    <h4 class="portfolio-inner-2-head fs-1">@lang('property.pri_ta')<br> @lang('property.pri_tf') <br> @lang('property.pri_s')</h4>
-                    <p>@lang('property.pris_pas') <br> @lang('property.pri_av')</p>
+                    <h4 class="portfolio-inner-2-head fs-1">@lang('property.pri_ta')</h4>
+                    <p>@lang('property.pris_pas')</p>
                 </div>
               </div>
            </div>
         </div>
      </section>
-
-     <section class="about-area p-relative pt-170 pb-180">
+     <div class="container">
+      <div class="row">
+         <div class="portfolio-inner-2 text-center mb-50">
+            <h4 class="portfolio-inner-2-head fs-1">@lang('property.pri_cardh')</h4>
+            <p>@lang('property.pri_cardp')</p>
+        </div>
+        <div class="col-md-4">
+          <div class="card mb-15" style="width: 23rem; height:20rem;">
+            <img src="{{ asset('images/pricing/one.jpg') }}" alt="">
+            <div class="card-body">
+              <h5 class="card-title">@lang('property.pri_casea')</h5>
+            </div>
+          </div>
+        </div>
+    
+        <div class="col-md-4">
+          <div class="card mb-15" style="width: 23rem; height:20rem;">
+            <img src="{{ asset('images/pricing/one.jpg') }}" alt="">
+            <div class="card-body">
+              <h5 class="card-title">@lang('property.pri_caseb')</h5>
+            </div>
+          </div>
+        </div>
+    
+        <div class="col-md-4">
+          <div class="card" style="width: 23rem; height:20rem;">
+            <img src="{{ asset('images/pricing/one.jpg') }}" alt="">
+            <div class="card-body">
+              <h5 class="card-title">@lang('property.pri_casec')</h5>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+     {{-- <section class="about-area p-relative pt-170 pb-180">
         <div class="fix">
            <div class="container-fluid">
               <div class="row align-items-center">
@@ -59,7 +92,7 @@
               </ul>
            </div>
         </div>
-     </section>
+     </section> --}}
 
      @include('components.interconnected')
 

@@ -15,8 +15,8 @@
                 </div>
                 <div class="col-xl-7 col-lg-6">
                     <div class="banner-5-content p-relative">
-                        <h4 class="banner-4-title fs-1">@lang('property.envoy_cli')</h4>
-                        <p>@lang('property.solu_tous')</p>
+                        <h4 class="banner-4-title fs-1">@lang('property.envoy_clit')</h4>
+                        <p>@lang('property.solu_fortous')</p>
                         
                     </div>
                 </div>
@@ -32,24 +32,24 @@
             <div class="col-lg-4 col-md-6">
                 <div class="services-item-4 text-center">
                     <div class="services-content-4">
-                        <h5 class="title text-white">@lang('property.sl_con')</h5>
-                        <p class="text-white">@lang('property.sl_con_acss')</p>
+                        <h5 class="title text-white">@lang('property.sl_conp')</h5>
+                        <p class="text-white">@lang('property.sl_con_acssp')</p>
                     </div>
                 </div>
             </div>
             <div class="col-lg-4 col-md-6">
                 <div class="services-item-4 text-center">
                     <div class="services-content-4">
-                        <h5 class="title text-white">@lang('property.integra')</h5>
-                        <p class="text-white">@lang('property.integr_acc_moy')</p>
+                        <h5 class="title text-white">@lang('property.integrap')</h5>
+                        <p class="text-white">@lang('property.integr_acc_moyp')</p>
                     </div>
                 </div>
             </div>
             <div class="col-lg-4 col-md-6">
                 <div class="services-item-4 text-center">
                     <div class="services-content-4">
-                        <h5 class="title text-white">@lang('property.moy_mo')</h5>
-                        <p class="text-white">@lang('property.meil_ac') <br> @lang('property.ex_cli')</p>
+                        <h5 class="title text-white">@lang('property.moy_mop')</h5>
+                        <p class="text-white">@lang('property.meil_acp')</p>
                     </div>
                 </div>
             </div>
@@ -61,8 +61,8 @@
     <div class="container">
         <div class="row justify-content-center">
             <div class="col-md-6 text-center text-dark">
-                <h2 class="fs-1 fw-bold text-dark">@lang('property.pk_pmt_eff')</h2>
-                <p class="py-3 text-secondary">@lang('property.pmt_moy_plus')</p>
+                <h2 class="fs-1 fw-bold text-dark">@lang('property.pk_pmt_effp')</h2>
+                <p class="py-3 text-secondary">@lang('property.pmt_moy_plust')</p>
             </div>
         </div>
         <div class="row py-4">
@@ -95,7 +95,7 @@
         <div class="row">
             <div class="col-lg-12">
                 <div class="tpsection__wrapper text-center mb-70">
-                    <h3 class="tpsection__title fs-2">@lang('property.cm_uti_notr')</h3>
+                    <h3 class="tpsection__title fs-2">@lang('property.cm_uti_notrt')</h3>
                 </div>
             </div>
         </div>
@@ -108,7 +108,7 @@
                     <div class="tpprocess__item p-relative mb-40">
                         <div class="tpprocess__wrapper">
                             <span class="tpprocess__count mb-25">1</span>
-                            <h4 class="tpprocess__title">@lang('property.cvma')</h4>
+                            <h4 class="tpprocess__title">@lang('property.cvmat')</h4>
                         </div>
                         <div class="tpprocess-shape-one d-none d-md-block">
                             <svg width="112" height="15" viewBox="0 0 112 15" fill="none"
@@ -303,11 +303,26 @@
     <div class="container">
         <div class="tp-drive-shape p-relative">
             <div class="row drive-section-bottom justify-content-center mb-200">
-                <div class="col-lg-8">
-                    <div class="tpdrive-wrapper mt-10 ml-55 mr-95">
-                        <div class="tpdrive-content text-center">
-                            <h5 class="tpdrive-title mb-20">@lang('property.pr_loc_inter')</h5>
-                            <p>@lang('property.plsr_moy_pay')</p>
+                <div class="tpdrive-content text-center">
+                    <h5 class="tpdrive-title mb-20">@lang('property.solu_pay') <br>@lang('property.afr_mondiale') </h5>
+                    <div class="row pb-40">
+                        <div class="col-md-3">
+                            <div class="d-flex align-items-center">
+                                <i class="ti ti-circle-check-filled fs-2"></i>
+                                <p class="m-0 ms-2"> @lang('property.plus_p') </p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="d-flex align-items-center">
+                                <i class="ti ti-circle-check-filled fs-2"></i>
+                                <p class="m-0 ms-2">@lang('property.plus_moyen_p')</p>
+                            </div>
+                        </div>
+                        <div class="col-md-5">
+                            <div class="d-flex align-items-center">
+                                <i class="ti ti-circle-check-filled fs-2"></i>
+                                <p class="m-0 ms-2">@lang('property.dev_en_compte')</p>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -339,9 +354,9 @@
                 <div class="col-lg-7">
                     <div class="tpdrive-wrapper ml-100">
                         <div class="tpdrive-content">
-                            <h5 class="tpdrive-title mb-15">@lang('property.dp_ordi')</h5>
+                            <h5 class="tpdrive-title mb-15">@lang('property.dp_ordit')</h5>
                             <p>
-                                @lang('property.ns_cyons')
+                                @lang('property.ns_cyonstr')
                             </p>
                         </div>
                     </div>

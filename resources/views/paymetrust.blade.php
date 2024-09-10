@@ -191,7 +191,7 @@
 </section>
 <!-- funfact-area-end -->
 
-<section class="process__area pt-50">
+{{-- <section class="process__area pt-50">
     <div class="container">
         <div class="row">
             <div class="col-lg-12">
@@ -286,35 +286,44 @@
             </div>
         </div>
     </div>
-</section>
-<div class="container-fluid bg-light py-5">
+</section> --}}
+<div class="pb-45">
     <div class="container">
         <div class="row justify-content-center">
             <div class="col-md-8 text-center text-white">
-                <h2 class="fs-1 fw-bold text-dark">@lang('property.pkoi_solu')</h2>
+                <br><br><h2 class="fs-1 fw-bold text-dark">@lang('property.pk')</h2>
             </div>
         </div>
         <div class="row py-4">
             <div class="col text-center">
                 <a href="#" class="py-2 text-decoration-none">
                     <img src="{{ asset('images/icons/fast.png') }}" width="120" alt="Intégration rapide.">
-                    <h6 class="mb-0 fw-bold text-secondary pt-3">@lang('property.int_ra') <span class="text-secondary fw-normal">
-                        @lang('property.int_low')</span></h6>
+                    <h4 class="tpprocess__title fw-bold">@lang('property.p_en_moin')</h4>
                 </a>
             </div>
             <div class="col text-center">
                 <a href="#" class="py-2 text-decoration-none">
                     <img src="{{ asset('images/icons/transparent.png') }}" width="120"
                         alt="Tarification simple et transparente">
-                    <h6 class="mb-0 fw-bold text-secondary pt-3">@lang('property.tari_sim_tr') <span
-                            class="text-secondary fw-normal">@lang('property.frai_inte')</span></h6>
+                    <h4 class="tpprocess__title fw-bold">@lang('property.Intg')</h4>
                 </a>
             </div>
             <div class="col text-center">
                 <a href="#" class="py-2 text-decoration-none">
                     <img src="{{ asset('images/icons/conformite.png') }}" width="120" alt="Conformité parfaite.">
-                    <h6 class="mb-0 fw-bold text-secondary pt-3">@lang('property.con_par')<span
-                            class="text-secondary fw-normal"> @lang('property.solu_psd')</span></h6>
+                    <h4 class="tpprocess__title fw-bold">@lang('property.rever_fond')</h4>
+                </a>
+            </div>
+            <div class="col text-center">
+                <a href="#" class="py-2 text-decoration-none">
+                    <img src="{{ asset('images/icons/conformite.png') }}" width="120" alt="Conformité parfaite.">
+                    <h4 class="tpprocess__title fw-bold">@lang('property.moyen_mult')</h4>
+                </a>
+            </div>
+            <div class="col text-center">
+                <a href="#" class="py-2 text-decoration-none">
+                    <img src="{{ asset('images/icons/conformite.png') }}" width="120" alt="Conformité parfaite.">
+                    <h4 class="tpprocess__title fw-bold">@lang('property.accep')</h4>
                 </a>
             </div>
         </div>
@@ -414,7 +423,7 @@
                                 <div class="col-md-5">
                                     <div class="d-flex align-items-center">
                                         <i class="ti ti-circle-check-filled fs-2"></i>
-                                        <p class="m-0 ms-2">@lang('property.dev_en_compte')</p>
+                                        <p class="m-0 ms-2">@lang('property.dev_en_compte')okok</p>
                                     </div>
                                 </div>
                             </div>

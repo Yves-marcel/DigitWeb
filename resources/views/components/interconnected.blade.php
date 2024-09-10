@@ -5,7 +5,7 @@
             <div class="col-lg-10">
                 <div class="tpsection-wrapper text-center pb-60">
                     <h2 class="tpsection-title-two fs-4 pt-30">
-                       @lang('property.notre_guichet')
+                       @lang('property.notre_guichetr')
                     </h2>
                 </div>
             </div>
