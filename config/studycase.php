@@ -1,18 +1,19 @@
 <?php
+
 return [
-    "status"=> [
+    'status' => [
         'draft' => 'Draft',
         'reviewing' => 'Reviewing',
         'published' => 'Published',
     ],
-    "lang"=> [
+    'lang' => [
         'fr' => 'Français',
         'en' => 'English',
     ],
-    "color"=>[
+    'color' => [
         'draft' => 'gray',
         'reviewing' => 'warning',
         'published' => 'success',
         'rejected' => 'danger',
-    ]
+    ],
 ];

@@ -10,15 +10,15 @@ use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\Facades\Session;
 
 class ContactController extends Controller
-{    
+{
     public function showForm()
     {
-        
+
         return view('pages.contact');
     }
 
     public function sendEmail(Request $request)
-    { 
+    {
         $selectedLanguage = (Session::get('locale'));
         $validatedData = $request->validate([
             'name' => 'required|string|max:255',
@@ -29,27 +29,24 @@ class ContactController extends Controller
 
         try {
             Mail::to('contact@paymetrust.net')->send(new ContactMail($validatedData));
-            if($selectedLanguage=='fr'){
+            if ($selectedLanguage == 'fr') {
                 return new JsonResponse(['success' => 'Votre message a été envoyé avec succès.']);
-            }
-            elseif($selectedLanguage=='en'){
+            } elseif ($selectedLanguage == 'en') {
                 return new JsonResponse(['success' => 'Your message has been sent successfully.']);
 
             }
 
-            
         } catch (\Exception $e) {
             Log::error('Échec de l\'envoi du mail : '.$e->getMessage());
 
-            if($selectedLanguage=='fr'){
+            if ($selectedLanguage == 'fr') {
                 return new JsonResponse(['error' => 'Une erreur est survenue lors de l\'envoi de votre message. Veuillez réessayer plus tard.'], 500);
 
-            }elseif($selectedLanguage=='en'){
+            } elseif ($selectedLanguage == 'en') {
                 return new JsonResponse(['error' => 'An error occured while sending your message. Please try again later.'], 500);
 
             }
 
-            
         }
     }
 }

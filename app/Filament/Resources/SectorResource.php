@@ -29,7 +29,7 @@ class SectorResource extends Resource
                     ->maxLength(255),
                 Select::make('langue')
                     ->required()
-                    ->options(config('studycase.lang'))
+                    ->options(config('studycase.lang')),
             ]);
     }
 
@@ -77,7 +77,7 @@ class SectorResource extends Resource
     public static function getRelations(): array
     {
         return [
-        
+
         ];
     }
 
