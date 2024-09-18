@@ -89,7 +89,7 @@
                              </div>
                           </div>
                        </li>
-                       <li>
+                       {{-- <li>
                           <div class="location">
                              <div class="location-icon">
                                 <span>
@@ -112,9 +112,9 @@
                              {{-- <div class="location-content">
                                 <h4 class="location-title">Burkina Faso</h4>
                                 <p><a target="_blank" href="#">Lorem ipsum dolor sir amet</a></p>
-                             </div> --}}
+                             </div>
                           </div>
-                       </li>
+                       </li> --}}
                     </ul>
                  </div>
               </div>
