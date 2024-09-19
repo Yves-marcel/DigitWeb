@@ -4,98 +4,100 @@
 
 @section('content')
 
-<!-- banner-area-start -->
-<section class="banner-area banner-brand fix">
-    <div class="banner-5 p-relative">
-        <div class="container pt-50">
-            <div class="row justify-content-center align-items-center">
-                <div class="col-xl-7 col-lg-6 order-2 order-lg-1">
-                    <div class="banner-5-content p-relative">
-                        <h4 class="banner-4-title">@lang('property.col_pay')</h4>
-                        <p>@lang('property.boost_simp')</p>
-                        <div>
-                            <a href="{{route('contact')}}">
-                                <button  type="button" class="light-blue-btn mr-20">@lang('property.contact')</button>
-                                </a>                                
+    <!-- banner-area-start -->
+    <section class="banner-area banner-brand fix">
+        <div class="banner-5 p-relative">
+            <div class="container pt-50">
+                <div class="row justify-content-center align-items-center">
+                    <div class="col-xl-7 col-lg-6 order-2 order-lg-1">
+                        <div class="banner-5-content p-relative">
+                            <h4 class="banner-4-title">@lang('property.col_pay')</h4>
+                            <p>@lang('property.boost_simp')</p>
+                            <div>
+                                <a href="{{ route('contact') }}">
+                                    <button type="button" class="light-blue-btn mr-20">@lang('property.contact')</button>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-5 col-lg-6 order-1 order-lg-2">
+                        <img src="{{ asset('images/paiement-marchand-pmt.jpg') }}" class="rounded"
+                            alt="Collectez vos paiements en ligne en toute simplicité.">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- banner-area-end -->
+
+    <section class="services-area py-4 bg-primary">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6">
+                    <div class="services-item-4 text-center">
+                        <div class="services-content-4">
+                            <h5 class="title text-white">@lang('property.contr')</h5>
+                            <p class="text-white">@lang('property.simpl_contr')</p>
                         </div>
                     </div>
                 </div>
-                <div class="col-xl-5 col-lg-6 order-1 order-lg-2">
-                    <img src="{{ asset('images/paiement-marchand-pmt.jpg') }}" class="rounded" alt="Collectez vos paiements en ligne en toute simplicité.">
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-<!-- banner-area-end -->
-
-<section class="services-area py-4 bg-primary">
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-4 col-md-6">
-                <div class="services-item-4 text-center">
-                    <div class="services-content-4">
-                        <h5 class="title text-white">@lang('property.contr')</h5>
-                        <p class="text-white">@lang('property.simpl_contr')</p>
+                <div class="col-lg-4 col-md-6">
+                    <div class="services-item-4 text-center">
+                        <div class="services-content-4">
+                            <h5 class="title text-white">@lang('property.intgr')</h5>
+                            <p class="text-white">@lang('property.int_moy')</p>
+                        </div>
                     </div>
                 </div>
-            </div>
-            <div class="col-lg-4 col-md-6">
-                <div class="services-item-4 text-center">
-                    <div class="services-content-4">
-                        <h5 class="title text-white">@lang('property.intgr')</h5>
-                        <p class="text-white">@lang('property.int_moy')</p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-lg-4 col-md-6">
-                <div class="services-item-4 text-center">
-                    <div class="services-content-4">
-                        <h5 class="title text-white">@lang('property.moy_p') </h5>
-                        <p class="text-white">@lang('property.meil_acp') <br> @lang('property.ex_cli')</p>
+                <div class="col-lg-4 col-md-6">
+                    <div class="services-item-4 text-center">
+                        <div class="services-content-4">
+                            <h5 class="title text-white">@lang('property.moy_p') </h5>
+                            <p class="text-white">@lang('property.meil_acp') <br> @lang('property.ex_cli')</p>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 
-<div class="container-fluid bg-light py-5">
-    <div class="container">
-        <div class="row justify-content-center">
-            <div class="col-md-8 text-center text-white">
-                <h2 class="fs-1 fw-bold text-dark">@lang('property.pkoi_solu')</h2>
-                <p class="py-3 text-secondary">@lang('property.pay_encaisser')</p>
+    <div class="container-fluid bg-light py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-8 text-center text-white">
+                    <h2 class="fs-1 fw-bold text-dark">@lang('property.pkoi_solu')</h2>
+                    <p class="py-3 text-secondary">@lang('property.pay_encaisser')</p>
+                </div>
+            </div>
+            <div class="row py-4">
+                <div class="col text-center">
+                    <a href="#" class="py-2 text-decoration-none">
+                        <img src="{{ asset('images/icons/fast.png') }}" width="120" alt="Intégration rapide.">
+                        <h6 class="mb-0 fw-bold text-secondary pt-3">@lang('property.int_ra') <span
+                                class="text-secondary fw-normal">
+                                @lang('property.int_low')</span></h6>
+                    </a>
+                </div>
+                <div class="col text-center">
+                    <a href="#" class="py-2 text-decoration-none">
+                        <img src="{{ asset('images/icons/transparent.png') }}" width="120"
+                            alt="Tarification simple et transparente">
+                        <h6 class="mb-0 fw-bold text-secondary pt-3">@lang('property.tari_sim_tr') <span
+                                class="text-secondary fw-normal">@lang('property.frai_inte')</span></h6>
+                    </a>
+                </div>
+                <div class="col text-center">
+                    <a href="#" class="py-2 text-decoration-none">
+                        <img src="{{ asset('images/icons/conformite.png') }}" width="120" alt="Conformité parfaite.">
+                        <h6 class="mb-0 fw-bold text-secondary pt-3">@lang('property.con_par')<span
+                                class="text-secondary fw-normal"> @lang('property.solu_psd')</span></h6>
+                    </a>
+                </div>
             </div>
         </div>
-        <div class="row py-4">
-            <div class="col text-center">
-                <a href="#" class="py-2 text-decoration-none">
-                    <img src="{{ asset('images/icons/fast.png') }}" width="120" alt="Intégration rapide.">
-                    <h6 class="mb-0 fw-bold text-secondary pt-3">@lang('property.int_ra') <span class="text-secondary fw-normal">
-                        @lang('property.int_low')</span></h6>
-                </a>
-            </div>
-            <div class="col text-center">
-                <a href="#" class="py-2 text-decoration-none">
-                    <img src="{{ asset('images/icons/transparent.png') }}" width="120"
-                        alt="Tarification simple et transparente">
-                    <h6 class="mb-0 fw-bold text-secondary pt-3">@lang('property.tari_sim_tr') <span
-                            class="text-secondary fw-normal">@lang('property.frai_inte')</span></h6>
-                </a>
-            </div>
-            <div class="col text-center">
-                <a href="#" class="py-2 text-decoration-none">
-                    <img src="{{ asset('images/icons/conformite.png') }}" width="120" alt="Conformité parfaite.">
-                    <h6 class="mb-0 fw-bold text-secondary pt-3">@lang('property.con_par')<span
-                            class="text-secondary fw-normal"> @lang('property.solu_psd')</span></h6>
-                </a>
-            </div>
-        </div>
     </div>
-</div>
 
-{{-- <div class="container-fluid bg-white py-5">
+    {{-- <div class="container-fluid bg-white py-5">
     <div class="container">
         {{-- <div class="row justify-content-center">
             <div class="col-md-6 text-center">
@@ -141,262 +143,200 @@
     </div>
 </div> --}}
 
-<section class="process__area pt-50">
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-12">
-                <div class="tpsection__wrapper text-center mb-70">
-                    <h3 class="tpsection__title">@lang('property.cmt_uti')</h3>
-                </div>
-            </div>
-        </div>
-        <div class="pb-45">
-            <div class="tpprocess-shape-four d-none d-md-block">
-                <img src="img/shape/process-rocket.png" alt="">
-            </div>
+    <section class="process__area pt-50">
+        <div class="container">
             <div class="row">
-                <div class="col-lg-3 col-md-6">
-                    <div class="tpprocess__item p-relative mb-40">
-                        <div class="tpprocess__wrapper">
-                            <span class="tpprocess__count mb-25">1</span>
-                            <h4 class="tpprocess__title">@lang('property.gest_compt_mar')</h4>
-                        </div>
-                        <div class="tpprocess-shape-one d-none d-md-block">
-                            <svg width="112" height="15" viewBox="0 0 112 15" fill="none"
-                                xmlns="http://www.w3.org/2000/svg">
-                                <path class="line-dash-path" d="M1 8.56464C18.4695 1.84561 64.9267 -6.52437 111 13.7479"
-                                    stroke="#A6A8B0" stroke-dasharray="4 5" />
-                            </svg>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6">
-                    <div class="tpprocess__item p-relative ml-30 mb-40">
-                        <div class="tpprocess__wrapper tpprocess__two">
-                            <span class="tpprocess__count mb-25">2</span>
-                            <h4 class="tpprocess__title">@lang('property.eff_vtr_conf')</h4>
-                        </div>
-                        <div class="tpprocess-shape-two d-none d-lg-block">
-                            <svg width="112" height="15" viewBox="0 0 112 15" fill="none"
-                                xmlns="http://www.w3.org/2000/svg">
-                                <path class="line-dash-path" d="M1 6.43536C18.4695 13.1544 64.9267 21.5244 111 1.25212"
-                                    stroke="#A6A8B0" stroke-dasharray="4 5" />
-                            </svg>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6">
-                    <div class="tpprocess__item p-relative ml-55 mb-40">
-                        <div class="tpprocess__wrapper tpprocess__three">
-                            <span class="tpprocess__count mb-25">3</span>
-                            <h4 class="tpprocess__title">@lang('property.int_solu')</h4>
-                        </div>
-                        <div class="tpprocess-shape-three d-none d-md-block">
-                            <svg width="112" height="15" viewBox="0 0 112 15" fill="none"
-                                xmlns="http://www.w3.org/2000/svg">
-                                <path class="line-dash-path" d="M1 8.56464C18.4695 1.84561 64.9267 -6.52437 111 13.7479"
-                                    stroke="#A6A8B0" stroke-dasharray="4 5" />
-                            </svg>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6">
-                    <div class="tpprocess__item d-flex justify-content-end mb-40">
-                        <div class="tpprocess__wrapper tpprocess__four">
-                            <span class="tpprocess__count mb-25">4</span>
-                            <h4 class="tpprocess__title">@lang('property.cm_col_pay')</h4>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<section class="award-area tp-large-box award-bg pt-50 p-relative fix"
-    data-background="{{ asset('img/banner/award-bg-2.png') }}">
-    <div class="container">
-        <div class="row justify-content-center">
-            <div class="col-lg-10">
-                <div class="tpsection-wrapper text-center pb-60">
-                    <h2 class="tpsection-title-two fs-4 pt-30">
-                        @lang('property.part_prin')
-                    </h2>
-                </div>
-            </div>
-        </div>
-        <div class="award-brand pb-110">
-            <div class="row gx-7 gx-md-2 row-cols-4 tp-row-cols-md-7  tp-row-cols-xl-7">
-                <div class="col">
-                    <div class="award-anim wow bounceIn" data-wow-duration=".6s" data-wow-delay=".6s">
-                        <div class="award-item award-item1 shadow-none">
-                            <img src="{{ asset('images/operators/orange.png') }}" alt="Orange money">
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="award-anim wow bounceIn" data-wow-duration=".5s" data-wow-delay=".5s">
-                        <div class="award-item award-item2 shadow-none">
-                            <img src="{{ asset('images/operators/mtn.png') }}" alt="Mtn Money">
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="award-anim wow bounceIn" data-wow-duration=".4s" data-wow-delay=".4s">
-                        <div class="award-item award-item3 shadow-none">
-                            <img src="{{ asset('images/operators/moov.png') }}" alt="Moov money">
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="award-anim wow bounceIn" data-wow-duration=".4s" data-wow-delay=".4s">
-                        <div class="award-item award-item4 shadow-none">
-                            <img src="{{ asset('images/operators/wave.png') }}" alt="Wave">
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="award-anim wow bounceIn" data-wow-duration=".5s" data-wow-delay=".5s">
-                        <div class="award-item award-item5 shadow-none">
-                            <img src="{{ asset('images/operators/visa.png') }}" alt="visa">
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="award-anim wow bounceIn" data-wow-duration=".6s" data-wow-delay=".6s">
-                        <div class="award-item award-item6 shadow-none">
-                            <img src="{{ asset('images/operators/mastercard.png') }}" alt="mastercard">
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="award-anim wow bounceIn" data-wow-duration=".6s" data-wow-delay=".6s">
-                        <div class="award-item award-item7 shadow-none">
-                            <img src="{{ asset('images/operators/other.png') }}" alt="Autre">
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-@include('components.noschiffre')
-
-<section class="drive-area p-relative drive-section-bottom pt-80">
-    <div class="container">
-        <div class="tp-drive-shape p-relative">
-            <div class="drive-big-shape d-none d-lg-block">
-                <svg width="1172" height="600" viewBox="0 0 1172 600" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path class="line-dash-path"
-                        d="M1 0V280.251C1 291.296 9.95431 300.251 21 300.251H1151C1162.05 300.251 1171 309.205 1171 320.251V600"
-                        stroke="#BDC1C6" stroke-dasharray="5 5" />
-                </svg>
-                <div class="drive-shape">
-                    <div class="drive-big-shape-one wow bounceIn" data-wow-delay=".5s" data-wow-duration=".3s">
-                        <img src="{{ asset('img/shape/side-line-1.png') }}" alt="">
-                    </div>
-                    <div class="drive-big-shape-two wow bounceIn" data-wow-duration=".5s" data-wow-delay=".3s">
-                        <img src="{{ asset('img/shape/side-line-2.png') }}" alt="">
-                    </div>
-                    <div class="drive-big-shape-three wow bounceIn" data-wow-duration=".5s" data-wow-delay=".3s">
-                        <img src="{{ asset('img/shape/side-line-3.png') }}" alt="">
-                    </div>
-                </div>
-            </div>
-            <div class="row align-items-center">
-                <div class="col-lg-8">
-                    <div class="tpdrive-wrapper ml-100">
-                        <div class="tpdrive-content">
-                            <h5 class="tpdrive-title mb-15">@lang('property.select_mip')</h5>
-                            <p>@lang('property.codage_api')
-                            </p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4">
-                    <div class="tpdrive-thumb p-relative">
-                        <img src="{{ asset('images/pmt.png') }}" alt="pmt">
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<section class="drive-area p-relative drive-section-bottom pt-50">
-    <div class="container">
-        <div class="tp-drive-shape p-relative">
-            <div class="row drive-section-bottom justify-content-center mb-200">
                 <div class="col-lg-12">
-                    <div class="tpdrive-wrapper mt-10 ml-55 mr-95">
-                        <div class="tpdrive-content text-center">
-                            <h5 class="tpdrive-title mb-20">@lang('property.solu_pay') <br>@lang('property.afr_mondiale') </h5>
-                            <div class="row pb-40">
-                                <div class="col-md-3">
-                                    <div class="d-flex align-items-center">
-                                        <i class="ti ti-circle-check-filled fs-2"></i>
-                                        <p class="m-0 ms-2"> @lang('property.plus_p') </p>
+                    <div class="tpsection__wrapper text-center mb-70">
+                        <h3 class="tpsection__title">@lang('property.cmt_uti')</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="pb-45">
+                <div class="tpprocess-shape-four d-none d-md-block">
+                    <img src="img/shape/process-rocket.png" alt="">
+                </div>
+                <div class="row">
+                    <div class="col-lg-3 col-md-6">
+                        <div class="tpprocess__item p-relative mb-40">
+                            <div class="tpprocess__wrapper">
+                                <span class="tpprocess__count mb-25">1</span>
+                                <h4 class="tpprocess__title">@lang('property.gest_compt_mar')</h4>
+                            </div>
+                            <div class="tpprocess-shape-one d-none d-md-block">
+                                <svg width="112" height="15" viewBox="0 0 112 15" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path class="line-dash-path" d="M1 8.56464C18.4695 1.84561 64.9267 -6.52437 111 13.7479"
+                                        stroke="#A6A8B0" stroke-dasharray="4 5" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="tpprocess__item p-relative ml-30 mb-40">
+                            <div class="tpprocess__wrapper tpprocess__two">
+                                <span class="tpprocess__count mb-25">2</span>
+                                <h4 class="tpprocess__title">@lang('property.eff_vtr_conf')</h4>
+                            </div>
+                            <div class="tpprocess-shape-two d-none d-lg-block">
+                                <svg width="112" height="15" viewBox="0 0 112 15" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path class="line-dash-path" d="M1 6.43536C18.4695 13.1544 64.9267 21.5244 111 1.25212"
+                                        stroke="#A6A8B0" stroke-dasharray="4 5" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="tpprocess__item p-relative ml-55 mb-40">
+                            <div class="tpprocess__wrapper tpprocess__three">
+                                <span class="tpprocess__count mb-25">3</span>
+                                <h4 class="tpprocess__title">@lang('property.int_solu')</h4>
+                            </div>
+                            <div class="tpprocess-shape-three d-none d-md-block">
+                                <svg width="112" height="15" viewBox="0 0 112 15" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path class="line-dash-path"
+                                        d="M1 8.56464C18.4695 1.84561 64.9267 -6.52437 111 13.7479" stroke="#A6A8B0"
+                                        stroke-dasharray="4 5" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="tpprocess__item d-flex justify-content-end mb-40">
+                            <div class="tpprocess__wrapper tpprocess__four">
+                                <span class="tpprocess__count mb-25">4</span>
+                                <h4 class="tpprocess__title">@lang('property.cm_col_pay')</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    @include('components.interconnected')
+
+    @include('components.noschiffre')
+
+    <section class="drive-area p-relative drive-section-bottom pt-80">
+        <div class="container">
+            <div class="tp-drive-shape p-relative">
+                <div class="drive-big-shape d-none d-lg-block">
+                    <svg width="1172" height="600" viewBox="0 0 1172 600" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path class="line-dash-path"
+                            d="M1 0V280.251C1 291.296 9.95431 300.251 21 300.251H1151C1162.05 300.251 1171 309.205 1171 320.251V600"
+                            stroke="#BDC1C6" stroke-dasharray="5 5" />
+                    </svg>
+                    <div class="drive-shape">
+                        <div class="drive-big-shape-one wow bounceIn" data-wow-delay=".5s" data-wow-duration=".3s">
+                            <img src="{{ asset('img/shape/side-line-1.png') }}" alt="">
+                        </div>
+                        <div class="drive-big-shape-two wow bounceIn" data-wow-duration=".5s" data-wow-delay=".3s">
+                            <img src="{{ asset('img/shape/side-line-2.png') }}" alt="">
+                        </div>
+                        <div class="drive-big-shape-three wow bounceIn" data-wow-duration=".5s" data-wow-delay=".3s">
+                            <img src="{{ asset('img/shape/side-line-3.png') }}" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="row align-items-center">
+                    <div class="col-lg-8">
+                        <div class="tpdrive-wrapper ml-100">
+                            <div class="tpdrive-content">
+                                <h5 class="tpdrive-title mb-15">@lang('property.select_mip')</h5>
+                                <p>@lang('property.codage_api')
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="tpdrive-thumb p-relative">
+                            <img src="{{ asset('images/pmt.png') }}" alt="pmt">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="drive-area p-relative drive-section-bottom pt-50">
+        <div class="container">
+            <div class="tp-drive-shape p-relative">
+                <div class="row drive-section-bottom justify-content-center mb-200">
+                    <div class="col-lg-12">
+                        <div class="tpdrive-wrapper mt-10 ml-55 mr-95">
+                            <div class="tpdrive-content text-center">
+                                <h5 class="tpdrive-title mb-20">@lang('property.solu_pay') <br>@lang('property.afr_mondiale') </h5>
+                                <div class="row pb-40">
+                                    <div class="col-md-3">
+                                        <div class="d-flex align-items-center">
+                                            <i class="ti ti-circle-check-filled fs-2"></i>
+                                            <p class="m-0 ms-2"> @lang('property.plus_p') </p>
+                                        </div>
                                     </div>
-                                </div>
-                                <div class="col-md-4">
-                                    <div class="d-flex align-items-center">
-                                        <i class="ti ti-circle-check-filled fs-2"></i>
-                                        <p class="m-0 ms-2">@lang('property.plus_moyen_p')</p>
+                                    <div class="col-md-4">
+                                        <div class="d-flex align-items-center">
+                                            <i class="ti ti-circle-check-filled fs-2"></i>
+                                            <p class="m-0 ms-2">@lang('property.plus_moyen_p')</p>
+                                        </div>
                                     </div>
-                                </div>
-                                <div class="col-md-5">
-                                    <div class="d-flex align-items-center">
-                                        <i class="ti ti-circle-check-filled fs-2"></i>
-                                        <p class="m-0 ms-2">@lang('property.dev_en_compte')</p>
+                                    <div class="col-md-5">
+                                        <div class="d-flex align-items-center">
+                                            <i class="ti ti-circle-check-filled fs-2"></i>
+                                            <p class="m-0 ms-2">@lang('property.dev_en_compte')</p>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
-                </div>
-                <div class="col-lg-10">
-                    <div class="tpdrive-thumb p-relative ml-100">
-                        <img src="{{ asset('images/map.jpg') }}" alt="Exportez votre activité à l'échelle locale et internationale.">
-                    </div>
-                </div>
-            </div>
-            <div class="drive-big-shape d-none d-lg-block">
-                <svg width="1172" height="600" viewBox="0 0 1172 600" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path class="line-dash-path"
-                        d="M1 0V280.251C1 291.296 9.95431 300.251 21 300.251H1151C1162.05 300.251 1171 309.205 1171 320.251V600"
-                        stroke="#BDC1C6" stroke-dasharray="5 5" />
-                </svg>
-                <div class="drive-shape">
-                    <div class="drive-big-shape-one wow bounceIn" data-wow-delay=".5s" data-wow-duration=".3s">
-                        <img src="{{ asset('img/shape/side-line-1.png') }}" alt="">
-                    </div>
-                    <div class="drive-big-shape-two wow bounceIn" data-wow-duration=".5s" data-wow-delay=".3s">
-                        <img src="{{ asset('img/shape/side-line-2.png') }}" alt="">
-                    </div>
-                    <div class="drive-big-shape-three wow bounceIn" data-wow-duration=".5s" data-wow-delay=".3s">
-                        <img src="{{ asset('img/shape/side-line-3.png') }}" alt="">
-                    </div>
-                </div>
-            </div>
-            <div class="row align-items-center">
-                <div class="col-lg-8">
-                    <div class="tpdrive-wrapper ml-100">
-                        <div class="tpdrive-content">
-                            <h5 class="tpdrive-title mb-15">@lang('property.gest_vtr_act')</h5>
-                            <p>@lang('property.eff_remb')</p>
+                    <div class="col-lg-10">
+                        <div class="tpdrive-thumb p-relative ml-100">
+                            <img src="{{ asset('images/map.jpg') }}"
+                                alt="Exportez votre activité à l'échelle locale et internationale.">
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-4">
-                    <div class="tpdrive-thumb p-relative">
-                        <img src="{{ asset('images/feature.png') }}" alt="">
+                <div class="drive-big-shape d-none d-lg-block">
+                    <svg width="1172" height="600" viewBox="0 0 1172 600" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path class="line-dash-path"
+                            d="M1 0V280.251C1 291.296 9.95431 300.251 21 300.251H1151C1162.05 300.251 1171 309.205 1171 320.251V600"
+                            stroke="#BDC1C6" stroke-dasharray="5 5" />
+                    </svg>
+                    <div class="drive-shape">
+                        <div class="drive-big-shape-one wow bounceIn" data-wow-delay=".5s" data-wow-duration=".3s">
+                            <img src="{{ asset('img/shape/side-line-1.png') }}" alt="">
+                        </div>
+                        <div class="drive-big-shape-two wow bounceIn" data-wow-duration=".5s" data-wow-delay=".3s">
+                            <img src="{{ asset('img/shape/side-line-2.png') }}" alt="">
+                        </div>
+                        <div class="drive-big-shape-three wow bounceIn" data-wow-duration=".5s" data-wow-delay=".3s">
+                            <img src="{{ asset('img/shape/side-line-3.png') }}" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="row align-items-center">
+                    <div class="col-lg-8">
+                        <div class="tpdrive-wrapper ml-100">
+                            <div class="tpdrive-content">
+                                <h5 class="tpdrive-title mb-15">@lang('property.gest_vtr_act')</h5>
+                                <p>@lang('property.eff_remb')</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="tpdrive-thumb p-relative">
+                            <img src="{{ asset('images/feature.png') }}" alt="">
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 
 @endsection
 

@@ -3,15 +3,19 @@
 @section('title', 'Tarification')
 
 @section('content')
+    <section>
+        <div class="banner-5 p-relative">
+            <div class="container pt-50">
+                <div class="row justify-content-center align-items-center">
+                    <div class="col-xl-5 col-lg-6">
+                        <img src="{{ asset('images/collecte.jpg') }}" class="rounded" alt="Envoyez de l'argent à vos clients">
 
-    <!-- portfolio-area-start -->
-    <section class="portfolio-area pt-190">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-                    <div class="portfolio-inner-2 text-center mb-50">
-                        <h4 class="portfolio-inner-2-head fs-1">@lang('property.pri_ta')</h4>
-                        <p>@lang('property.pris_pas')</p>
+                    </div>
+                    <div class="col-xl-7 col-lg-6">
+                        <div class="banner-5-content p-relative">
+                            <h4 class="banner-4-title fs-1">@lang('property.pri_ta')</h4>
+                            <p>@lang('property.pris_pas')</p>
+                        </div>
                     </div>
                 </div>
             </div>

@@ -5,7 +5,7 @@
             <div class="col-lg-10">
                 <div class="tpsection-wrapper text-center pb-60">
                     <h2 class="tpsection-title-two fs-4 pt-30">
-                       @lang('property.notre_guichet')
+                        @lang('property.notre_guichet')
                     </h2>
                 </div>
             </div>
@@ -57,7 +57,14 @@
                 <div class="col">
                     <div class="award-anim wow bounceIn" data-wow-duration=".6s" data-wow-delay=".6s">
                         <div class="award-item award-item7 shadow-none">
-                            <img src="{{ asset('images/operators/other.png') }}" alt="Autre">
+                            <img src="{{ asset('images/operators/Mpesa_circle.png') }}" alt="Autre">
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="award-anim wow bounceIn" data-wow-duration=".6s" data-wow-delay=".6s">
+                        <div class="award-item award-item7 shadow-none">
+                            <img src="{{ asset('images/operators/Airtel_circle-.png') }}" alt="Autre">
                         </div>
                     </div>
                 </div>
