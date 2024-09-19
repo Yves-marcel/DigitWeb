@@ -197,8 +197,7 @@
             <div class="row py-4">
                 <div class="col text-center">
                     <a href="#" class="py-2 text-decoration-none">
-                        <img src="{{ asset('images/icons/conformitepmt.png') }}" width="70"
-                            alt="Conformite et securite.">
+                        <img src="{{ asset('images/icons/security.png') }}" width="70" alt="Conformite et securite.">
                         <p><span>@lang('property.p_en_moin')</span></p>
                     </a>
                 </div>
@@ -211,22 +210,21 @@
                 </div>
                 <div class="col text-center">
                     <a href="#" class="py-2 text-decoration-none">
-                        <img src="{{ asset('images/icons/reversement.png') }}" width="70"
+                        <img src="{{ asset('images/icons/money.png') }}" width="70"
                             alt="Reversement marchand en 24h.">
                         <p><span>@lang('property.rever_fond')</span></p>
                     </a>
                 </div>
                 <div class="col text-center">
                     <a href="#" class="py-2 text-decoration-none">
-                        <img src="{{ asset('images/icons/moyentpayementpmt.png') }}" width="70"
+                        <img src="{{ asset('images/icons/mastercard.png') }}" width="70"
                             alt="Diversite de Methode de payement.">
                         <p><span>@lang('property.moyen_mult')</span></p>
                     </a>
                 </div>
                 <div class="col text-center">
                     <a href="#" class="py-2 text-decoration-none">
-                        <img src="{{ asset('images/icons/presencegeopmt.png') }}" width="70"
-                            alt="Presence geographique.">
+                        <img src="{{ asset('images/icons/globe.png') }}" width="70" alt="Presence geographique.">
                         <p><span>@lang('property.accep')</span></p>
                     </a>
                 </div>

@@ -29,7 +29,7 @@
             </div>
             <div class="col-md-4">
                 <div class="card mb-15" style="width: 23rem; height:20rem;">
-                    <img src="{{ asset('images/pricing/one.jpg') }}" alt="">
+                    <img src="{{ asset('images/pricing/payment3.jpg') }}" alt="">
                     <div class="card-body">
                         <h5 class="card-title">@lang('property.pri_casea')</h5>
                     </div>
@@ -38,7 +38,7 @@
 
             <div class="col-md-4">
                 <div class="card mb-15" style="width: 23rem; height:20rem;">
-                    <img src="{{ asset('images/pricing/one.jpg') }}" alt="">
+                    <img src="{{ asset('images/pricing/payment1.jpg') }}" alt="">
                     <div class="card-body">
                         <h5 class="card-title">@lang('property.pri_caseb')</h5>
                     </div>
@@ -47,7 +47,7 @@
 
             <div class="col-md-4">
                 <div class="card" style="width: 23rem; height:20rem;">
-                    <img src="{{ asset('images/pricing/one.jpg') }}" alt="">
+                    <img src="{{ asset('images/pricing/payment2.jpg') }}" alt="">
                     <div class="card-body">
                         <h5 class="card-title">@lang('property.pri_casec')</h5>
                     </div>
