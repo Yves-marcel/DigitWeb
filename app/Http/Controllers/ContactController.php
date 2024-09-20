@@ -29,25 +29,18 @@ class ContactController extends Controller
         ]);
 
         try {
-            Mail::to('contact@paymetrust.net')->send(new ContactMail($validatedData));
-            if ($selectedLanguage ===Lang::FR->value) {
-                return new JsonResponse(['success' => 'Votre message a été envoyé avec succès.']);
-            } elseif ($selectedLanguage ===Lang::EN->value) {
-                return new JsonResponse(['success' => 'Your message has been sent successfully.']);
+            Mail::to('yves.mangoua@paymetrust.net')->send(new ContactMail($validatedData));
+            
+            $messages = [
+                Lang::FR->value => 'Votre message a été envoyé avec succès.',
+                Lang::EN->value => 'Your message has been sent successfully.'
+            ];
+            $successMessage = $messages[$selectedLanguage] ?? $messages[Lang::FR->value];
 
-            }
+            return new JsonResponse(['success' => $successMessage]);
 
         } catch (\Exception $e) {
             Log::error('Échec de l\'envoi du mail : '.$e->getMessage());
-
-            if ($selectedLanguage ===Lang::FR->value) {
-                return new JsonResponse(['error' => 'Une erreur est survenue lors de l\'envoi de votre message. Veuillez réessayer plus tard.'], 500);
-
-            } elseif ($selectedLanguage ===Lang::EN->value) {
-                return new JsonResponse(['error' => 'An error occured while sending your message. Please try again later.'], 500);
-
-            }
-
         }
     }
 }
