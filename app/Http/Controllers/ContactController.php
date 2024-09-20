@@ -8,6 +8,7 @@ use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\Facades\Session;
+use App\Utils\Enum\Lang;
 
 class ContactController extends Controller
 {
@@ -29,9 +30,9 @@ class ContactController extends Controller
 
         try {
             Mail::to('contact@paymetrust.net')->send(new ContactMail($validatedData));
-            if ($selectedLanguage == 'fr') {
+            if ($selectedLanguage ===Lang::FR->value) {
                 return new JsonResponse(['success' => 'Votre message a été envoyé avec succès.']);
-            } elseif ($selectedLanguage == 'en') {
+            } elseif ($selectedLanguage ===Lang::EN->value) {
                 return new JsonResponse(['success' => 'Your message has been sent successfully.']);
 
             }
@@ -39,10 +40,10 @@ class ContactController extends Controller
         } catch (\Exception $e) {
             Log::error('Échec de l\'envoi du mail : '.$e->getMessage());
 
-            if ($selectedLanguage == 'fr') {
+            if ($selectedLanguage ===Lang::FR->value) {
                 return new JsonResponse(['error' => 'Une erreur est survenue lors de l\'envoi de votre message. Veuillez réessayer plus tard.'], 500);
 
-            } elseif ($selectedLanguage == 'en') {
+            } elseif ($selectedLanguage ===Lang::EN->value) {
                 return new JsonResponse(['error' => 'An error occured while sending your message. Please try again later.'], 500);
 
             }

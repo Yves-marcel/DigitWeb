@@ -3,130 +3,108 @@
 @section('title', 'Contacter notre équipe')
 
 @section('content')
-
-{{-- @php
-        //$settings = \App\Tools\Website::settings();
-    //@endphp --}}
-      <!-- contact-area-start -->
-      <section class="contact-area contact-bg pt-200">
+    <!-- contact-area-start -->
+    <section class="contact-area contact-bg pt-200">
         <div class="container">
-           <div class="row">
-              <div class="col-xl-5 col-lg-6">
-                 <div class="contact-content mb-30">
-                    <h4 class="contact-title">@lang('property.ct_des')</h4>
-                    <p>@lang('property.ct_pro')</p>
-                    <div class="contact-social">
-                       <a href="https://www.facebook.com/paymetrust" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
-                       <a href="https://www.linkedin.com/company/paymetrust" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
-                       <a href="https://github.com/Paymetrust" target="_blank"><i class="fa-brands fa-github"></i></a>
+            <div class="row">
+                <div class="col-xl-5 col-lg-6">
+                    <div class="contact-content mb-30">
+                        <h4 class="contact-title">@lang('property.ct_des')</h4>
+                        <p>@lang('property.ct_pro')</p>
+                        <div class="contact-social">
+                            <a href="https://www.facebook.com/paymetrust" target="_blank"><i
+                                    class="fa-brands fa-facebook-f"></i></a>
+                            <a href="https://www.linkedin.com/company/paymetrust" target="_blank"><i
+                                    class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="https://github.com/Paymetrust" target="_blank"><i class="fa-brands fa-github"></i></a>
+                        </div>
                     </div>
-                 </div>
-              </div>
-              <div class="offset-xl-1 col-xl-6 col-lg-6">
-              <div class="alert alert-success d-none" id="alert" role="alert"></div>
-                 <div class="contact-form">
-                    <h4 class="contact-form-title">@lang('property.ct_frm')</h4>
-                    <form id="contact-form" method="POST" action="{{route('contact.send')}}">
-                     @csrf
-                       <div class="contact-form-input">
-                          <input name="name" type="text" placeholder="@lang('property.ct_np') *" value="{{ old('name') }}" required>
-                       </div>
-                       <div class="contact-form-input">
-                          <input name="email" type="email" placeholder="@lang('property.ct_em') *" value="{{ old('email') }}" required>
-                       </div>
-                       <div class="contact-form-input">
-                          <input name="subject" type="text" placeholder="@lang('property.ct_sub') *" value="{{ old('subject') }}" required>
-                       </div>
-                       <div class="contact-form-input">
-                          <textarea name="message" placeholder="@lang('property.ct_mes') *" name="message" required>{{ old('message') }}</textarea>
-                       </div>
-                       <div class="contact-form-btn">
-                          <button type="submit" class="light-blue-btn mr-20" aria-label="Close">@lang('property.ct_sd')</button>
-                       </div>
-                    </form>
-                 </div>
-              </div>
-           </div>
+                </div>
+                <div class="offset-xl-1 col-xl-6 col-lg-6">
+                    <div class="alert alert-success d-none" id="alert" role="alert"></div>
+                    <div class="contact-form">
+                        <h4 class="contact-form-title">@lang('property.ct_frm')</h4>
+                        <form id="contact-form" method="POST" action="{{ route('contact.send') }}">
+                            @csrf
+                            <div class="contact-form-input">
+                                <input name="name" type="text" placeholder="@lang('property.ct_np') *"
+                                    value="{{ old('name') }}" required>
+                            </div>
+                            <div class="contact-form-input">
+                                <input name="email" type="email" placeholder="@lang('property.ct_em') *"
+                                    value="{{ old('email') }}" required>
+                            </div>
+                            <div class="contact-form-input">
+                                <input name="subject" type="text" placeholder="@lang('property.ct_sub') *"
+                                    value="{{ old('subject') }}" required>
+                            </div>
+                            <div class="contact-form-input">
+                                <textarea name="message" placeholder="@lang('property.ct_mes') *" name="message" required>{{ old('message') }}</textarea>
+                            </div>
+                            <div class="contact-form-btn">
+                                <button type="submit" class="light-blue-btn mr-20"
+                                    aria-label="Close">@lang('property.ct_sd')</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
         </div>
-     </section>
-     <!-- contact-area-end -->
+    </section>
+    <!-- contact-area-end -->
 
-     <!-- map-area-start -->
-     <section class="map-area map-wrapper">
+    <!-- map-area-start -->
+    <section class="map-area map-wrapper">
         <div class="container">
-           <div class="row">
-              <div class="col-xl-6 col-lg-6">
-                 <div class="map-wrap">
-                    <div class="map-content">
-                       <span>@lang('property.ct_br')</span>
-                       <h4 class="map-title">@lang('property.ct_vst')</h4>
+            <div class="row">
+                <div class="col-xl-6 col-lg-6">
+                    <div class="map-wrap">
+                        <div class="map-content">
+                            <span>@lang('property.ct_br')</span>
+                            <h4 class="map-title">@lang('property.ct_vst')</h4>
+                        </div>
+                        <ul>
+                            <li>
+                                <div class="location">
+                                    <div class="location-icon">
+                                        <span>
+                                            <svg width="20" height="25" viewBox="0 0 20 25" fill="none"
+                                                xmlns="http://www.w3.org/2000/svg">
+                                                <path opacity="0.5"
+                                                    d="M10 1C7.61305 1 5.32387 1.92133 3.63604 3.56133C1.94821 5.20132 1 7.42564 1 9.74497C1 17.6154 10 23.7368 10 23.7368C10 23.7368 19 17.6154 19 9.74497C19 7.42564 18.0518 5.20132 16.3639 3.56133C14.6761 1.92133 12.387 1 10 1ZM10 13.2429C9.28799 13.2429 8.59196 13.0377 7.99994 12.6534C7.40793 12.269 6.94651 11.7227 6.67404 11.0836C6.40155 10.4444 6.33026 9.74108 6.46918 9.06248C6.60808 8.38398 6.95094 7.7607 7.45441 7.27149C7.95788 6.78229 8.59934 6.44915 9.29768 6.31418C9.99602 6.17921 10.7198 6.24848 11.3777 6.51323C12.0355 6.77798 12.5977 7.22633 12.9933 7.80157C13.3888 8.37681 13.6 9.0531 13.6 9.74497C13.6 10.6726 13.2207 11.5624 12.5456 12.2184C11.8705 12.8744 10.9548 13.2429 10 13.2429Z"
+                                                    fill="#9A9DB0" />
+                                                <path
+                                                    d="M10.0004 13.2397C11.9887 13.2397 13.6004 11.6737 13.6004 9.74178C13.6004 7.80987 11.9887 6.24377 10.0004 6.24377C8.01217 6.24377 6.40039 7.80987 6.40039 9.74178C6.40039 11.6737 8.01217 13.2397 10.0004 13.2397Z"
+                                                    stroke="#565764" stroke-width="1.5" stroke-linecap="round"
+                                                    stroke-linejoin="round" />
+                                                <path
+                                                    d="M19 9.74497C19 17.6154 10 23.7368 10 23.7368C10 23.7368 1 17.6154 1 9.74497C1 7.42564 1.94821 5.20132 3.63604 3.56133C5.32387 1.92133 7.61305 1 10 1C12.387 1 14.6761 1.92133 16.3639 3.56133C18.0518 5.20132 19 7.42564 19 9.74497Z"
+                                                    stroke="#565764" stroke-width="1.5" stroke-linecap="round"
+                                                    stroke-linejoin="round" />
+                                            </svg>
+                                        </span>
+                                    </div>
+                                    <div class="location-content">
+                                        <h4 class="location-title">@lang('property.ct_ci')</h4>
+                                        <p><a target="_blank"
+                                                href="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d496.52994218980706!2d-3.9733825644093854!3d5.380406078868583!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfc1edb4793b0cd3%3A0x1e53a872b17489ae!2sRond%20point%20supermarch%C3%A9!5e0!3m2!1sfr!2sci!4v1698060936156!5m2!1sfr!2sci">
+                                                @lang('property.ct_loc') <br> @lang('property.ct_tk')</a></p>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
                     </div>
-                    <ul>
-                       <li>
-                          <div class="location">
-                             <div class="location-icon">
-                                <span>
-                                   <svg width="20" height="25" viewBox="0 0 20 25" fill="none"
-                                      xmlns="http://www.w3.org/2000/svg">
-                                      <path opacity="0.5"
-                                         d="M10 1C7.61305 1 5.32387 1.92133 3.63604 3.56133C1.94821 5.20132 1 7.42564 1 9.74497C1 17.6154 10 23.7368 10 23.7368C10 23.7368 19 17.6154 19 9.74497C19 7.42564 18.0518 5.20132 16.3639 3.56133C14.6761 1.92133 12.387 1 10 1ZM10 13.2429C9.28799 13.2429 8.59196 13.0377 7.99994 12.6534C7.40793 12.269 6.94651 11.7227 6.67404 11.0836C6.40155 10.4444 6.33026 9.74108 6.46918 9.06248C6.60808 8.38398 6.95094 7.7607 7.45441 7.27149C7.95788 6.78229 8.59934 6.44915 9.29768 6.31418C9.99602 6.17921 10.7198 6.24848 11.3777 6.51323C12.0355 6.77798 12.5977 7.22633 12.9933 7.80157C13.3888 8.37681 13.6 9.0531 13.6 9.74497C13.6 10.6726 13.2207 11.5624 12.5456 12.2184C11.8705 12.8744 10.9548 13.2429 10 13.2429Z"
-                                         fill="#9A9DB0" />
-                                      <path
-                                         d="M10.0004 13.2397C11.9887 13.2397 13.6004 11.6737 13.6004 9.74178C13.6004 7.80987 11.9887 6.24377 10.0004 6.24377C8.01217 6.24377 6.40039 7.80987 6.40039 9.74178C6.40039 11.6737 8.01217 13.2397 10.0004 13.2397Z"
-                                         stroke="#565764" stroke-width="1.5" stroke-linecap="round"
-                                         stroke-linejoin="round" />
-                                      <path
-                                         d="M19 9.74497C19 17.6154 10 23.7368 10 23.7368C10 23.7368 1 17.6154 1 9.74497C1 7.42564 1.94821 5.20132 3.63604 3.56133C5.32387 1.92133 7.61305 1 10 1C12.387 1 14.6761 1.92133 16.3639 3.56133C18.0518 5.20132 19 7.42564 19 9.74497Z"
-                                         stroke="#565764" stroke-width="1.5" stroke-linecap="round"
-                                         stroke-linejoin="round" />
-                                   </svg>
-                                </span>
-                             </div>
-                             <div class="location-content">
-                                <h4 class="location-title">@lang('property.ct_ci')</h4>
-                                <p><a target="_blank" href="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d496.52994218980706!2d-3.9733825644093854!3d5.380406078868583!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfc1edb4793b0cd3%3A0x1e53a872b17489ae!2sRond%20point%20supermarch%C3%A9!5e0!3m2!1sfr!2sci!4v1698060936156!5m2!1sfr!2sci">
-                                 @lang('property.ct_loc') <br> @lang('property.ct_tk')</a></p>
-                             </div>
-                          </div>
-                       </li>
-                       {{-- <li>
-                          <div class="location">
-                             <div class="location-icon">
-                                <span>
-                                   <svg width="20" height="25" viewBox="0 0 20 25" fill="none"
-                                      xmlns="http://www.w3.org/2000/svg">
-                                      <path opacity="0.5"
-                                         d="M10 1C7.61305 1 5.32387 1.92133 3.63604 3.56133C1.94821 5.20132 1 7.42564 1 9.74497C1 17.6154 10 23.7368 10 23.7368C10 23.7368 19 17.6154 19 9.74497C19 7.42564 18.0518 5.20132 16.3639 3.56133C14.6761 1.92133 12.387 1 10 1ZM10 13.2429C9.28799 13.2429 8.59196 13.0377 7.99994 12.6534C7.40793 12.269 6.94651 11.7227 6.67404 11.0836C6.40155 10.4444 6.33026 9.74108 6.46918 9.06248C6.60808 8.38398 6.95094 7.7607 7.45441 7.27149C7.95788 6.78229 8.59934 6.44915 9.29768 6.31418C9.99602 6.17921 10.7198 6.24848 11.3777 6.51323C12.0355 6.77798 12.5977 7.22633 12.9933 7.80157C13.3888 8.37681 13.6 9.0531 13.6 9.74497C13.6 10.6726 13.2207 11.5624 12.5456 12.2184C11.8705 12.8744 10.9548 13.2429 10 13.2429Z"
-                                         fill="#9A9DB0" />
-                                      <path
-                                         d="M10.0004 13.2397C11.9887 13.2397 13.6004 11.6737 13.6004 9.74178C13.6004 7.80987 11.9887 6.24377 10.0004 6.24377C8.01217 6.24377 6.40039 7.80987 6.40039 9.74178C6.40039 11.6737 8.01217 13.2397 10.0004 13.2397Z"
-                                         stroke="#565764" stroke-width="1.5" stroke-linecap="round"
-                                         stroke-linejoin="round" />
-                                      <path
-                                         d="M19 9.74497C19 17.6154 10 23.7368 10 23.7368C10 23.7368 1 17.6154 1 9.74497C1 7.42564 1.94821 5.20132 3.63604 3.56133C5.32387 1.92133 7.61305 1 10 1C12.387 1 14.6761 1.92133 16.3639 3.56133C18.0518 5.20132 19 7.42564 19 9.74497Z"
-                                         stroke="#565764" stroke-width="1.5" stroke-linecap="round"
-                                         stroke-linejoin="round" />
-                                   </svg>
-                                </span>
-                             </div>
-                             {{-- <div class="location-content">
-                                <h4 class="location-title">Burkina Faso</h4>
-                                <p><a target="_blank" href="#">Lorem ipsum dolor sir amet</a></p>
-                             </div>
-                          </div>
-                       </li> --}}
-                    </ul>
-                 </div>
-              </div>
-              <div class="col-xl-6 col-lg-6">
-                 <div class="map-bg">
-                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d496.52994218980706!2d-3.9733825644093854!3d5.380406078868583!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfc1edb4793b0cd3%3A0x1e53a872b17489ae!2sRond%20point%20supermarch%C3%A9!5e0!3m2!1sfr!2sci!4v1698060936156!5m2!1sfr!2sci"></iframe>
-                 </div>
-              </div>
-           </div>
+                </div>
+                <div class="col-xl-6 col-lg-6">
+                    <div class="map-bg">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d496.52994218980706!2d-3.9733825644093854!3d5.380406078868583!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfc1edb4793b0cd3%3A0x1e53a872b17489ae!2sRond%20point%20supermarch%C3%A9!5e0!3m2!1sfr!2sci!4v1698060936156!5m2!1sfr!2sci"></iframe>
+                    </div>
+                </div>
+            </div>
         </div>
-     </section>
-     <!-- map-area-end -->
+    </section>
+    <!-- map-area-end -->
 
 @endsection
 

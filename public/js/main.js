@@ -199,10 +199,6 @@
             }
         });
 
-        // $(".has-mega-menu").on("click", function () {
-        //     $(this).children(".submenu").toggle().FadeIn(700);
-        // });
-
         let arrow = $(".tp-main-menu-mobile .has-dropdown > a");
 
         arrow.each(function () {
