@@ -12,7 +12,7 @@
         <div class="row">
             <div class="col-xxl-12">
                 <div class="breadcrumb__content breadcrumb__content-2 text-center p-relative z-index-1">
-                    <h3 class="breadcrumb__title fs-1 text-dark">Ressources graphiques</h3>
+                    <h3 class="breadcrumb__title fs-1 text-dark">@lang('property.re_gr')</h3>
                 </div>
             </div>
         </div>
@@ -29,10 +29,8 @@
                     <div class="container py-5">
                         <div class="row">
                             <div class="col-md-4">
-                                <h4 class="fw-bold">Logotype</h4>
-                                <p>Notre signature typographique utilise des formes de lettres personnalisées inspirées
-                                    des courbes et une forme de spiralle avec la lettre <strong>P</strong>. Le logotype
-                                    peut être utilisé dans l'une des deux couleurs suivantes : Bleu ou blanc.</p>
+                                <h4 class="fw-bold">@lang('property.re_lo')</h4>
+                                <p>@lang('property.re_ld') <strong>P</strong>. @lang('property.re_lt')</p>
                             </div>
                             <div class="col-md-8">
                                 <div class="card">
@@ -53,10 +51,8 @@
                         </div>
                         <div class="row pt-5">
                             <div class="col-md-4">
-                                <h4 class="fw-bold">Icône</h4>
-                                <p>Étant donné que la présence de Paymetrust existe en grande partie en ligne,
-                                    l'apparence cohérente de notre icône est essentielle pour garantir que notre public
-                                    reconnaisse notre marque dans divers espaces.</p>
+                                <h4 class="fw-bold">@lang('property.re_ic')</h4>
+                                <p>@lang('property.re_eta')</p>
                             </div>
                             <div class="col-md-8">
                                 <div class="card">
@@ -70,9 +66,8 @@
                         </div>
                         <div class="row pt-5">
                             <div class="col-md-4">
-                                <h4 class="fw-bold">Paiement sécurisé</h4>
-                                <p>Votre sécurité est au cœur de nos priorités. Nous réalisons d'importants contrôles
-                                    concernant notre conformité aux normes en vigueur et le stockage des données.</p>
+                                <h4 class="fw-bold">@lang('property.re_pay')</h4>
+                                <p>@lang('property.re_secu')</p>
                             </div>
                             <div class="col-md-8">
                                 <div class="card">

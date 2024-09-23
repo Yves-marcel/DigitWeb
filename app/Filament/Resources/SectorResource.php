@@ -3,9 +3,9 @@
 namespace App\Filament\Resources;
 
 use App\Filament\Resources\SectorResource\Pages;
-use App\Filament\Resources\SectorResource\RelationManagers;
 use App\Models\Sector;
 use Filament\Forms;
+use Filament\Forms\Components\Select;
 use Filament\Forms\Form;
 use Filament\Resources\Resource;
 use Filament\Tables;
@@ -27,6 +27,9 @@ class SectorResource extends Resource
                     ->label('Nom')
                     ->required()
                     ->maxLength(255),
+                Select::make('langue')
+                    ->required()
+                    ->options(config('studycase.lang'))
             ]);
     }
 
@@ -40,6 +43,8 @@ class SectorResource extends Resource
                 Tables\Columns\TextColumn::make('name')
                     ->label('Nom')
                     ->searchable(),
+                Tables\Columns\TextColumn::make('langue')
+                    ->label('Langue'),
                 Tables\Columns\TextColumn::make('deleted_at')
                     ->dateTime()
                     ->sortable()
@@ -72,7 +77,7 @@ class SectorResource extends Resource
     public static function getRelations(): array
     {
         return [
-            //
+        
         ];
     }
 

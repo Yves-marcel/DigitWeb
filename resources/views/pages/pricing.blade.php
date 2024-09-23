@@ -10,8 +10,8 @@
            <div class="row">
               <div class="col-lg-12">
                 <div class="portfolio-inner-2 text-center mb-50">
-                    <h4 class="portfolio-inner-2-head fs-1">Une tarification claire. <br> adaptée à tous les secteurs d'activité <br> et sans surprises.</h4>
-                    <p>Pas de frais minimum ou de frais cachés. <br> Avec Paymetrust vous ne payez que les transactions réussies</p>
+                    <h4 class="portfolio-inner-2-head fs-1">@lang('property.pri_ta')<br> @lang('property.pri_tf') <br> @lang('property.pri_s')</h4>
+                    <p>@lang('property.pris_pas') <br> @lang('property.pri_av')</p>
                 </div>
               </div>
            </div>
@@ -46,16 +46,16 @@
         </div>
         <div class="about-inner-box bg-dark">
            <div class="about-inner-content-3">
-              <h4 class="about-inner-title-3 text-white">Notre offre</h4>
+              <h4 class="about-inner-title-3 text-white">@lang('property.pri_of')</h4>
               <p class="text-light">
-                Notre tarification s’adapte à votre activité et vos besoins, afin d’être plus transparente et optimal pour votre activité.
+               @lang('property.pri_nt')
               </p>
               <ul class="about-inner-list">
-                 <li class="text-light"><i class="fa-sharp fa-solid fa-circle-check text-white"></i> Accès complet à toutes les fonctionnalités du back-office marchand</li>
-                 <li class="text-light"><i class="fa-sharp fa-solid fa-circle-check text-white"></i> Facturation uniquement sur les transactions réussies</li>
-                 <li class="text-light"><i class="fa-sharp fa-solid fa-circle-check text-white"></i> Configuration simple et statistiques en temps réel</li>
-                 <li class="text-light"><i class="fa-sharp fa-solid fa-circle-check text-white"></i> Accepter des paiements en ligne dans plus de 8 pays et 3 devises</li>
-                 <li class="text-light"><i class="fa-sharp fa-solid fa-circle-check text-white"></i> Profiter d’une diversité de moyens de paiement nationaux et internationaux</li>
+                 <li class="text-light"><i class="fa-sharp fa-solid fa-circle-check text-white"></i> @lang('property.pri_acc')</li>
+                 <li class="text-light"><i class="fa-sharp fa-solid fa-circle-check text-white"></i> @lang('property.pri_fac')</li>
+                 <li class="text-light"><i class="fa-sharp fa-solid fa-circle-check text-white"></i> @lang('property.pri_conf')</li>
+                 <li class="text-light"><i class="fa-sharp fa-solid fa-circle-check text-white"></i> @lang('property.pri_acep')</li>
+                 <li class="text-light"><i class="fa-sharp fa-solid fa-circle-check text-white"></i> @lang('property.pri_prof')</li>
               </ul>
            </div>
         </div>
@@ -69,9 +69,9 @@
            <div class="row justify-content-center">
               <div class="col-lg-8">
                  <div class="tpsection-wrapper text-center mb-50">
-                    <h2 class="tpsection-title-two">Besoin d'un <br>
+                    <h2 class="tpsection-title-two">@lang('property.pri_be') <br>
                        <span class="big-shape2">
-                          tarif sur mesure ?
+                        @lang('property.pri_tam')
                           <svg width="305" height="31" viewBox="0 0 305 31" fill="none"
                              xmlns="http://www.w3.org/2000/svg">
                              <path d="M2.6805 18.9903C2.6805 18.9903 192.566 -5.15589 299.014 12.3064" stroke="#FFCE5A"
@@ -81,16 +81,21 @@
                           </svg>
                        </span>
                     </h2>
-                    <p style="line-height: 32px;">Nous offrons une tarification avantageuse aux entreprises <br> qui traitent un volume supérieur à 50 000 000 XOF par mois.</p>
+                    <p style="line-height: 32px;">@lang('property.pri_ns_ofr') <br> @lang('property.pri_ki')</p>
                  </div>
               </div>
            </div>
            <div class="row justify-content-center">
               <div class="col-lg-6">
                  <div class="tpcta-wrapper text-center">
-                    <a class="green-btn" href="javascript();" data-tf-slider="NV2uL3oh" data-tf-position="right" data-tf-opacity="100"
-                    data-tf-iframe-props="title=Contactez notre équipe" data-tf-transitive-search-params data-tf-medium="snippet">Contactez notre équipe</a>
-                 </div>
+                  <a href="{{route('contact')}}">
+                     <button type="button" class="light-blue-btn mr-20">@lang('property.contact')</button>
+                     </a>
+                    
+                 </div> 
+                                                 
+              </div> 
+              
               </div>
            </div>
         </div>

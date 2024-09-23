@@ -3,7 +3,6 @@
 namespace Database\Seeders;
 
 use App\Models\Client;
-use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
 
 class ClientSeeder extends Seeder
@@ -37,7 +36,7 @@ class ClientSeeder extends Seeder
                 'logo' => url('images/partners/editec.png'),
                 'website' => '#',
                 'status' => true,
-            ]
+            ],
         ];
         foreach ($items as $item) {
             Client::create($item);

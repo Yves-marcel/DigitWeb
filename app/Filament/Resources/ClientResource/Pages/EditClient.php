@@ -14,6 +14,7 @@ class EditClient extends EditRecord
     protected function mutateFormDataBeforeSave(array $data): array
     {
         Artisan::call('optimize:clear');
+
         return $data;
     }
 

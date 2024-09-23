@@ -10,25 +10,25 @@
                 <div class="banner-4">
                     <div class="banner-4-content text-center">
                         <h4 class="banner-4-title text-center fs-1 cd-headline clip is-full-width my-5 line-custom">
-                            Boostez vos performances <br> avec nos solutions de <br>paiement en ligne
+                            @lang('property.boost') <br>@lang('property.solu') <br>@lang('property.p_ligne')
                         </h4>
                         <p class="pt-5 fs-6">
-                            Transférez, encaissez, suivez et centralisez les dépenses à partir d'un seul compte.
-                            Paymetrust offre des solutions de paiement simples, innovantes et sécurisées qui vous permettent de rester
-                            concentrés sur vos priorités.
+                                @lang('property.tans_enc')
                         </p>
-                        <div class="banner-4-btn mb-30">
-                            <a class="blue-btn" href="javascript();" data-tf-slider="NV2uL3oh" data-tf-position="right" data-tf-opacity="100"
-                            data-tf-iframe-props="title=Contactez notre équipe" data-tf-transitive-search-params data-tf-medium="snippet">Contactez notre équipe</a>
+                        <div>
+                            <a href="{{route('contact')}}">
+                                <button  type="button" class="light-blue-btn mr-20">@lang('property.contact')</button>
+                                </a>
                         </div>
                     </div>
                 </div>
+                <br>
                 <div class="barnda-area">
                     <div class="container">
                         <div class="row">
                             <div class="col-lg-12">
                                 <div class="brand-content mb-50">
-                                    <h4 class="brand-title ps-0 fw-semibold">Ils nous font confiance</h4>
+                                    <h4 class="brand-title ps-0 fw-semibold">@lang('property.confi')</h4>
                                 </div>
                             </div>
                         </div>
@@ -39,7 +39,8 @@
                                     <a class="brand-5-item pe-5" href="{{ $partner['website'] }}" target="_blank">
                                         <img width="130" src="{{ str_contains($partner['logo'], 'http') ? $partner['logo'] : asset('/storage/'. $partner['logo']) }}" alt="{{ $partner['name'] }}">
                                     </a>
-                                    @endforeach
+                                    @endforeach 
+                            
                                 </div>
                             </div>
                         </div>
@@ -59,7 +60,7 @@
             <div class="col-lg-6">
                 <div class="tpsection-wrapper text-center mb-75">
                     <h2 class="tpsection-title-two">
-                        Nos <span>Solutions
+                        @lang('property.n') <span>@lang('property.sl')
                             <svg width="226" height="22" viewBox="0 0 226 22" fill="none"
                                 xmlns="http://www.w3.org/2000/svg">
                                 <path d="M3.3413 13.4215C3.3413 13.4215 142.59 -4.26273 220.652 8.52508"
@@ -77,12 +78,12 @@
                 <div class="tpseo p-relative mb-40">
                     <div class="tpseo-bg"></div>
                     <div class="tpseo-content">
-                        <h4 class="tpseo-title mb-15">Paiement marchand</h4>
-                        <p>Entreprise, Administration publique, Université, Ecoles, Boutique en ligne et divers. Encaissez vos paiements en ligne via notre API doté d’une technologie pointue…
+                        <h4 class="tpseo-title mb-15">@lang('property.payement_marchand')</h4>
+                        <p>@lang('property.admi')
                         </p>
                         <div class="tpseo-info">
                             <div class="tpseo-details">
-                                <a href="{{ route('products.payment') }}">En savoir plus <i class="fa-light fa-arrow-right"></i></a>
+                                <a href="{{ route('products.payment') }}">@lang('property.en_savoir_plus') <i class="fa-light fa-arrow-right"></i></a>
                             </div>
                         </div>
                     </div>
@@ -95,12 +96,12 @@
                 <div class="tpseo p-relative mb-40">
                     <div class="tpseo-bg tpseo-bg2"></div>
                     <div class="tpseo-content">
-                        <h4 class="tpseo-title mb-15">Paiement de masse</h4>
-                        <p>Effectuez des transferts d'argent simples ou groupés vers tous les opérateurs mobile money et les banques d'un seul compte. Une expérience fluide et sécurisée pour transférer de l'argent rapidement.
+                        <h4 class="tpseo-title mb-15">@lang('property.p_masse')</h4>
+                        <p>@lang('property.eff_trans')
                         </p>
                         <div class="tpseo-info">
                             <div class="tpseo-details">
-                                <a href="{{ route('products.transfers') }}">En savoir plus <i class="fa-light fa-arrow-right"></i></a>
+                                <a href="{{ route('products.transfers') }}">@lang('property.en_savoir_plus') <i class="fa-light fa-arrow-right"></i></a>
                             </div>
                         </div>
                     </div>
@@ -113,11 +114,11 @@
                 <div class="tpseo p-relative mb-40">
                     <div class="tpseo-bg tpseo-bg3"></div>
                     <div class="tpseo-content">
-                        <h4 class="tpseo-title mb-15">API Direct</h4>
-                        <p>Notre API Direct  – la solution ultime pour l'interopérabilité et le règlement de l'argent mobile. Notre infrastructure a été construite pour garantir la plus grande efficacité et excellence pour vos paiements en argent mobile.</p>
+                        <h4 class="tpseo-title mb-15">@lang('property.api')</h4>
+                        <p>@lang('property.notre_api').</p>
                         <div class="tpseo-info">
                             <div class="tpseo-details">
-                                <a target="_blank" href="https://documenter.getpostman.com/view/16390052/Tzedg4ca">En savoir plus <i class="fa-light fa-arrow-right"></i></a>
+                                <a target="_blank" href="https://documenter.getpostman.com/view/16390052/Tzedg4ca">@lang('property.en_savoir_plus') <i class="fa-light fa-arrow-right"></i></a>
                             </div>
                         </div>
                     </div>
@@ -138,8 +139,8 @@
         <div class="row justify-content-center">
             <div class="col-lg-8">
                 <div class="tpsection-wrapper text-center mb-60">
-                    <h2 class="tpsection-title-two">En quelques chiffres</h2>
-                    <p class="text-center">* 2022 uniquement</p>
+                    <h2 class="tpsection-title-two"> @lang('property.chif')</h2>
+                    <p class="text-center">@lang('property.uniq') </p>
                 </div>
             </div>
         </div>
@@ -151,7 +152,7 @@
                             <span data-purecounter-duration="1" data-purecounter-end="890" class="purecounter"></span>
                             M+
                         </h3>
-                        <p><span>encaissements </span> effectués</p>
+                        <p><span>@lang('property.enc') </span> @lang('property.effec')</p>
                     </div>
                 </div>
             </div>
@@ -162,7 +163,7 @@
                             <span data-purecounter-duration="1" data-purecounter-end="200" class="purecounter"></span>
                             M+
                         </h3>
-                        <p><span>Règlements</span> effectués</p>
+                        <p><span> @lang('property.regl')</span> @lang('property.effec')</p>
                     </div>
                 </div>
             </div>
@@ -173,7 +174,7 @@
                             <span data-purecounter-duration="1" data-purecounter-end="99" class="purecounter"></span>
                             +
                         </h3>
-                        <p><span>Taux de succès </span></p>
+                        <p><span> @lang('property.ts') </span></p>
                     </div>
                 </div>
             </div>
@@ -187,7 +188,7 @@
         <div class="row">
             <div class="col-lg-12">
                 <div class="tpsection__wrapper text-center mb-70">
-                    <h3 class="tpsection__title">Pourquoi utiliser nos solutions ?</h3>
+                    <h3 class="tpsection__title">@lang('property.pk')</h3>
                 </div>
             </div>
         </div>
@@ -201,7 +202,7 @@
                         <div class="tpprocess__wrapper">
                             <span class="tpprocess__count mb-25">1</span>
                             <h4 class="tpprocess__title fw-bold">
-                                Paiement en moins d'une minute
+                                @lang('property.p_en_moin')
                             </h4>
                         </div>
                         <div class="tpprocess-shape-one d-none d-md-block">
@@ -218,7 +219,7 @@
                         <div class="tpprocess__wrapper tpprocess__two">
                             <span class="tpprocess__count mb-25">2</span>
                             <h4 class="tpprocess__title fw-bold">
-                                Reversement de vos fonds en 24h
+                                @lang('property.rever_fond')
                             </h4>
                         </div>
                         <div class="tpprocess-shape-two d-none d-lg-block">
@@ -235,7 +236,7 @@
                         <div class="tpprocess__wrapper tpprocess__three">
                             <span class="tpprocess__count mb-25">3</span>
                             <h4 class="tpprocess__title fw-bold">
-                                Moyens de paiement Multiples
+                                @lang('property.moyen_mult')
                             </h4>
                         </div>
                         <div class="tpprocess-shape-three d-none d-md-block">
@@ -252,7 +253,7 @@
                         <div class="tpprocess__wrapper tpprocess__four">
                             <span class="tpprocess__count mb-25">4</span>
                             <h4 class="tpprocess__title fw-bold">
-                                Acceptez et encaissez les paiements dans plus de 8 pays d’Afrique francophone.
+                                @lang('property.accep')
                             </h4>
                         </div>
                     </div>
@@ -270,7 +271,7 @@
             <div class="col-lg-10">
                 <div class="tpsection-wrapper text-center pb-60">
                     <h2 class="tpsection-title-two">
-                        Notre guichet de paiement est connecté à plus de 100 moyens de paiement ce qui vous offre la meilleure expérience possible
+                        @lang('property.notre_guichet')
                     </h2>
                 </div>
             </div>
@@ -338,24 +339,24 @@
                 <div class="col-lg-12">
                     <div class="tpdrive-wrapper mt-10 ml-55 mr-95">
                         <div class="tpdrive-content text-center">
-                            <h5 class="tpdrive-title mb-20">Une solution de paiement à portée <br> africaine et mondiale</h5>
+                            <h5 class="tpdrive-title mb-20">@lang('property.solu_pay') <br>@lang('property.afr_mondiale') </h5>
                             <div class="row pb-40">
                                 <div class="col-md-4">
                                     <div class="d-flex align-items-center">
                                         <i class="ti ti-circle-check-filled fs-2"></i>
-                                        <p class="m-0 ms-2">+ de 8 pays </p>
+                                        <p class="m-0 ms-2"> @lang('property.plus_p') </p>
                                     </div>
                                 </div>
                                 <div class="col-md-4">
                                     <div class="d-flex align-items-center">
                                         <i class="ti ti-circle-check-filled fs-2"></i>
-                                        <p class="m-0 ms-2">+ de 37 moyens de paiements</p>
+                                        <p class="m-0 ms-2">@lang('property.plus_moyen_p')</p>
                                     </div>
                                 </div>
                                 <div class="col-md-4">
                                     <div class="d-flex align-items-center">
                                         <i class="ti ti-circle-check-filled fs-2"></i>
-                                        <p class="m-0 ms-2">+ 3 devises prises en compte</p>
+                                        <p class="m-0 ms-2">@lang('property.dev_en_compte')</p>
                                     </div>
                                 </div>
                             </div>
@@ -390,9 +391,8 @@
                 <div class="col-lg-6">
                     <div class="tpdrive-wrapper ml-100">
                         <div class="tpdrive-content">
-                            <h5 class="tpdrive-title mb-15">Gérez votre activité en toute simplicité</h5>
-                            <p>Effectuez des remboursements, suivez vos paiements et gardez un oeil sur votre chiffre
-                                d’affaires où que vous soyez.</p>
+                            <h5 class="tpdrive-title mb-15">@lang('property.ges_simpl')</h5>
+                            <p>@lang('property.eff_remb')</p>
                         </div>
                     </div>
                 </div>
@@ -411,34 +411,35 @@
         <div class="container">
             <div class="row justify-content-center">
                 <div class="col-md-12">
-                    <h3 class="mb-0 fw-bold">Gain de temps, gain d'argent. <span class="text-secondary fw-normal">
-                            Intégrez simplement Paymetrust Paiement et Paymetrust Règlement sur votre site avec nos
-                            plugins et API gratuit.</span></h3>
+                    <h3 class="mb-0 fw-bold">@lang('property.g_temps') <span class="text-secondary fw-normal">
+                            @lang('property.inter_simpl')</span></h3>
                 </div>
             </div>
             <div class="row py-5">
                 <div class="col-md-6">
-                    <h5>Modules &amp; intégrations.</h5>
+                    <h5>@lang('property.mdl')&amp; @lang('property.inte').</h5>
                     <div class="row">
                         <div class="col-md-6 mb-3">
                             <div class="d-flex align-items-center bg-light text-dark p-3 rounded">
                                 <div class="flex-shrink-0">
-                                    <img src="https://paymetrust.net/images/icons/prestashop.png" width="50"
-                                        alt="Prestashop">
+                                    <a href="https://prestashop.com" target="_blank">
+                                    <img src="{{ asset('images/mip/prestashop.png') }}" width="50"
+                                        alt="Prestashop" class="img-mip">
                                 </div>
                                 <div class="flex-grow-1 ms-3 text-dark fw-bold">
-                                    Prestashop
+                                    Prestashop </a>
                                 </div>
                             </div>
                         </div>
                         <div class="col-md-6 mb-3">
                             <div class="d-flex align-items-center bg-light text-dark p-3 rounded">
                                 <div class="flex-shrink-0">
-                                    <img src="https://paymetrust.net/images/icons/woocommerce.png" width="50"
-                                        alt="Woocommerce">
+                                    <a href="https://woocommerce.com" target="_blank">
+                                    <img src="{{ asset('images/mip/woocommerce.png') }}" width="50"
+                                        alt="Woocommerce" class="img-mip">
                                 </div>
                                 <div class="flex-grow-1 ms-3 text-dark fw-bold">
-                                    Woocommerce
+                                    Woocommerce </a>
                                 </div>
                             </div>
                         </div>
@@ -450,30 +451,33 @@
                         <div class="col-md-4 mb-5">
                             <div class="d-flex align-items-center bg-light text-dark p-3 rounded">
                                 <div class="flex-shrink-0">
-                                    <img src="https://paymetrust.net/images/icons/nodejs.png" width="50" alt="nodejs">
+                                    <a href="https://nodejs.org" target="_blank">
+                                    <img src="{{ asset('images/mip/nodejs.png') }}" width="50" alt="nodejs" class="img-mip">
                                 </div>
                                 <div class="flex-grow-1 ms-3 text-dark fw-bold">
-                                    NodeJs
+                                    NodeJs </a>
                                 </div>
                             </div>
                         </div>
                         <div class="col-md-4 mb-5">
                             <div class="d-flex align-items-center bg-light text-dark p-3 rounded">
                                 <div class="flex-shrink-0">
-                                    <img src="https://paymetrust.net/images/icons/php.png" width="50" alt="Php">
+                                    <a href="https://php.net" target="_blank">
+                                    <img src="{{ asset('images/mip/php.png') }}" width="50" alt="Php" class="img-mip">
                                 </div>
                                 <div class="flex-grow-1 ms-3 text-dark fw-bold">
-                                    Php
+                                    Php </a>
                                 </div>
                             </div>
                         </div>
                         <div class="col-md-4 mb-5">
                             <div class="d-flex align-items-center bg-light text-dark p-3 rounded">
                                 <div class="flex-shrink-0">
-                                    <img src="https://paymetrust.net/images/icons/ruby.png" width="50" alt="ruby">
+                                    <a href="https://rubyonrails.org" target="_blank">
+                                    <img src="{{ asset('images/mip/ruby.png') }}" width="50" alt="ruby" class="img-mip">
                                 </div>
                                 <div class="flex-grow-1 ms-3 text-dark fw-bold">
-                                    Ruby
+                                    Ruby </a>
                                 </div>
                             </div>
                         </div>
@@ -497,10 +501,8 @@
                 <div class="col-lg-6">
                     <div class="tpdrive-wrapper mt-10 ml-55 mr-95">
                         <div class="tpdrive-content">
-                            <h5 class="tpdrive-title mb-20">Des possibilités d'intégration sans fin</h5>
-                            <p>Intégrez facilement Paymetrust dans votre boutique en ligne avec l'un de nos packages ou
-                                plug-ins. Vous préférez coder vous-même ? Utilisez simplement notre API pour créer votre
-                                propre solution de paiement.</p>
+                            <h5 class="tpdrive-title mb-20">@lang('property.posi_inte')</h5>
+                            <p>@lang('property.inter_faci_bou')</p>
                         </div>
                     </div>
                 </div>
@@ -527,9 +529,8 @@
                 <div class="col-lg-6">
                     <div class="tpdrive-wrapper ml-100">
                         <div class="tpdrive-content">
-                            <h5 class="tpdrive-title mb-15">Toujours sécurisé.</h5>
-                            <p>Nous réalisons régulièrement d’importants contrôles pour garantir l’inviolabilité et
-                                l’intégrité des systèmes et des données.</p>
+                            <h5 class="tpdrive-title mb-15">@lang('property.tjr_secu')</h5>
+                            <p>@lang('property.real_reg')</p>
                         </div>
                     </div>
                 </div>
@@ -551,7 +552,7 @@
             <div class="col-lg-6 col-md-8">
                 <div class="tpsection__wrapper mb-45">
                     <div class="tpbanner__sub-title mb-15">
-                        <span>Découverte</span>
+                        <span>@lang('property.decou')</span>
                         <i>
                             <svg width="150" height="40" viewBox="0 0 150 40" fill="none"
                                 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
@@ -567,7 +568,7 @@
                             </svg>
                         </i>
                     </div>
-                    <h2 class="tpsection__title">Étude de cas</h2>
+                    <h2 class="tpsection__title">@lang('property.etude_cas')</h2>
                 </div>
             </div>
             <div class="col-lg-6 col-md-4">
@@ -687,10 +688,10 @@
         <div class="row justify-content-center">
             <div class="col-lg-8">
                 <div class="tpsection-wrapper text-center mb-50">
-                    <p>Besoin de plus d'information ?</p>
-                    <h2 class="tpsection-title-two">Contactez notre <br>
+                    <p>@lang('property.bs_inte')</p>
+                    <h2 class="tpsection-title-two">@lang('property.ct_ntr')<br>
                         <span class="big-shape2">
-                            équipe
+                            @lang('property.eq')
                             <svg width="305" height="31" viewBox="0 0 305 31" fill="none"
                                 xmlns="http://www.w3.org/2000/svg">
                                 <path d="M2.6805 18.9903C2.6805 18.9903 192.566 -5.15589 299.014 12.3064"
@@ -706,8 +707,10 @@
         <div class="row justify-content-center">
             <div class="col-lg-6">
                 <div class="tpcta-wrapper text-center">
-                    <a class="green-btn" href="javascript();" data-tf-slider="NV2uL3oh" data-tf-position="right" data-tf-opacity="100"
-                    data-tf-iframe-props="title=Contactez notre équipe" data-tf-transitive-search-params data-tf-medium="snippet">Contactez notre équipe</a>
+                    <a class="light-blue-btn mr-20" href="{{route('contact')}}"
+                    data-tf-position="right" data-tf-opacity="100"
+                    data-tf-iframe-props="title=Contactez notre équipe" data-tf-transitive-search-params
+                    data-tf-medium="snippet">@lang('property.cne')</a>
                 </div>
             </div>
         </div>

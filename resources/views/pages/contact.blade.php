@@ -4,75 +4,44 @@
 
 @section('content')
 
-@php
-        $settings = \App\Tools\Website::settings();
-    @endphp
+{{-- @php
+        //$settings = \App\Tools\Website::settings();
+    //@endphp --}}
       <!-- contact-area-start -->
       <section class="contact-area contact-bg pt-200">
         <div class="container">
            <div class="row">
               <div class="col-xl-5 col-lg-6">
                  <div class="contact-content mb-30">
-                    <h4 class="contact-title">Contactez notre équipe d'expert</h4>
-                    <p>Vous rencontrez un problème ? N'hésitez pas à contacter le support de Paymetrust grâce à la bulle en bas à gauche de la plateforme, disponible 7j/7 et 24h/24. Nous vous répondrons avec plaisir !</p>
-                    <div class="contact-info">
-                       <a href="mailto:{{ \App\Tools\Website::getSetting('sales_email', $settings) }}" class="contact-mail mb-15">
-                          <span>
-                             <svg width="22" height="17" viewBox="0 0 22 17" fill="none"
-                                xmlns="http://www.w3.org/2000/svg">
-                                <path opacity="0.5" d="M21 0.5L11 10.2778L1 0.5H21Z" fill="#9A9DB0" />
-                                <path d="M21 0.5L11 10.2778L1 0.5" stroke="#565764" stroke-linecap="round"
-                                   stroke-linejoin="round" />
-                                <path
-                                   d="M1 0.5H21V15.6111C21 15.8469 20.9122 16.073 20.7559 16.2397C20.5996 16.4064 20.3877 16.5 20.1667 16.5H1.83333C1.61232 16.5 1.40036 16.4064 1.24408 16.2397C1.0878 16.073 1 15.8469 1 15.6111V0.5Z"
-                                   stroke="#565764" stroke-linecap="round" stroke-linejoin="round" />
-                                <path d="M9.18229 8.5L1.26562 16.2444" stroke="#565764" stroke-linecap="round"
-                                   stroke-linejoin="round" />
-                                <path d="M20.7526 16.2444L12.8359 8.5" stroke="#565764" stroke-linecap="round"
-                                   stroke-linejoin="round" />
-                             </svg>
-                          </span>
-                          {{ \App\Tools\Website::getSetting('sales_email', $settings) }}
-                          <i>
-                             <svg width="14" height="14" viewBox="0 0 14 14" fill="none"
-                                xmlns="http://www.w3.org/2000/svg">
-                                <path d="M1 7H13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
-                                   stroke-linejoin="round" />
-                                <path d="M7 1L13 7L7 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
-                                   stroke-linejoin="round" />
-                             </svg>
-                          </i>
-                       </a>
-                    </div>
+                    <h4 class="contact-title">@lang('property.ct_des')</h4>
+                    <p>@lang('property.ct_pro')</p>
                     <div class="contact-social">
-                       <a href="https://www.facebook.com/paymetrust"><i class="fa-brands fa-facebook-f"></i></a>
-                       <a href="https://www.linkedin.com/company/paymetrust"><i class="fa-brands fa-linkedin-in"></i></a>
-                       <a href="https://github.com/Paymetrust"><i class="fa-brands fa-github"></i></a>
+                       <a href="https://www.facebook.com/paymetrust" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+                       <a href="https://www.linkedin.com/company/paymetrust" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+                       <a href="https://github.com/Paymetrust" target="_blank"><i class="fa-brands fa-github"></i></a>
                     </div>
                  </div>
               </div>
               <div class="offset-xl-1 col-xl-6 col-lg-6">
+              <div class="alert alert-success d-none" id="alert" role="alert"></div>
                  <div class="contact-form">
-                    <h4 class="contact-form-title">Formulaire de contact</h4>
-                    <form id="contact-form">
+                    <h4 class="contact-form-title">@lang('property.ct_frm')</h4>
+                    <form id="contact-form" method="POST" action="{{route('contact.send')}}">
+                     @csrf
                        <div class="contact-form-input">
-                          <input name="name" type="text" placeholder="Nom et prénom(s)">
+                          <input name="name" type="text" placeholder="@lang('property.ct_np') *" value="{{ old('name') }}" required>
                        </div>
                        <div class="contact-form-input">
-                          <input name="email" type="email" placeholder="Adresse email">
+                          <input name="email" type="email" placeholder="@lang('property.ct_em') *" value="{{ old('email') }}" required>
                        </div>
                        <div class="contact-form-input">
-                          <input name="subject" type="text" placeholder="Sujet">
+                          <input name="subject" type="text" placeholder="@lang('property.ct_sub') *" value="{{ old('subject') }}" required>
                        </div>
                        <div class="contact-form-input">
-                          <textarea name="message" placeholder="Votre message" name="message"></textarea>
-                       </div>
-                       <div class="contact-form-check d-flex align-items-center mb-25">
-                          <input class="form-check-input" type="checkbox" value="" id="flexCheckDefault01">
-                          <label class="contact-form-label" for="flexCheckDefault01">En soumettant, j'accepte les termes et conditions</label>
+                          <textarea name="message" placeholder="@lang('property.ct_mes') *" name="message" required>{{ old('message') }}</textarea>
                        </div>
                        <div class="contact-form-btn">
-                          <button type="submit" class="tp-btn">Envoyer</button>
+                          <button type="submit" class="light-blue-btn mr-20" aria-label="Close">@lang('property.ct_sd')</button>
                        </div>
                     </form>
                  </div>
@@ -89,8 +58,8 @@
               <div class="col-xl-6 col-lg-6">
                  <div class="map-wrap">
                     <div class="map-content">
-                       <span>NOS BUREAUX</span>
-                       <h4 class="map-title">Visitez nos bureaux, notre centre d'innovation</h4>
+                       <span>@lang('property.ct_br')</span>
+                       <h4 class="map-title">@lang('property.ct_vst')</h4>
                     </div>
                     <ul>
                        <li>
@@ -114,9 +83,9 @@
                                 </span>
                              </div>
                              <div class="location-content">
-                                <h4 class="location-title">Côte d'Ivoire</h4>
+                                <h4 class="location-title">@lang('property.ct_ci')</h4>
                                 <p><a target="_blank" href="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d496.52994218980706!2d-3.9733825644093854!3d5.380406078868583!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfc1edb4793b0cd3%3A0x1e53a872b17489ae!2sRond%20point%20supermarch%C3%A9!5e0!3m2!1sfr!2sci!4v1698060936156!5m2!1sfr!2sci">
-                                    Immeuble du rond-point CNPS, Abidjan-Cocody Angré <br> 9ème tranche, Côte d'Ivoire.</a></p>
+                                 @lang('property.ct_loc') <br> @lang('property.ct_tk')</a></p>
                              </div>
                           </div>
                        </li>
@@ -140,10 +109,10 @@
                                    </svg>
                                 </span>
                              </div>
-                             <div class="location-content">
+                             {{-- <div class="location-content">
                                 <h4 class="location-title">Burkina Faso</h4>
                                 <p><a target="_blank" href="#">Lorem ipsum dolor sir amet</a></p>
-                             </div>
+                             </div> --}}
                           </div>
                        </li>
                     </ul>

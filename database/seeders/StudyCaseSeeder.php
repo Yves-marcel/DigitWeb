@@ -5,7 +5,6 @@ namespace Database\Seeders;
 use App\Models\Product;
 use App\Models\Sector;
 use App\Models\StudyCase;
-use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
 
 class StudyCaseSeeder extends Seeder
@@ -15,7 +14,7 @@ class StudyCaseSeeder extends Seeder
      */
     public function run(): void
     {
-        for ($i=0; $i < 10; $i++) {
+        for ($i = 0; $i < 10; $i++) {
             $items = [
                 [
                     'product_id' => Product::inRandomOrder()->first()->id,
@@ -48,7 +47,7 @@ class StudyCaseSeeder extends Seeder
                     </div>
                     <p>Sunt ad enim labore consectetur. Consectetur cupidatat culpa qui irure do. Labore amet aliquip eu ullamco incididunt cillum elit eu. Occaecat amet Lorem nisi pariatur irure in reprehenderit sint ut velit sunt mollit tempor. Nulla cillum cupidatat pariatur qui ex do. Mollit laboris sint duis aliquip minim proident magna.</p>
                  </div>",
-                    'status' => 'published'
+                    'status' => 'published',
                 ],
             ];
             foreach ($items as $item) {

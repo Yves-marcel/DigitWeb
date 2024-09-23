@@ -19,6 +19,7 @@ return new class extends Migration
             $table->string('name');
             $table->string('cover');
             $table->longText('content');
+            $table->string('langue')->nullable();
             $table->string('status')->default('draft');
             $table->softDeletes();
             $table->timestamps();

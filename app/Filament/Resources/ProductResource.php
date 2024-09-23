@@ -3,10 +3,10 @@
 namespace App\Filament\Resources;
 
 use App\Filament\Resources\ProductResource\Pages;
-use App\Filament\Resources\ProductResource\RelationManagers;
 use App\Models\Product;
 use Filament\Forms;
 use Filament\Forms\Components\FileUpload;
+use Filament\Forms\Components\Select;
 use Filament\Forms\Form;
 use Filament\Resources\Resource;
 use Filament\Tables;
@@ -32,6 +32,9 @@ class ProductResource extends Resource
                 Forms\Components\TextInput::make('description')
                     ->maxLength(255),
                 FileUpload::make('logo')->required(),
+                Select::make('langue')
+                    ->required()
+                    ->options(config('studycase.lang'))
             ]);
     }
 
@@ -48,6 +51,8 @@ class ProductResource extends Resource
                 Tables\Columns\TextColumn::make('description')
                     ->searchable(),
                 ImageColumn::make('logo'),
+
+                Tables\Columns\TextColumn::make('langue')->searchable(),
                 Tables\Columns\TextColumn::make('deleted_at')
                     ->dateTime()
                     ->sortable()
@@ -80,7 +85,7 @@ class ProductResource extends Resource
     public static function getRelations(): array
     {
         return [
-            //
+            
         ];
     }
 
@@ -100,5 +105,11 @@ class ProductResource extends Resource
             ->withoutGlobalScopes([
                 SoftDeletingScope::class,
             ]);
+    }
+
+    public static function create(Form $form)
+    {
+        $data = $form->getState();
+        $data; 
     }
 }

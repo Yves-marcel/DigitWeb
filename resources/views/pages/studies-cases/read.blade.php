@@ -21,13 +21,13 @@
                     <ul class="portfolio-details-info text-center pl-170 pr-170">
                        <li>
                           <div class="portfolio-details-info-item">
-                             <span>Solution</span>
+                             <span>@lang('property.sltio')</span>
                              <p>{{ $item->product->name }}</p>
                           </div>
                        </li>
                        <li>
                           <div class="portfolio-details-info-item">
-                             <span>Secteur d'activité</span>
+                             <span>@lang('property.sect_acty')</span>
                              <p>{{ $item->sector->name }}</p>
                           </div>
                        </li>
@@ -44,7 +44,7 @@
            <div class="row">
               <div class="col-lg-12">
                  <div class="portfolio-details-related">
-                    <h4 class="portfolio-details-related-title">Etudes de cas similaires:</h4>
+                    <h4 class="portfolio-details-related-title">@lang('property.etd_simi')</h4>
                  </div>
               </div>
            </div>

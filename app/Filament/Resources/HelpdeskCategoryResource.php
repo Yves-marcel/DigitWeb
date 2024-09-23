@@ -3,7 +3,6 @@
 namespace App\Filament\Resources;
 
 use App\Filament\Resources\HelpdeskCategoryResource\Pages;
-use App\Filament\Resources\HelpdeskCategoryResource\RelationManagers;
 use App\Models\HelpdeskCategory;
 use Filament\Forms;
 use Filament\Forms\Form;
