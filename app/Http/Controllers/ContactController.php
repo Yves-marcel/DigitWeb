@@ -35,7 +35,7 @@ class ContactController extends Controller
                 Lang::FR->value => 'Votre message a été envoyé avec succès.',
                 Lang::EN->value => 'Your message has been sent successfully.'
             ];
-            
+
             if(isset($selectedLanguage)){
                 $successMessage = $messages[$selectedLanguage] ?? $messages[Lang::FR->value];
             }
@@ -44,8 +44,8 @@ class ContactController extends Controller
             return new JsonResponse(['success' => $successMessage]);
 
         } catch (\Exception $e) {
-             Log::error('Échec de l\'envoi du mail : '.$e->getMessage());
-             throw $e;
+            Log::error('Échec de l\'envoi du mail : ' . $e->getMessage());
+            return response()->json(['error' => 'Échec de l\'envoi du message. Veuillez réessayer plus tard.'], 500);
         }
     }
 }
