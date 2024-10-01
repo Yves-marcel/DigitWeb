@@ -8,13 +8,14 @@
             <div class="row g-4">
                 <div class="col-lg-7">
                     <div class="banner-4">
-                        <div class="banner-4-content text-center">
-                            <h4 class="banner-4-title text-center fs-1 cd-headline clip is-full-width my-5 line-custom">
+                        <div class="banner-4-content text-left">
+                            <h4 class="banner-4-title text-left fs-1 cd-headline clip is-full-width my-5 line-custom">
                                 @lang('property.boost') <br>@lang('property.solu') <br>@lang('property.p_ligne')
                             </h4>
                             <p class="pt-5 fs-6">
                                 @lang('property.tans_enc')
                             </p>
+                            <br>
                             <div>
                                 <a href="{{ route('contact') }}">
                                     <button type="button" class="light-blue-btn mr-20">@lang('property.contact')</button>
@@ -119,7 +120,7 @@
     </section>
     <!-- seo-area-end -->
 
-
+    @include('components.interconnected')
     <!-- funfact-area-start -->
     <section class="funfact-area pt-50 pb-70 bg-light">
         <div class="container">
@@ -231,9 +232,7 @@
             </div>
         </div>
     </div>
-
-    @include('components.interconnected')
-
+    @include('components.africaPayment')
     <section class="drive-area p-relative drive-section-bottom pt-105">
         <div class="container">
             <div class="tp-drive-shape p-relative">
@@ -241,8 +240,8 @@
                     <div class="col-lg-12">
                         <div class="tpdrive-wrapper mt-10 ml-55 mr-95">
                             <div class="tpdrive-content text-center">
-                                <h5 class="tpdrive-title mb-20">@lang('property.solu_pay') <br>@lang('property.afr_mondiale') </h5>
-                                <div class="row pb-40">
+                                {{-- <h5 class="tpdrive-title mb-20">@lang('property.solu_pay') <br>@lang('property.afr_mondiale') </h5> --}}
+                                {{-- <div class="row pb-40">
                                     <div class="col-md-3">
                                         <div class="d-flex align-items-center">
                                             <i class="ti ti-circle-check-filled fs-2"></i>
@@ -261,7 +260,7 @@
                                             <p class="m-0 ms-2">@lang('property.dev_en_compte')</p>
                                         </div>
                                     </div>
-                                </div>
+                                </div> --}}
                             </div>
                         </div>
                     </div>

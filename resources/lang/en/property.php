@@ -21,7 +21,7 @@ return [
     'english' => 'English',
     're_gra' => 'Graphic resources',
     'soc' => 'Company',
-    'adr' => 'Building at the CNPS roundabout, Abidjan-Cocody Angré 9th tranche, Ivory Coast.',
+    'adr' => 'Abidjan-Cocody Angré 9th tranche, Ivory Coast.',
     'apr' => 'About us',
     'cdu' => 'General conditions',
     'plt' => 'Privacy Policy',

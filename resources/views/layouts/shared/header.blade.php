@@ -21,7 +21,7 @@
                                                 <a href="{{ route('products.payment') }}"
                                                     class="col-md-4 homemenu has-mega-menu">
                                                     <img class="rounded" width="100"
-                                                        src="{{ asset('images/products/payment.svg') }}"
+                                                        src="{{ asset('images/icons/payementmarchand.png') }}"
                                                         alt="Paiement en ligne">
                                                     <div class="demo-name">
                                                         <span>@lang('property.payement_marchand')</span>
@@ -29,7 +29,7 @@
                                                 </a>
                                                 <a href="{{ route('products.transfers') }}" class="col-md-4 homemenu">
                                                     <img class="rounded" width="100"
-                                                        src="{{ asset('images/products/payout.svg') }}"
+                                                        src="{{ asset('images/icons/payementmasse.png') }}"
                                                         alt="Paiement de masse">
                                                     <div class="demo-name">
                                                         <span>@lang('property.transfert_argent')</span>
