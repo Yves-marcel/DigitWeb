@@ -117,6 +117,13 @@ return [
     'mt_rgl' => 'Settlement amount',
     'mlds' => ' Millions dollard',
     'taux_suc' => '99% success rate.',
+    'trxioa' => 'Number of transactionsb per year',
+    'ht_pta' => '10 Countries covered',
+    'devsa' => 'Currencies',
+    'mt_rgla' => 'Means of payment',
+    'mldsa' => 'Means',
+    'taux_suca' => '95% success rate',
+
     'int_facil_ntr' => 'Easily integrate our solution on your web or mobile platforms.',
     'colabo_com' => 'In close collaboration with our developer community, we have developed modules and plugins to allow you to benefit from our expertise and quickly integrate our payment solution into your business. Our modules are fully open source and freely accessible.',
     'select_mip' => 'Select your payment integration method.',

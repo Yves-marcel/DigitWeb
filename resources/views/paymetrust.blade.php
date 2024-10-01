@@ -157,7 +157,7 @@
                     <div class="funfact d-flex align-items-start justify-content-center mb-30">
                         <div class="funfact-content">
                             <h4 class="funfact-count">
-                                +<span data-purecounter-duration="1" data-purecounter-end="11" class="purecounter"></span>
+                                +<span data-purecounter-duration="1" data-purecounter-end="10" class="purecounter"></span>
                             </h4>
                             <p><span> @lang('property.regl')</span></p>
                         </div>
@@ -240,8 +240,8 @@
                     <div class="col-lg-12">
                         <div class="tpdrive-wrapper mt-10 ml-55 mr-95">
                             <div class="tpdrive-content text-center">
-                                {{-- <h5 class="tpdrive-title mb-20">@lang('property.solu_pay') <br>@lang('property.afr_mondiale') </h5> --}}
-                                {{-- <div class="row pb-40">
+                                {{-- <h5 class="tpdrive-title mb-20">@lang('property.solu_pay') <br>@lang('property.afr_mondiale') </h5>
+                                <div class="row pb-40">
                                     <div class="col-md-3">
                                         <div class="d-flex align-items-center">
                                             <i class="ti ti-circle-check-filled fs-2"></i>

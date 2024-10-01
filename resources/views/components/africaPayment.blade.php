@@ -41,23 +41,20 @@
                 <div class="row justify-content-center">
                     <div class="col-lg-5">
                         <div class="tpfunfact-wrapper text-center mb-50">
-                            <span class="tpfunfact-title">@lang('property.trxio')</span>
+                            <span class="tpfunfact-title">@lang('property.trxioa')</span>
                             <h5 class="tpfunfact-count mb-15">+10 Millions</h5>
                             <div class="tpfunfact-tag">
-                                <span><i class='fab fa-font-awesome-alt'
-                                        style='font-size:24px'></i>@lang('property.ht_pt')</span>
-                                <span><i><img src="{{ asset('img/shape/funfact-icon-2.png') }}" alt=""></i>4
-                                    @lang('property.devs')</span>
+                                <span>+ @lang('property.ht_pta')</span>
                             </div>
                         </div>
                     </div>
                     <div class="col-lg-5">
                         <div class="tpfunfact-wrapper text-center mb-50">
-                            <span class="tpfunfact-title">@lang('property.mt_rgl')</span>
-                            <h5 class="tpfunfact-count mb-15">+5 <span>@lang('property.mlds')</span></h5>
+                            <span class="tpfunfact-title">@lang('property.mt_rgla')</span>
+                            <h5 class="tpfunfact-count mb-15">+65 <span>@lang('property.mldsa')</span></h5>
                             <div class="tpfunfact-tag">
                                 <span><i><img src="{{ asset('img/shape/funfact-icon-3.png') }}"
-                                            alt=""></i>@lang('property.taux_suc')</span>
+                                            alt=""></i>@lang('property.taux_suca')</span>
                             </div>
                         </div>
                     </div>
