@@ -10,7 +10,7 @@
                     <div class="banner-4">
                         <div class="banner-4-content text-left">
                             <h4 class="banner-4-title text-left fs-1 cd-headline clip is-full-width my-5 line-custom">
-                                @lang('property.boost') <br>@lang('property.solu') <br>@lang('property.p_ligne')
+                                @lang('property.boost')
                             </h4>
                             <p class="pt-5 fs-6">
                                 @lang('property.tans_enc')
@@ -92,7 +92,7 @@
                             </div>
                         </div>
                         <div class="tpseo-thumb pb-40">
-                            <img src="{{ asset('images/products/payment.svg') }}" width="150" alt="Payment">
+                            <img src="{{ asset('images/icons/payementmarchand-trx.png') }}" width="150" alt="Payment">
                         </div>
                     </div>
                 </div>
@@ -111,7 +111,7 @@
                             </div>
                         </div>
                         <div class="tpseo-thumb pb-40">
-                            <img src="{{ asset('images/products/payout.svg') }}" width="150" alt="Payout">
+                            <img src="{{ asset('images/icons/payementmasse-trx.png') }}" width="150" alt="Payout">
                         </div>
                     </div>
                 </div>
@@ -198,34 +198,36 @@
             <div class="row py-4">
                 <div class="col text-center">
                     <a href="#" class="py-2 text-decoration-none">
-                        <img src="{{ asset('images/icons/security.png') }}" width="70" alt="Conformite et securite.">
+                        <img src="{{ asset('images/icons/security.png') }}" width="70" alt="Conformite et securite."
+                            class="mb-10">
                         <p><span>@lang('property.p_en_moin')</span></p>
                     </a>
                 </div>
                 <div class="col text-center">
                     <a href="#" class="py-2 text-decoration-none">
                         <img src="{{ asset('images/icons/integrationpmt.png') }}" width="70"
-                            alt="Integration rapide et facile.">
+                            alt="Integration rapide et facile." class="mb-10">
                         <p><span>@lang('property.Intg')</span></p>
                     </a>
                 </div>
                 <div class="col text-center">
                     <a href="#" class="py-2 text-decoration-none">
                         <img src="{{ asset('images/icons/money.png') }}" width="70"
-                            alt="Reversement marchand en 24h.">
+                            alt="Reversement marchand en 24h." class="mb-10">
                         <p><span>@lang('property.rever_fond')</span></p>
                     </a>
                 </div>
                 <div class="col text-center">
                     <a href="#" class="py-2 text-decoration-none">
                         <img src="{{ asset('images/icons/mastercard.png') }}" width="70"
-                            alt="Diversite de Methode de payement.">
+                            alt="Diversite de Methode de payement." class="mb-10">
                         <p><span>@lang('property.moyen_mult')</span></p>
                     </a>
                 </div>
                 <div class="col text-center">
                     <a href="#" class="py-2 text-decoration-none">
-                        <img src="{{ asset('images/icons/globe.png') }}" width="70" alt="Presence geographique.">
+                        <img src="{{ asset('images/icons/globe.png') }}" width="70" alt="Presence geographique."
+                            class="mb-10">
                         <p><span>@lang('property.accep')</span></p>
                     </a>
                 </div>
@@ -348,7 +350,7 @@
     <!-- drive-area-end -->
 
     <!-- project-area-start -->
-    <section class="case-area pb-80 pt-50 fix">
+    {{-- <section class="case-area pb-80 pt-50 fix">
         <div class="container">
             <div class="row">
                 <div class="col-lg-6 col-md-8">
@@ -429,7 +431,7 @@
                     @endforeach
                 @endif
             </div>
-        </div>
+        </div> --}}
     </section>
     <!-- project-area-end -->
 

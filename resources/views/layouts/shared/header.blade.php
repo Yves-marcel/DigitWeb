@@ -49,9 +49,6 @@
                                             target="_blank">@lang('property.dev')</a>
                                     </li>
                                     <li>
-                                        <a href="{{ route('pricing') }}"> @lang('property.tarifs')</a>
-                                    </li>
-                                    <li>
                                         <a href="https://paymetrust.breezy.hr" target="_blank"> @lang('property.carriere')</a>
                                     </li>
                                     <li>

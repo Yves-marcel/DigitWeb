@@ -34,10 +34,6 @@
                                 <ul>
                                     <li><a href="{{ route('products.payment') }}">@lang('property.payement_marchand')</a></li>
                                     <li><a href="{{ route('products.transfers') }}">@lang('property.transfert_argent')</a></li>
-                                    <li><a target="_blank"
-                                            href="https://documenter.getpostman.com/view/16390052/Tzedg4ca">@lang('property.api')</a>
-                                    </li>
-                                </ul>
                             </div>
                         </div>
                     </div>
@@ -56,7 +52,7 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="col-lg-4 col-md-6 col-sm-6">
                         <div class="footer-widget footer-widget-2 footer-2-col-3 mb-40 ps-0">
                             <h4 class="footer-widget-title mb-15">@lang('property.soc')</h4>
                             <div class="footer-widget-link">
@@ -87,14 +83,9 @@
                             </div>
                             <div class="footer-widget-content ms-3">
                                 <div class="footer-widget-social2">
-                                    <a target="_blank" class="footer-facebook"
-                                        href="https://www.facebook.com/paymetrust"><i
-                                            class="fa-brands fa-facebook-f"></i></a>
                                     <a target="_blank" class="footer-linkedin"
                                         href="https://www.linkedin.com/company/paymetrust"><i
                                             class="fa-brands fa-linkedin-in"></i></a>
-                                    <a target="_blank" href="https://github.com/Paymetrust"><i
-                                            class="fa-brands fa-github"></i></a>
                                 </div>
                             </div>
                         </div>
@@ -105,7 +96,7 @@
                 <div class="row">
                     <div class="col-lg-12">
                         <div class="footer-widget-copyright footer-widget-copyright2 text-center">
-                            <span>© <?php echo date('Y'); ?> @lang('property.foot').</span>
+                            <span>© <?php echo date('Y'); ?> @lang('property.foot')</span>
                         </div>
                     </div>
                 </div>

@@ -1,5 +1,5 @@
 <section class="award-area tp-large-box award-bg pt-50 p-relative fix"
-    data-background="{{ asset('img/banner/award-bg-2.png') }}">
+    data-background="{{ asset('img/banner/payment-method-bg.png') }}">
     <div class="container">
         <div class="row justify-content-center">
             <div class="col-lg-10">

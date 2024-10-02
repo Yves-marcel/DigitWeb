@@ -24,16 +24,14 @@ return [
     're_gra' => 'Ressouces graphiques',
     'soc' => 'Société',
 
-    'adr' => 'Abidjan-Cocody Angré 9ème tranche, Côte d\'Ivoire.',
+    'adr' => 'Abidjan-Cocody Angré 9ème tranche',
     'apr' => 'Qui sommes-nous ?',
     'cdu' => 'Conditions génerales',
     'plt' => 'Politique de confidentialité',
     'ml' => 'Mention légale',
     'cookies' => 'Cookies',
     'foot' => 'Paymetrust SAS. Tous droits réservés',
-    'boost' => 'Découvrez nos services',
-    'solu' => 'tout-en-un de paiement',
-    'p_ligne' => 'et de règlement en ligne',
+    'boost' => 'Connecter votre activité à des millions de clients en Afrique grâce aux APIs de mobile money.',
     'tans_enc' => 'À la recherche d\'un prestataire de services de paiement fiable et sécurisé ? Paymetrust vous offre une
                 plateforme de paiement rapide et sécurisée, disponible dans plus de 10 pays africains. Intégrez facilement tous les
                 moyens de paiement sur vos plateformes Web, mobiles, SaaS ou e-commerce, et gérez vos transactions quotidiennes
@@ -74,13 +72,13 @@ return [
     'posi_inte' => 'Des possibilités d\'intégration sans fin',
     'inter_faci_bou' => 'Intégrez facilement Paymetrust dans votre boutique en ligne avec l\'un de nos packages ou plug-ins. Vous préférez coder vous-même ? Utilisez simplement notre API pour créer votre propre solution de paiement.',
     'tjr_secu' => 'Toujours sécurisé.',
-    'real_reg' => 'Nous réalisons régulièrement d’importants contrôles pour garantir l\’inviolabilité et l\’intégrité des systèmes et des données.',
+    'real_reg' => 'Nous réalisons régulièrement d’importants contrôles pour garantir l’inviolabilité et l’intégrité des systèmes et des données.',
     'decou' => 'Découverte',
     'bs_inte' => 'Vous voulez en savoir plus sur nos offres de produit ?',
     'ct_ntr' => 'Vous voulez en savoir plus',
     'eq' => 'sur nos offres de produit ?',
     'cne' => 'Contactez-nous',
-    'cm_col_pay' => 'Commencez à collecter des paiements en ligne',
+    'cm_col_pay' => 'Commencez à collecter des paiements en ligne.',
     'cvmat' => 'Créez votre compte marchand',
 
     'col_pay' => 'Collectez vos paiements en ligne en toute simplicité.',
@@ -112,7 +110,7 @@ return [
     'momo' => 'Mobile Mone',
     'uti_pay' => 'Utilisez des moyens de paiement populaires pour une expérience locale.',
     'cmt_uti' => 'Prêt à vous lancer avec notre solution de paiement de masse ?',
-    'gest_compt_mar' => 'Ouvrez votre compt',
+    'gest_compt_mar' => 'Ouvrez votre compte',
     'eff_vtr_conf' => 'Complétez la vérification de conformité',
     'int_solu' => 'Intégrez nos APIs',
     'cmt_col_pay' => 'Collectez les paiements en ligne de vos clients',
@@ -1249,7 +1247,7 @@ complet de vos paiements de masse et téléchargez les détails des transactions
                 enregistrements de vos demandes et de leur résolution.',
     'plc_ctpol' => 'Cette politique de confidentialité a été mise à jour pour la dernière fois en Janvier 2023..',
 
-    'ab_fa' => 'Nous facilitons les transactions en Afrique et dans le monde.',
+    'ab_fa' => 'Nous facilitons les transactions de mobile money en Afrique pour type de business.',
 
     'ab_def' => 'Faites défiler',
     'ab_ba' => 'vers le bas',
@@ -1316,7 +1314,7 @@ complet de vos paiements de masse et téléchargez les détails des transactions
     'ct_mesa' => 'Votre message a été envoyé avec succès.',
 
     'ovrc' => 'Ouvrez votre compte',
-    'cplv' => 'Complétez la vérification de conformité',
+    'cplv' => 'Complétez la vérification de conformité.',
     'inapis' => 'Intégrez nos APIs',
     'effpmas' => 'Effectuez vos paiements de masse rapides et sécurisés',
     'plance' => 'Prêt à vous lancer',

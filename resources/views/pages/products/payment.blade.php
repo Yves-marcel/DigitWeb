@@ -37,7 +37,7 @@
                     <div class="services-item-4 text-center">
                         <div class="services-content-4">
                             <h5 class="title text-white">@lang('property.contr')</h5>
-                            <p class="text-white">@lang('property.simpl_contr')</p>
+                            <p class="text-white text-justify">@lang('property.simpl_contr')</p>
                         </div>
                     </div>
                 </div>
@@ -96,52 +96,6 @@
             </div>
         </div>
     </div>
-
-    {{-- <div class="container-fluid bg-white py-5">
-    <div class="container">
-        {{-- <div class="row justify-content-center">
-            <div class="col-md-6 text-center">
-                <h2 class="fs-1 fw-bold">@lang('property.ch_meth')</h2>
-                <p class="py-3">@lang('property.pmt_dev')</p>
-            </div>
-        </div>
-        <div class="row">
-            <div class="col-md-6">
-                <div class="card shadow-none rounded">
-                    <div class="card-body">
-                        <div class="d-flex">
-                            <div class="flex-grow-1 me-3">
-                                <a href="#" class="nav-link text-primary fw-medium">@lang('property.ovr_fr')</a>
-                                <h4 class="fw-bold fs-3 mt-2">@lang('property.carte_cre')</h4>
-                                <p>@lang('property.pay_visa')</p>
-                            </div>
-                            <div class="flex-shrink-0">
-                                <img src="{{ asset('images/credit_card.png') }}" width="70"
-                                    alt="Carte de débit et de crédit">
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div> 
-            <div class="col-md-6">
-                <div class="card shadow-none rounded">
-                    <div class="card-body">
-                        <div class="d-flex">
-                            <div class="flex-grow-1 me-3">
-                                <a href="#" class="nav-link text-primary fw-medium">@lang('property.moy_pay_lo')</a>
-                                <h4 class="fw-bold fs-3 mt-2">@lang('property.momo')y</h4>
-                                <p>@lang('property.uti_pay')</p>
-                            </div>
-                            <div class="flex-shrink-0">
-                                <img src="{{ asset('images/mobile_money.png') }}" width="70" alt="Mobile Money">
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</div> --}}
 
     <section class="process__area pt-50">
         <div class="container">

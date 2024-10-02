@@ -36,38 +36,13 @@
     <br>
     <br>
     <section class="brand-area pb-50">
-        <div class="container-fluid">
-            <div class="row align-items-center">
-                <div class="col-lg-2 offset-lg-5 col-md-4">
-                    <div class="brand-wrapper ">
-                    </div>
-                </div>
-                <div class="col-lg-5 col-md-8">
-                    <div class="brand-inner-wrapper tpbrand-inner-active">
-                        @foreach (\App\Tools\Website::partners() as $partner)
-                            <div class="tpbrand-inner-item me-5">
-                                <img src="{{ asset($partner['logo']) }}" alt="{{ $partner['name'] }}">
-                            </div>
-                        @endforeach
-                    </div>
-                </div>
-                <br>
-                <br>
-                <br>
-                <br>
-                <br>
-                <br>
-            </div>
-        </div>
     </section>
     <!-- brand-area-end -->
-
-
     <section class="pb-110">
         <div class="container">
             <div class="row justify-content-center">
                 <div class="col-md-10">
-                    <div class="card">
+                    <div>
                         <div class="card-body m-4">
                             <p class="fw-semibold fs-5 line-custom text-dark">@lang('property.ab_pmt')
                             </p>
@@ -144,7 +119,9 @@
                     </div>
                 </div>
             </div>
+
         </div>
+
     </section>
 
 @endsection

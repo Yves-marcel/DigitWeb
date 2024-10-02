@@ -21,17 +21,14 @@ return [
     'english' => 'English',
     're_gra' => 'Graphic resources',
     'soc' => 'Company',
-    'adr' => 'Abidjan-Cocody Angré 9th tranche, Ivory Coast.',
+    'adr' => 'Abidjan-Cocody Angré 9th tranche',
     'apr' => 'About us',
     'cdu' => 'General conditions',
     'plt' => 'Privacy Policy',
     'ml' => 'Legal Notice',
     'cookies' => 'Cookies',
     'foot' => 'Paymetrust SAS. All rights reserved',
-    'boost' => 'Discover our all-in-one',
-
-    'solu' => 'online payment and',
-    'p_ligne' => 'settlement services',
+    'boost' => 'Connect your business to millions of customers in Africa with mobile money APIs.',
     'tans_enc' => 'Looking for a reliable and secure payment service provider? Paymetrust offers you a
                  secure payment platform, available in over 10 African countries. Easily integrate all payment
                  payment methods on your web, mobile, SaaS or e-commerce platforms, and manage your daily transactions
@@ -1129,7 +1126,7 @@ Keep a history of events and obtain statistics on your various mass transfers. l
     'plc_ndels' => 'We may ask you for additional details regarding your complaints and keep records of your requests and their resolution.',
     'plc_ctpol' => 'This privacy policy was last updated in January 2023.',
 
-    'ab_fa' => 'We facilitate transactions in Africa and around the world.',
+    'ab_fa' => 'We facilitate mobile money transactions in Africa for any type of business.',
 
     'ab_def' => 'Scroll',
     'ab_ba' => 'down',

@@ -177,7 +177,7 @@
 
     @include('components.noschiffre')
 
-    <div class="container-fluid">
+    {{-- <div class="container-fluid">
         <div class="container">
             <div class="row justify-content-center align-items-center">
                 <div class="col-md-7  order-0">
@@ -191,7 +191,7 @@
                 </div>
             </div>
         </div>
-    </div>
+    </div> --}}
 
     <section class="drive-area p-relative drive-section-bottom pt-105">
         <div class="container">
@@ -301,7 +301,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="row align-items-center">
+                {{-- <div class="row align-items-center">
                     <div class="col-lg-7">
                         <div class="tpdrive-wrapper ml-100">
                             <div class="tpdrive-content">
@@ -317,7 +317,7 @@
                             <img src="{{ asset('images/responsive.jpg') }}" alt="responsive">
                         </div>
                     </div>
-                </div>
+                </div> --}}
             </div>
         </div>
     </section>
