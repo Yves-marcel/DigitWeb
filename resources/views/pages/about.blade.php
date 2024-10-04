@@ -88,7 +88,7 @@
             </div>
             <div class="row mt-110">
                 <div class="col-lg-4 col-md-6">
-                    <div class="services-inner-2 mb-30">
+                    <div class="services-inner-2 mb-30 desg">
                         <div class="services-inner-2-content text-center">
                             <img src="{{ asset('images/icons/payementmarchand.png') }}" width="250"
                                 alt="Payement et Transfert.">
@@ -98,7 +98,7 @@
                     </div>
                 </div>
                 <div class="col-lg-4 col-md-6">
-                    <div class="services-inner-2 mb-30">
+                    <div class="services-inner-2 mb-30 desg">
                         <div class="services-inner-2-content text-center">
                             <img src="{{ asset('images/icons/securitepayement.png') }}" width="250" alt="Securite.">
                             <h4 class="services-inner-2-title">@lang('property.ab_mi')</h4>
@@ -109,7 +109,7 @@
                     </div>
                 </div>
                 <div class="col-lg-4 col-md-6">
-                    <div class="services-inner-2 mb-30">
+                    <div class="services-inner-2 mb-30 desg">
                         <div class="services-inner-2-content text-center">
                             <img src="{{ asset('images/icons/payementmasse.png') }}" width="250"
                                 alt="Inovation Transoarent securite.">
