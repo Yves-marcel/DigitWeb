@@ -29798,10 +29798,19 @@ div#action_call {
 .custom-padding {
     padding: 1rem 1rem;
 }
-.design {
-    background-color: #0077b5;
-}
 .desg {
     background-color: #008080;
     margin-right: 2rem;
+    height: 450px;
+}
+.ibg {
+    background-color: #e6f9ff;
+    border-radius: 5px;
+}
+.cardbd {
+    border-radius: 15px;
+    box-shadow: 5px 5px 5px 5px #e6e6e6;
+}
+.flag-pic {
+    border-radius: 100%;
 }
