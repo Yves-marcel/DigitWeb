@@ -3,12 +3,11 @@
 namespace App\Http\Controllers;
 
 use App\Mail\ContactMail;
-use Illuminate\Http\JsonResponse;
+use App\Utils\Enum\Lang;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\Facades\Session;
-use App\Utils\Enum\Lang;
 
 class ContactController extends Controller
 {
@@ -30,17 +29,19 @@ class ContactController extends Controller
 
         try {
             Mail::to('contact@paymetrust.net')->send(new ContactMail($validatedData));
-            
+
             $messages = [
                 Lang::FR->value => 'Votre message a été envoyé avec succès.',
-                Lang::EN->value => 'Your message has been sent successfully.'
+                Lang::EN->value => 'Your message has been sent successfully.',
             ];
 
             $successMessage = $messages[$selectedLanguage] ?? $messages[Lang::FR->value];
+
             return response()->json(['success' => $successMessage]);
 
         } catch (\Exception $e) {
-            Log::error('Échec de l\'envoi du mail : ' . $e->getMessage());
+            Log::error('Échec de l\'envoi du mail : '.$e->getMessage());
+
             return response()->json(['error' => 'Échec de l\'envoi du message. Veuillez réessayer plus tard svp.'], 500);
         }
     }

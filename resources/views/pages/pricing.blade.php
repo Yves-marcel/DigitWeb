@@ -95,22 +95,7 @@
         </div>
         </div>
     </section>
-
-    <div class="brand-area pb-30 pt-85">
-        <div class="container">
-            <div class="row justify-content-center">
-                <div class="col-xxl-10 col-xl-8 col-lg-10">
-                    <div class="tpbrand tpbrand-active">
-                        @foreach (\App\Tools\Website::partners() as $partner)
-                            <div class="tpbrand-item me-5">
-                                <img src="{{ asset($partner['logo']) }}" alt="{{ $partner['name'] }}">
-                            </div>
-                        @endforeach
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
+    <br><br>
 @endsection
 
 @push('scripts')

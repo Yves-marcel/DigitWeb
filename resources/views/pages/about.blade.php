@@ -41,52 +41,14 @@
             <div class="row justify-content-center">
                 <div class="col-md-10">
                     <div>
+                        <br>
+                        <br>
                         <div class="card-body m-4">
                             <p>@lang('property.ab_pmt')
                             </p>
                         </div>
                     </div>
                 </div>
-                {{-- <div class="col-md-6">
-                    <div class="d-flex align-items-center text-center justify-content-center mt-30">
-                        <div class="me-4 igcard">
-                            <img width="50" src="{{ asset('images/flags/1x1/ci.svg') }}" class="rounded-circle"
-                                alt="Côte d'Ivoire">
-                        </div>
-                        <div class="me-4 igcard">
-                            <img width="50" src="{{ asset('images/flags/1x1/ml.svg') }}" alt="Mali"
-                                class="rounded-circle">
-                        </div>
-                        <div class="me-4 igcard">
-                            <img width="50" src="{{ asset('images/flags/1x1/sn.svg') }}" alt="Sénégal"
-                                class="rounded-circle">
-                        </div>
-                        <div class="me-4 igcard">
-                            <img width="50" src="{{ asset('images/flags/1x1/tg.svg') }}" alt="Togo"
-                                class="rounded-circle">
-                        </div>
-                        <div class="me-4 igcard">
-                            <img width="50" src="{{ asset('images/flags/1x1/bf.svg') }}" alt="Burkina Faso"
-                                class="rounded-circle">
-                        </div>
-                        <div class="me-4 igcard">
-                            <img width="50" src="{{ asset('images/flags/1x1/bj.svg') }}" alt="Bénin"
-                                class="rounded-circle">
-                        </div>
-                        <div class="me-4 igcard">
-                            <img width="50" src="{{ asset('images/flags/1x1/gn.svg') }}" alt="Guinée"
-                                class="rounded-circle">
-                        </div>
-                        <div class="me-4 igcard">
-                            <img width="50" src="{{ asset('images/flags/1x1/cm.svg') }}" alt="Cameroun"
-                                class="rounded-circle">
-                        </div>
-                        <div class="me-4 igcard">
-                            <img width="55" src="{{ asset('images/flags/1x1/flag-rdc.png') }}" alt="rdc"
-                                class="rounded-circle">
-                        </div>
-                    </div>
-                </div> --}}
             </div>
 
 
@@ -94,66 +56,115 @@
         <div class="container mt-5">
             <div class="row d-flex justify-content-center">
                 <div class="col-4 col-sm-4 col-md-3 col-lg-2 mb-3 text-center" style="width: 8rem;">
-                    <img width="40" src="{{ asset('images/flags/1x1/ci.svg') }}"
+                    <img width="40" src="{{ asset('images/flags/1x1/ci.png') }}"
                         class="card-img-top rounded-circle img-fluid" alt="Image de la carte">
                     <div class="card-body">
-                        <h5 class="card-title text-center">CI</h5>
+                        <h5 class="card-title text-center">@lang('property.ci')</h5>
                     </div>
                 </div>
                 <div class="col-4 col-sm-4 col-md-3 col-lg-2 mb-3 text-center" style="width: 8rem;">
-                    <img width="40" src="{{ asset('images/flags/1x1/ml.svg') }}"
+                    <img width="40" src="{{ asset('images/flags/1x1/Mali.png') }}"
                         class="card-img-top rounded-circle img-fluid" alt="Image de la carte">
                     <div class="card-body">
-                        <h5 class="card-title text-center">Mali</h5>
+                        <h5 class="card-title text-center">@lang('property.mli')</h5>
                     </div>
                 </div>
                 <div class="col-4 col-sm-4 col-md-3 col-lg-2 mb-3 text-center" style="width: 8rem;">
-                    <img width="40" src="{{ asset('images/flags/1x1/sn.svg') }}"
+                    <img width="40" src="{{ asset('images/flags/1x1/sn.png') }}"
                         class="card-img-top rounded-circle img-fluid" alt="Image de la carte">
                     <div class="card-body">
-                        <h5 class="card-title text-center">Sénégal</h5>
+                        <h5 class="card-title text-center">@lang('property.sn')</h5>
                     </div>
                 </div>
                 <div class="col-4 col-sm-4 col-md-3 col-lg-2 mb-3 text-center" style="width: 8rem;">
-                    <img width="40" src="{{ asset('images/flags/1x1/tg.svg') }}"
+                    <img width="40" src="{{ asset('images/flags/1x1/tg.png') }}"
                         class="card-img-top rounded-circle img-fluid" alt="Image de la carte">
                     <div class="card-body">
-                        <h5 class="card-title text-center">Togo</h5>
+                        <h5 class="card-title text-center">@lang('property.tg')</h5>
                     </div>
                 </div>
                 <div class="col-4 col-sm-4 col-md-3 col-lg-2 mb-3 text-center" style="width: 8rem;">
-                    <img width="40" src="{{ asset('images/flags/1x1/bf.svg') }}"
+                    <img width="40" src="{{ asset('images/flags/1x1/bf.png') }}"
                         class="card-img-top rounded-circle img-fluid" alt="Image de la carte">
                     <div class="card-body">
-                        <h5 class="card-title text-center">BF</h5>
+                        <h5 class="card-title text-center">@lang('property.bf')</h5>
                     </div>
                 </div>
                 <div class="col-4 col-sm-4 col-md-3 col-lg-2 mb-3 text-center" style="width: 8rem;">
-                    <img width="40" src="{{ asset('images/flags/1x1/bj.svg') }}"
+                    <img width="40" src="{{ asset('images/flags/1x1/bj.png') }}"
                         class="card-img-top rounded-circle img-fluid" alt="Image de la carte">
                     <div class="card-body">
-                        <h5 class="card-title text-center">Bénin</h5>
+                        <h5 class="card-title text-center">@lang('property.bn')</h5>
                     </div>
                 </div>
                 <div class="col-4 col-sm-4 col-md-3 col-lg-2 mb-3 text-center" style="width: 8rem;">
-                    <img width="40" src="{{ asset('images/flags/1x1/gn.svg') }}"
+                    <img width="40" src="{{ asset('images/flags/1x1/gn.png') }}"
                         class="card-img-top rounded-circle img-fluid" alt="Image de la carte">
                     <div class="card-body">
-                        <h5 class="card-title text-center">Guinée</h5>
+                        <h5 class="card-title text-center">@lang('property.gn')</h5>
                     </div>
                 </div>
                 <div class="col-4 col-sm-4 col-md-3 col-lg-2 mb-3 text-center" style="width: 8rem;">
-                    <img width="40" src="{{ asset('images/flags/1x1/cm.svg') }}"
+                    <img width="40" src="{{ asset('images/flags/1x1/cm.png') }}"
                         class="card-img-top rounded-circle img-fluid" alt="Image de la carte">
                     <div class="card-body">
-                        <h5 class="card-title text-center">Cameroun</h5>
+                        <h5 class="card-title text-center">@lang('property.cm')</h5>
+                    </div>
+                </div>
+            </div>
+            <div class="row d-flex justify-content-center">
+                <div class="col-4 col-sm-4 col-md-3 col-lg-2 mb-3 text-center" style="width: 8rem;">
+                    <img width="40" src="{{ asset('images/flags/1x1/rdc.png') }}"
+                        class="card-img-top rounded-circle img-fluid" alt="Image de la carte">
+                    <div class="card-body">
+                        <h5 class="text-center">@lang('property.rdc')</h5>
                     </div>
                 </div>
                 <div class="col-4 col-sm-4 col-md-3 col-lg-2 mb-3 text-center" style="width: 8rem;">
-                    <img width="40" src="{{ asset('images/flags/1x1/flag-rdc.png') }}"
+                    <img width="40" src="{{ asset('images/flags/1x1/tchad.png') }}"
                         class="card-img-top rounded-circle img-fluid" alt="Image de la carte">
                     <div class="card-body">
-                        <h5 class="text-center">RDC</h5>
+                        <h5 class="text-center">@lang('property.tc')</h5>
+                    </div>
+                </div>
+                <div class="col-4 col-sm-4 col-md-3 col-lg-2 mb-3 text-center" style="width: 8rem;">
+                    <img width="40" src="{{ asset('images/flags/1x1/congobraza.png') }}"
+                        class="card-img-top rounded-circle img-fluid" alt="Image de la carte">
+                    <div class="card-body">
+                        <h5 class="card-title text-center">@lang('property.braza')</h5>
+                    </div>
+                </div>
+                <div class="col-4 col-sm-4 col-md-3 col-lg-2 mb-3 text-center" style="width: 8rem;">
+                    <img width="40" src="{{ asset('images/flags/1x1/gabon.png') }}"
+                        class="card-img-top rounded-circle img-fluid" alt="Image de la carte">
+                    <div class="card-body">
+                        <h5 class="text-center">@lang('property.gb')</h5>
+                    </div>
+                </div>
+                <div class="col-4 col-sm-4 col-md-3 col-lg-2 mb-3 text-center" style="width: 8rem;">
+                    <img width="40" src="{{ asset('images/flags/1x1/lb.png') }}"
+                        class="card-img-top rounded-circle img-fluid" alt="Image de la carte">
+                    <div class="card-body">
+                        <h5 class="text-center">@lang('property.lb')</h5>
+                    </div>
+                </div>
+                <div class="col-4 col-sm-4 col-md-3 col-lg-2 mb-3 text-center" style="width: 8rem;">
+                    <img width="40" src="{{ asset('images/flags/1x1/Niger.png') }}"
+                        class="card-img-top rounded-circle img-fluid" alt="Image de la carte">
+                    <div class="card-body">
+                        <h5 class="card-title text-center">@lang('property.ng')</h5>
+                    </div>
+                </div>
+                <div class="col-4 col-sm-4 col-md-3 col-lg-2 mb-3 text-center" style="width: 8rem;">
+                    <img width="40" src="{{ asset('images/flags/1x1/Tanzanie.png') }}"
+                        class="card-img-top rounded-circle img-fluid" alt="Image de la carte">
+                    <div class="card-body">
+                        <h5 class="text-center">@lang('property.tz')</h5>
+                    </div>
+                </div>
+                <div class="col-4 col-sm-4 col-md-3 col-lg-2 mb-3 text-center" style="width: 8rem;">
+                    <div class="card-body">
+                        <h5 class="text-center"></h5>
                     </div>
                 </div>
             </div>

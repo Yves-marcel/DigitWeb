@@ -64,7 +64,21 @@
                 <div class="col">
                     <div class="award-anim wow bounceIn" data-wow-duration=".6s" data-wow-delay=".6s">
                         <div class="award-item award-item7 shadow-none">
-                            <img src="{{ asset('images/operators/Airtel_circle-.png') }}" alt="Autre">
+                            <img src="{{ asset('images/operators/Logo_freemoney.png') }}" alt="Autre">
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="award-anim wow bounceIn" data-wow-duration=".6s" data-wow-delay=".6s">
+                        <div class="award-item award-item6 shadow-none">
+                            <img src="{{ asset('images/operators/Logo_Airtelmoney.png') }}" alt="mastercard">
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="award-anim wow bounceIn" data-wow-duration=".6s" data-wow-delay=".6s">
+                        <div class="award-item award-item7 shadow-none">
+                            <img src="{{ asset('images/operators/Logo_T-Money.png') }}" alt="Autre">
                         </div>
                     </div>
                 </div>

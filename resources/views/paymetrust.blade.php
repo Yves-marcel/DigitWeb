@@ -51,7 +51,7 @@
                     </div> --}}
                 </div>
                 <div class="col-lg-5 text-end">
-                    <img class="rounded" src="{{ asset('images/affiche-guichet-de-paiement.jpg') }}" alt="">
+                    <img class="rounded" src="{{ asset('images/affiche-guichet-de-paiement-accueil.jpg') }}" alt="">
                 </div>
             </div>
         </div>
@@ -146,7 +146,7 @@
                     <div class="funfact d-flex align-items-start justify-content-center mb-30">
                         <div class="funfact-content">
                             <h4 class="funfact-count">
-                                +<span data-purecounter-duration="1" data-purecounter-end="5" class="purecounter"></span>
+                                +<span data-purecounter-duration="1" data-purecounter-end="1" class="purecounter"></span>
                                 M
                             </h4>
                             <p><span>@lang('property.enc') </span></p>

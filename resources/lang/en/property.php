@@ -1130,13 +1130,9 @@ Keep a history of events and obtain statistics on your various mass transfers. l
 
     'ab_def' => 'Scroll',
     'ab_ba' => 'down',
-    'ab_pmt' => 'Our advanced payment our knowledge of African payment.African payment methods and tailor-made solutions for hundreds of markets and industries enable African companies.African businesses of all sizes to achieve their faster, easier and more secure securely.
-
- We offer our payment and transfer solutions to business customers operating in various sectors of activity.
-
- We are operational in 09 countries which are: Ivory Coast, Senegal, Burkina Faso, Mali, Guinea Conakry, Benin Cameroon, Togo, and soon, the extension of our network to Gabon, Niger and Guinea-Bissau',
+    'ab_pmt' => 'Our advanced payment technology, knowledge of African payment methods and tailor-made solutions for hundreds of markets and industries enable African businesses of all sizes to achieve their goals faster, easier and more securely.',
     'ab_vi' => 'Vision',
-    'ab_mi' => 'Mision',
+    'ab_mi' => 'Mission',
     'ab_hu' => 'Become the most reliable payment and money transfer hub covering covering 15 African countries by 2026',
 
     'ab_ns_sm' => 'Our mission is to guarantee continuous, rapid and secure processing of the transactions entrusted to us by our partners to positively impact the growth of their businesses.',
@@ -1204,5 +1200,20 @@ Keep a history of events and obtain statistics on your various mass transfers. l
     'effpmas' => 'Make your bulk payments fast and secure',
     'plance' => 'Ready to get started',
     'avsolu' => 'with our mass payment solution',
+    'ci' => 'CI',
+    'mli' => 'Mali',
+    'sn' => 'Senegal',
+    'tg' => 'Togo',
+    'bf' => 'BF',
+    'bn' => 'Benin',
+    'gn' => 'Guinea',
+    'cm' => 'Cameroon',
+    'rdc' => 'RDC',
+    'tc' => 'Tchad',
+    'braza' => 'Congo',
+    'gb' => 'Gabon',
+    'lb' => 'Liberia',
+    'ng' => 'Niger',
+    'tz' => 'Tanzania',
 
 ];
