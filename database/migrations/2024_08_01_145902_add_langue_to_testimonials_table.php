@@ -15,7 +15,6 @@ return new class extends Migration
 
             $table->string('langue')->nullable();
 
-            
         });
     }
 
@@ -26,7 +25,7 @@ return new class extends Migration
     {
         Schema::table('testimonials', function (Blueprint $table) {
             $table->dropColumn('langue');
-            
+
         });
     }
 };

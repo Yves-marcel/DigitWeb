@@ -1,11 +1,11 @@
 <section class="award-area tp-large-box award-bg pt-50 p-relative fix"
-    data-background="{{ asset('img/banner/award-bg-2.png') }}">
+    data-background="{{ asset('img/banner/payment-method-bg.png') }}">
     <div class="container">
         <div class="row justify-content-center">
             <div class="col-lg-10">
                 <div class="tpsection-wrapper text-center pb-60">
                     <h2 class="tpsection-title-two fs-4 pt-30">
-                       @lang('property.notre_guichet')
+                        @lang('property.notre_guichet')
                     </h2>
                 </div>
             </div>
@@ -57,7 +57,28 @@
                 <div class="col">
                     <div class="award-anim wow bounceIn" data-wow-duration=".6s" data-wow-delay=".6s">
                         <div class="award-item award-item7 shadow-none">
-                            <img src="{{ asset('images/operators/other.png') }}" alt="Autre">
+                            <img src="{{ asset('images/operators/Mpesa_circle.png') }}" alt="Autre">
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="award-anim wow bounceIn" data-wow-duration=".6s" data-wow-delay=".6s">
+                        <div class="award-item award-item7 shadow-none">
+                            <img src="{{ asset('images/operators/Logo_freemoney.png') }}" alt="Autre">
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="award-anim wow bounceIn" data-wow-duration=".6s" data-wow-delay=".6s">
+                        <div class="award-item award-item6 shadow-none">
+                            <img src="{{ asset('images/operators/Logo_Airtelmoney.png') }}" alt="mastercard">
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="award-anim wow bounceIn" data-wow-duration=".6s" data-wow-delay=".6s">
+                        <div class="award-item award-item7 shadow-none">
+                            <img src="{{ asset('images/operators/Logo_T-Money.png') }}" alt="Autre">
                         </div>
                     </div>
                 </div>

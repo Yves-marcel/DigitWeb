@@ -53,7 +53,7 @@ class SettingResource extends Resource
                     ->toggleable(isToggledHiddenByDefault: true),
             ])
             ->filters([
-                
+
             ])
             ->actions([
                 Tables\Actions\ViewAction::make(),
@@ -69,7 +69,7 @@ class SettingResource extends Resource
     public static function getRelations(): array
     {
         return [
-            
+
         ];
     }
 

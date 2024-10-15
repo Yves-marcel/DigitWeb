@@ -185,22 +185,18 @@
         let mobileNavContainer = document.querySelector(".tp-main-menu-mobile");
         mobileNavContainer.innerHTML = navContent;
 
-        // $(".has-mega-menu").on("click", function () {
-        //     var submenu = $(this).children(".submenu");
-
-        //     if (submenu.is(":visible")) {
-        //         submenu.attr("style", function (i, style) {
-        //             return style + "display: none !important;";
-        //         });
-        //     } else {
-        //         submenu.attr("style", function (i, style) {
-        //             return style + "display: inline-block !important;";
-        //         });
-        //     }
-        // });
-
         $(".has-mega-menu").on("click", function () {
-            $(this).children(".submenu").toggle().FadeIn(700);
+            var submenu = $(this).children(".submenu");
+
+            if (submenu.is(":visible")) {
+                submenu.attr("style", function (i, style) {
+                    return style + "display: none !important;";
+                });
+            } else {
+                submenu.attr("style", function (i, style) {
+                    return style + "display: inline-block !important;";
+                });
+            }
         });
 
         let arrow = $(".tp-main-menu-mobile .has-dropdown > a");
