@@ -29814,3 +29814,14 @@ div#action_call {
 .flag-pic {
     border-radius: 100%;
 }
+
+ul {
+    padding-left: 0; /* Supprime le padding du ul */
+    margin-left: 0; /* Supprime la marge gauche */
+}
+
+ul li {
+    padding-left: 20px; /* Supprime le padding gauche des li */
+    margin-left: 0; /* Supprime la marge gauche des li */
+    list-style-position: inside; /* Optionnel : ajuste les puces */
+}

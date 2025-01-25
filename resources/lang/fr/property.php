@@ -177,48 +177,31 @@ complet de vos paiements de masse et téléchargez les détails des transactions
     'sltio' => 'Solution',
     'sect_acty' => 'Secteur d\'activité',
     'etd_simi' => 'Etudes de cas similaires:',
-    'condition_gene_uti' => 'CONDITIONS GENERALES D\'UTILISATION',
-    'condi_site_web' => 'Les présentes conditions générales du site Web ci-après',
-    'coditio' => 'Conditions',
-    'mentio_lega' => 'mentionnés dans les présentes, régiront votre
-                accès et votre utilisation de notre site Web, y compris toutes les pages de ce site Web
-                collectivement appelés ce ',
-    'st_web' => 'site Web',
-    'conditio_appli' => 'Ces conditions s’appliquent pleinement à l’utilisation de notre site Web. En utilisant
-                notre site Web, vous acceptez expressément dans leur intégralité tous les termes et
-                conditions contenus dans les présentes. Vous ne devez pas utiliser ce site Web si vous avez une
-                objection à l’une de ces conditions.',
-    'condi_pmt' => 'PAYMETRUST, est une FINTECH, agrégateur de moyen de paiement spécialisé dans le
-                paiement digital, l’Intelligence Artificielle (AI) et l’Internet des Objets (IOT). Elle a
-                mis en place une passerelle de paiement et de transfert d’argent qui agrège les moyens de
-                paiements mobiles money et autres moyens de paiements.',
-    'condi_confiden' => 'En créant et en utilisant un Compte Marchand, (tel que défini dans la politique de
-                confidentialité à la section définitions), vous acceptez et vous vous engagez
-                à vous conformer aux présentes Conditions Générales. Vous acceptez
-                également et vous vous engagez à respecter les éventuelles conditions
-                supplémentaires spécifiques aux produits et services utilisés',
+    
+
+    'condi_gene_ut' => 'CONDITIONS GÉNÉRALES D\'UTILISATION',
+    'condi_gene_tittre'=>'Conditions Générales d’Utilisation du Site web de PAYMETRUST',
+    'condi_site_web' => 'Les présentes conditions générales du site web ci-après « Conditions » mentionnées dans les présentes,
+     régiront votre accès et votre utilisation de notre site web, y compris toutes les pages de ce site web collectivement appelées ce « site web ».',
+    'conditio_appli' => 'Ces conditions s’appliquent pleinement à l’utilisation de notre site web. En utilisant notre site web, 
+    vous acceptez expressément dans leur intégralité tous les termes et conditions contenus dans les présentes. 
+    Vous ne devez pas utiliser ce site web si vous avez une objection à l’une de ces conditions.',
+    'condi_pmt' => 'PAYMETRUST, est une FINTECH, agrégateur de moyen de paiement spécialisé dans le paiement digital, 
+    l’Intelligence Artificielle (AI) et l’Internet des Objets (IOT). Elle a mis en place une passerelle de paiement 
+    et de transfert d’argent qui agrège les moyens de paiements mobiles money et autres moyens de paiements.',
+    'condi_confiden' => 'En créant et en utilisant un Compte marchand, (tel que défini dans la politique de confidentialité à la section définition), vous acceptez et vous vous engagez à vous conformer aux présentes Conditions Générales. 
+    Vous acceptez également et vous vous engagez à respecter les éventuelles conditions supplémentaires spécifiques aux produits et services utilisés (« Conditions Supplémentaires »), 
+    telles que les Conditions Générales relatives aux Paiements, qui deviennent partie intégrante de l’accord conclu avec nous. Si vous êtes en désaccord avec les présentes Conditions Générales ou toutes Conditions Supplémentaires qui vous seraient applicables, vous n’êtes pas autorisé à accéder aux Services ou à les utiliser, et vous ne devriez pas accepter les présentes Conditions Générales.',
     'cnd_sup' => 'Conditions Supplémentaires',
-    'cnd_sup_deta' => 'telles que les Conditions
-                Générales relatives aux Paiements, qui deviennent partie intégrante de
-                l’accord conclu avec nous. Si vous êtes en désaccord avec les présentes
-                Conditions Générales ou toutes Conditions Supplémentaires qui vous seraient
-                applicables, vous n’êtes pas autorisé à accéder aux Services ou
-                à les utiliser, et vous ne devriez pas accepter les présentes Conditions
-                Générales.',
-    'cnd_eche' => 'Le cas échéant, il vous incombe de veiller à ce que vos collaborateurs ou autres
-                représentants utilisant les Services en votre nom aient lu et compris les présentes
-                Conditions Générales et les éventuelles Conditions Supplémentaires, et
-                acceptent d’être liés par celles-ci.',
-    'cnd_lect' => 'VEUILLEZ LIRE ET COMPRENDRE ATTENTIVEMENT LES CONDITIONS DE L’ACCORD AVANT DE CONVENIR D’ETRE
-                LIE PAR CES CONDITIONS.',
+    'cnd_eche' => 'Le cas échéant, il vous incombe de veiller à ce que vos collaborateurs ou autres représentants
+     utilisant les Services en votre nom aient lu et compris les présentes Conditions Générales
+     et les éventuelles Conditions Supplémentaires, et acceptent d’être liés par celles-ci.',
+    'cnd_lect' => 'VEUILLEZ LIRE ET COMPRENDRE ATTENTIVEMENT LES CONDITIONS DE L’ACCORD AVANT DE CONVENIR D\'ÊTRE LIÉ PAR CES CONDITIONS.',
     'res_age' => 'Restriction d’âge',
-    'pour_serv' => 'Pour utiliser les services de paiement, vous devez avoir plus de',
-    'cnd_ag' => '18 ans.',
+    'pour_serv' => 'Pour utiliser les services de paiement, vous devez avoir plus de 18 ans.',
     'prop_int' => 'Propriété intellectuelle',
-    'except_indi' => 'Sauf indication contraire, PAYMETRUST détient les droits de propriété intellectuelle
-                sur les éléments du site Web soumis à la licence ci-dessous. Nous ne vous accordons
-                aucun droit, licence, titre ou intérêt sur nos droits de propriété
-                intellectuelle auxquels vous pourriez avoir accès ou non.',
+    'except_indi' => 'Sauf indication contraire, PAYMETRUST détient les droits de propriété intellectuelle sur les éléments du site web soumis à la licence ci-dessous. 
+    Nous ne vous accordons aucun droit, licence, titre ou intérêt sur nos droits de propriété intellectuelle auxquels vous pourriez avoir accès ou non.',
     'lic_uti' => 'Licence d’utilisation de notre site Web',
     'acc_uti' => 'Nous vous accordons une utilisation non cessible, non exclusive et révocable pour utiliser le
                 logiciel fourni dans le cadre de nos services de la façon autorisée par les
@@ -305,12 +288,12 @@ complet de vos paiements de masse et téléchargez les détails des transactions
                 qui est transféré sur votre ordinateur ou appareil mobile. Il nous permet de
                 mémoriser les informations de connexion à votre compte, les adresse IP, le trafic Web, le
                 nombre de fois que vous visitez, la date et l’heure des visites et les différentes actions
-                que vous avez effectué sur notre site internet.',
+                que vous avez effectuées sur notre site internet.',
     'nav_cki' => 'Certains navigateurs peuvent accepter automatiquement les cookies tandis que d’autres peuvent
                 être modifiés pour refuser les cookies ou vous alerter lorsqu’un site web souhaite
                 placer un cookie sur votre ordinateur. Si vous choisissez de désactiver les cookies, cela peut
                 limiter votre capacité à utiliser notre site Web. Pour plus d’informations
-                veuillez-vous référer à la politique relative aux cookies en cliquant ici…',
+                veuillez-vous référer à la politique relative aux cookies.',
     'mach_pro' => 'Marchands prohibés',
     'reco_pmt' => 'PAYMETRUST reconnaît que certains types de marchands comportent plus de risques que d\'autres
                 ou nécessitent une expertise spécialisée pour la surveillance de leur
@@ -322,6 +305,33 @@ complet de vos paiements de masse et téléchargez les détails des transactions
     'list_exo' => 'Cette liste n\'est pas exhaustive. D\'autres marchands ou sous-marchands de marchands peuvent
                 être refusés au cas par cas en raison du type de produits ou d\'activité.',
     'marchand_prohi' => 'Liste des marchands prohibés',
+    'ma_titr'=>'Cette liste comprend les marchands, produits ou services jugés illégaux, risqués ou contraires à l’éthique. Voici les principales catégories :',
+    'ma_sou_titr1'=>'Produits et services à caractère sexuel ou pour adultes',
+    'ma_sou_titr1_li1' => 'Contenu pornographique (livres, vidéos, services en ligne).',
+    'ma_sou_titr1_li2' => 'Appareils et accessoires liés à la sexualité.',
+    'ma_sou_titr1_li3' => 'Services d’escorte, clubs de strip-tease, massages sexuels, etc.',
+    'ma_sou_titr2'=>'Activités illégales et frauduleuses',
+    'ma_sou_titr2_li1' => 'Vente de substances illégales (drogues, équipements de piratage).',
+    'ma_sou_titr2_li2' => 'Contrefaçons, blanchiment d’argent, financement terroriste.',
+    'ma_sou_titr2_li3' => 'Matériel incitant à la haine, à la violence ou encourageant des activités criminelles.',
+    'ma_sou_titr3'=>'Produits et services soumis à restriction',
+    'ma_sou_titr3_li1' => 'Vente d’alcool et de tabac en ligne sans vérification d’âge.',
+    'ma_sou_titr3_li2' => 'Médicaments sur ordonnance, produits psychoactifs ou liés à la santé sans réglementation.',
+    'ma_sou_titr3_li3' => 'Substances ou produits imitant des drogues illégales.',
+    'ma_sou_titr4'=>'Activités financières interdites',
+    'ma_sou_titr4_li1' => 'Transactions transfrontalières illégales, avances de fonds non bancaires.',
+    'ma_sou_titr4_li2' => 'Services de prêt ou de crédit abusifs.',
+    'ma_sou_titr4_li3' => 'Paiements liés aux paris, jeux d\'argent et loteries en ligne ou non réglementés.',
+    'ma_sou_titr5'=>'Produits contrefaits ou enfreignant la propriété intellectuelle',
+    'ma_sou_titr5_li1' => 'Copies non autorisées (logiciels, livres, films, etc.).',
+    'ma_sou_titr5_li2' => 'Biens ou produits contrefaits.',
+    'ma_sou_titr6'=>'Services trompeurs ou à haut risque',
+    'ma_sou_titr6_li1' => 'Programmes de type pyramidal, schémas Ponzi.',
+    'ma_sou_titr6_li2' => 'Pratiques de marketing agressives ou trompeuses (faux rabais, abonnements cachés).',
+    'ma_sou_titr6_li3' => 'Services de coaching ou produits aux promesses exagérées (santé, richesse rapide, etc.).',
+    'ma_sou_titr7'=>'Commerce non éthique ou dangereux',
+    'ma_sou_titr7_li1' => 'Trafic de parties du corps humain ou d’espèces protégées.',
+    'ma_sou_titr7_li2' => 'Vente de biens ou services associés à des activités nuisibles à la réputation ou à l’éthique.',
     'ma_pro' => 'Marchands ou propriétaire (s) / mandant (s) sur MATCH',
     'tp_ma' => 'Marchands et types de marchands de marque de carte interdite (tous)',
     'ag_op' => 'Agences d’adoption - à but lucratif',
@@ -759,7 +769,7 @@ complet de vos paiements de masse et téléchargez les détails des transactions
                 adresse géographique), adresse e-mail et informations financières, et vous êtes
                 responsable de l’exactitude et l’exhaustivité de ces données.',
     'vvcomp' => 'Vous comprenez que vous accéderez et gérez votre compte marchand via PAYMETRUST (site Web
-                et Application) et les notifications du compte marchand seront envoyés par PAYMETRUST. PAYMETRUST
+                et Application) et les notifications du compte marchand seront envoyées par PAYMETRUST. PAYMETRUST
                 fournira un service support pour assister l’activité de votre compte marchand via',
 
     'uti' => 'Vous comprenez que vous accéderez et gérez votre compte marchand via PAYMETRUST (site Web
@@ -769,30 +779,33 @@ complet de vos paiements de masse et téléchargez les détails des transactions
     'auto_pay' => 'La politique de confidentialité de PAYMETRUST est disponible ici',
 
     'gene' => 'Généralités',
-    'rev_cond' => 'Nous pouvons réviser ces Conditions lorsque le besoin se fera sentir. Les modifications ne seront
+    'rev_cond' => 'Nous nous réservons le droit de réviser ces conditions lorsque cela sera nécessaire. Les modifications ne seront
                 pas rétroactives et la version la plus récente des Conditions sera toujours disponible sur',
     'regira' => 'et régira notre relation avec
-                vous. Nous vous informerons de tout changement important par le biais d\'un courriel associé
-                à votre compte ou d\'une notification de service. En continuant d’utiliser nos services
+                vous. Nous vous informerons de tout changement important par via l\’adresse e-mail associée à votre compte ou par une notification de service.
+                En continuant d’utiliser nos services
                 après l’entrée en vigueur des modifications, vous acceptez d’être
                 lié par les conditions révisées.',
-    'dleca' => 'Dans le cas où l’une de ces conditions est jugée invalide ou inapplicable, cette
-                disposition sera limitée ou supprimée dans la mesure minimale nécessaire et les
-                dispositions restantes resteront pleinement en vigueur. La non-application d’un droit ou
-                d’une disposition des présentes conditions par PAYMETRUST, ne sera pas
-                considérée comme une renonciation à ce droit ou cette disposition.',
+    'dleca' => 'Dans le cas où l’une de ces conditions est jugée invalide ou inapplicable, 
+    elle sera limitée ou supprimée dans la mesure minimale requise, sans affecter la validité et l’applicabilité des autres dispositions. La non-application d’un droit ou
+                d’une disposition des présentes conditions par PAYMETRUST, ne pourra être interprété comme une renonciation à ce droit ou cette disposition.',
     'droi_app' => 'Droit applicable',
-    'cdt_inter' => 'Ces conditions seront interprétées et régies conformément aux lois de
-                l’Etat de Côte d’Ivoire, et ce y compris les textes de l’OHADA et vous vous
-                soumettez à la juridiction exclusive du tribunal dont la compétence exclusive est
-                attribuée',
+    'cdt_inter' => 'Ces conditions sont régies et interprétées conformément aux lois de la République de Côte d’Ivoire, incluant les dispositions de l’OHADA.
+                Vous acceptez de vous soumettre à la compétence exclusive du tribunal désigné comme compétent',
     'cdt_gene' => 'Ces conditions générales ont été mises à jour pour la dernière
-                fois en Janvier 2023.',
-    'condi_gene_uti' => 'CONDITIONS GENERALES D\'UTILISATION',
+                fois en décembre 2024.',
+    
 
     'poker_pa' => 'Poker (intra-état) à partir d\'un casino légal et réglementé',
+
     'poli_ok' => 'POLITIQUE RELATIVE AUX COOKIES',
-    'pmt_ns_tr' => 'PAYMETRUST ("nous" ou "notre" ou "notre") utilise des cookies, des balises Web, des pixels de suivi et d\'autres technologies de suivi lorsque vous visitez notre site web, y compris tout autre formulaire multimédia, canal multimédia, site Web mobile ou application mobile lié ou connecté à celui-ci (collectivement, le',
+    'poli_ck'=>'Politique de Cookies',
+    'pmt_ns_tr1' => 'PAYMETRUST ("nous" ou "notre") utilise des cookies, des balises web, des pixels de suivi et d\'autres technologies de suivi lorsque vous visitez notre site web, 
+                   y compris tout autre formulaire multimédia, canal multimédia, site web mobile ou application mobile lié ou connecté à celui-ci (collectivement, le « Site »).
+                   Ces outils nous aident à personnaliser le Site et à améliorer votre expérience utilisateur.',
+    'pmt_ns_tr2' =>'Nous nous réservons le droit d\'apporter des modifications à cette politique relative aux cookies à tout moment et pour quelque raison que ce soit. Nous vous informerons de tout changement en mettant à jour la date de « dernière mise à jour ». Cette politique relative aux cookies fait partie intégrante de notre politique de confidentialité. Tout changement ou modification entrera en vigueur immédiatement dès la publication de la politique mise à jour sur le site. En continuant à utiliser le site après une mise à jour, vous acceptez ces modifications.', 
+    'pmt_ns_tr3' =>'Nous vous encourageons à consulter régulièrement cette politique relative aux cookies pour rester informé des mises à jour.',               
+
     'pour_aide' => 'pour aider à personnaliser le Site et à améliorer votre expérience.',
     'reserv_droi' => 'Nous nous réservons le droit d\'apporter des modifications à cette politique relative aux cookies à tout moment et pour quelque raison que ce soit.',
     'ns_info_ts' => 'Nous vous informerons de tout changement en mettant à jour la date de',
@@ -801,454 +814,161 @@ complet de vos paiements de masse et téléchargez les détails des transactions
     'ts_chan' => 'Tout changement ou modification entrera en vigueur immédiatement dès la publication de la présente politique mise à jour sur le site et vous avez le droit de renoncer au droit de recevoir un avis spécifique de chaque changement ou modification.',
     'ns_encourag' => 'Nous vous encourageons à consulter périodiquement cette politique relative aux cookies pour rester informé des mises à jour.',
     'util_conti' => 'L’utilisation continue du site après la date de publication de la présente politique et même après révision emporte de plein droit la communication, la validation et l’acceptation des modifications de la présente politique à votre égard.',
-    'def_cok' => 'DEFINITION D’UN COOKIE',
-    'cook_chaine' => 'Un « cookie » est une chaîne d\'informations qui vous attribue un identifiant unique que nous stockons sur votre ordinateur. Votre navigateur fournit ensuite cet identifiant unique à utiliser chaque fois que vous soumettez une requête sur le Site. Nous utilisons des cookies sur le Site pour, entre autres, suivre les services que vous avez utilisés, enregistrer les informations d\'enregistrement, enregistrer vos préférences d\'utilisateur, vous garder connecté au Site, faciliter les procédures d\'achat et suivre les pages que vous visitez. Les cookies nous aident à comprendre comment le Site est utilisé et à améliorer votre expérience utilisateur.',
-    'tp_ck' => 'TYPES DE COOKIES',
-    'tp_suv' => 'Les types de cookies suivants peuvent être utilisés lorsque vous visitez notre site Web.',
+    'def_cok' => 'Définition d’un Cookie',
+    'cook_chaine' => 'Un « cookie » est une chaîne d\'informations qui vous attribue un identifiant unique que nous stockons sur votre ordinateur.
+                     Votre navigateur fournit ensuite cet identifiant chaque fois que vous accédez au Site. Nous utilisons des cookies 
+                     pour suivre les services que vous avez utilisés, enregistrer vos préférences, vous garder connecté au Site, faciliter vos transactions et suivre les pages que vous visitez.',
+    'tp_ck' => 'Types de Cookies',
+    'tp_suv' => 'Les types de cookies suivants peuvent être utilisés lorsque vous visitez notre site web :',
     'cki_pub' => 'Cookies publicitaires',
-    'cook_pub_pl' => 'les cookies publicitaires sont placés sur vos navigateurs par des annonceurs et des serveurs publicitaires afin d\'afficher les publicités les plus susceptibles de vous intéresser. Ces cookies permettent aux annonceurs et aux serveurs publicitaires de recueillir des informations sur vos visites sur le site et d\'autres sites Web, d\'alterner les annonces envoyées à un ordinateur spécifique et de suivre la fréquence à laquelle une annonce a été consultée et par qui. Ces cookies sont liés à un ordinateur et ne collectent aucune information personnelle vous concernant',
+    'cook_pub_pl' => 'Placés par des annonceurs pour afficher des publicités pertinentes. Ces cookies collectent des informations sur vos visites sur le Site et d\'autres sites web',
     'anlise' => 'Cookies d\'analyse',
-    'cki_suv' => 'les cookies d’analyse surveillent la façon dont les utilisateurs ont atteint le site, et comment ils interagissent et se déplacent une fois sur le site. Ces cookies nous permettent de savoir quelles fonctionnalités du site fonctionnent le mieux et quelles fonctionnalités du site peuvent être améliorées.',
+    'cki_suv' => 'Utilisés pour surveiller comment les utilisateurs accèdent au Site et interagissent avec celui-ci. Ils nous permettent d’améliorer nos services.',
     'ns-cokci' => 'Nos cookies',
-    'cki_inter' => 'nos cookies sont des « cookies internes » qui peuvent être permanents ou temporaires. Ce sont des cookies nécessaires, sans lesquels le Site ne fonctionnera pas correctement ou ne pourra pas fournir certaines fonctionnalités. Certains d\'entre eux peuvent être désactivés manuellement dans votre navigateur, mais peuvent affecter la fonctionnalité du site.',
+    'cki_inter' => 'Ce sont des cookies internes, nécessaires au bon fonctionnement du Site. Leur désactivation peut affecter certaines fonctionnalités.',
     'cki_persona' => 'Cookies de personnalisation',
-    'cki_reco_vi' => 'les cookies de personnalisation sont utilisés pour reconnaître les visiteurs réguliers du site. Nous utilisons ces cookies pour enregistrer votre historique de navigation, les pages que vous avez visitées, ainsi que vos paramètres et préférences à chaque fois que vous visitez le Site.',
+    'cki_reco_vi' => 'Ils reconnaissent les visiteurs réguliers et enregistrent leurs préférences.',
     'cki_sery' => 'Cookies de sécurité',
-    'cki_iden' => 'les cookies de sécurité aident à identifier et à prévenir les risques de sécurité. Nous utilisons ces cookies pour authentifier les utilisateurs et protéger les données des utilisateurs contre les parties non autorisées.',
-    'cki_de' => 'Cookies de',
-    'gest_c' => 'gestion du sit',
-    'cki_ges_st' => 'les cookies de gestion du site sont utilisés pour conserver votre identité ou votre session sur le site afin que vous ne soyez pas déconnecté de manière inattendue et que toutes les informations que vous saisissez soient conservées d\'une page à l\'autre. Ces cookies ne peuvent pas être désactivés individuellement, mais vous pouvez désactiver tous les cookies dans votre navigateur.',
-
-    'kico' => 'Cookies',
-    'trs' => 'tiers',
-    'cki_ui' => 'des cookies tiers peuvent être placés sur votre ordinateur lorsque vous visitez le Site par des sociétés qui exploitent certains services que nous proposons. Ces cookies permettent aux tiers de collecter et de suivre certaines informations vous concernant. Ces cookies peuvent être désactivés manuellement dans votre navigateur.',
-    'uti_coki' => 'UTILISATION DE COOKIES',
-    'expl_cki' => 'Un cookie ne contient ni ne recueille aucune information isolée. Toutefois, lorsqu’il est lu par un serveur au moyen d’un navigateur Internet, il peut fournir certaines informations visant à offrir un service plus convivial en enregistrant, entre autres, les préférences des utilisateurs, détecter des erreurs et/ou collecter des données à des fins statistiques.',
-    'cki_ofr' => 'Les cookies offrent ainsi la possibilité de vous identifier et de mémoriser différentes informations aux fins de gagner en fluidité lors de vos consultations des pages, d’évaluer votre navigation sur le Site (y compris mobile) avec davantage de précision, d’assurer le bon fonctionnement de celui-ci ou de le rendre plus efficace, par exemple en mémorisant vos préférences linguistiques.',
-    'crtlcki' => 'CONTROLE DES COOKIES',
-    'nav_co' => 'La plupart des navigateurs sont configurés pour accepter les cookies par défaut.',
-    'cep_ckiv' => 'Cependant, vous pouvez supprimer ou refuser les cookies dans les paramètres de votre navigateur.',
-    'vei_svt' => 'Veuillez noter qu\'une telle action pourrait affecter la disponibilité et la fonctionnalité du site',
-    'otr_sv' => 'AUTRES TECHNOLOGIES DE SUIVI',
-    'pls_ens' => 'En plus des cookies, nous pouvons utiliser des balises Web, des pixels invisibles et d\'autres technologies de suivi sur le Site pour aider à personnaliser le Site et améliorer votre expérience.',
+    'cki_iden' => 'Utilisés pour authentifier les utilisateurs et protéger leurs données.',
+    'gest_c' => 'Cookies de gestion du site',
+    'cki_ges_st' => 'Conservent votre session active et vos données saisies d\'une page à l\'autre',
+    'kico' => 'Cookies tiers',
+    'cki_ui' => 'Placés par des services tiers pour collecter certaines informations. Ils peuvent être désactivés dans votre navigateur.',
+    'uti_coki' => 'Utilisation des Cookies',
+    'cki_ofr' => 'Les cookies offrent la possibilité de vous identifier et d’améliorer votre navigation sur le Site. Ils permettent notamment :',
+    'cki_enre'=>'D\'enregistrer vos préférences utilisateur',
+    'cki_eva'=>'D\'évaluer votre navigation sur le Site',
+    'cki_assur'=>'D\'assurer le bon fonctionnement du Site',
+    'crtlcki' => 'Contrôle des Cookies',
+    'nav_co' => 'La plupart des navigateurs acceptent les cookies par défaut. Vous pouvez les supprimer ou les refuser via les paramètres de votre navigateur. Cependant, cette action pourrait affecter la fonctionnalité du Site.',
+    'otr_sv' => 'Autres Technologies de Suivi',
+    'pls_ens' => 'En plus des cookies, nous utilisons des balises web et des pixels invisibles pour recueillir des données statistiques sur l\'utilisation du Site. Bien que ces technologies ne puissent pas être refusées directement, leur impact peut être limité en gérant les cookies qui interagissent avec elles.',
     'cki_bali' => 'Une « balise Web » ou une « balise pixel » est un petit objet ou une image intégrée dans une page Web ou un e-mail. Ils sont utilisés pour suivre le nombre d\'utilisateurs qui ont visité des pages particulières et consulté des e-mails, et acquérir d\'autres données statistiques. Ils ne collectent qu\'un ensemble limité de données, telles qu\'un numéro de cookie, l\'heure et la date d\'affichage de la page ou de l\'e-mail, et une description de la page ou de l\'e-mail sur lequel ils résident. Les balises Web et les pixels invisibles ne peuvent pas être refusés. Cependant, vous pouvez limiter leur utilisation en contrôlant les cookies qui interagissent avec eux.',
-    'pol_confi' => 'POLITIQUE DE CONFIDENTIALITE',
+    'pol_confi' => 'Politique de Confidentialité',
     'plus_info_f' => 'Pour plus d\'informations sur la façon dont nous utilisons les informations collectées par les cookies et autres technologies de suivi, veuillez-vous référer à notre',
     'con_po' => 'Politique de confidentialité.',
     'ct_pol' => 'Cette politique relative aux cookies fait partie intégrante de notre politique de confidentialité.',
     'po_util' => 'En utilisant le site, vous acceptez d\'être lié par la présente politique et par notre politique de confidentialité ICI',
-    'cki_cal' => 'NOUS CONTACTER',
-    'cki_ttes_acss' => 'Toutes les demandes d\'accès, questions, commentaires, plaintes et autres demandes concernant la politique relative aux cookies doivent être envoyés à',
+    'cki_cal' => 'Nous Contacter',
+    'cki_ttes_acss' => 'Pour toute question ou demande concernant cette politique, contactez-nous à l’adresse suivante :',
     'cki_pouvo' => 'Nous pouvons vous demander des détails supplémentaires concernant vos plaintes et conserver des enregistrements de vos demandes et de leur résolution.',
-    'cki_ms_jr' => 'Cette politique de cookies a été mise à jour pour la dernière fois en Janvier 2023.',
+    'cki_ms_jr' => 'Cette politique de cookies a été mise à jour pour la dernière fois en décembre 2024',
 
     'leg' => 'MENTIONS LEGALES',
-    'leg_dir' => 'DIRECTEUR DE LA PUBLICATION',
-    'leg_dir_pub' => 'Le directeur de la publication est Moussa HAÏDRA, Président de PAYMETRUST SAS.',
-    'leg_edi' => 'EDITEUR',
-    'leg_ce' => 'Ce site est édité par la société PAYMETRUST SAS, immatriculée au Registre du Commerce et du Crédit Mobilier d’Abidjan sous le numéro CI-ABJ-03-2022-B16-00086',
-    'leg_comp' => 'Compte Marchand contribuable N°2242638H et dont le siège social est situé en Côte d’Ivoire, Abidjan',
-    'leg_heb' => 'HEBERGEMENT',
-    'leg_heb_gle' => 'Ce site est hébergé par la société Google (8 rue de Londres 75009 Paris) via sa solution Google Cloud Platform.',
+    'mleg' => 'MENTIONS LÉGALES',
+    'leg_dir' => 'Directeur de la publication',
+    'leg_dir_pub' => 'Le directeur de la publication du site est Moussa HAÏDRA, Président de PAYMETRUST SAS.',
+    'leg_edi' => 'Éditeur',
+    'leg_ce' => 'Ce site est édité par la société',
+    'leg_pmtsas'=>'PAYMETRUST SAS',
+    'leg_inscrit'=>'inscrite au Registre du Commerce et du Crédit Mobilier d’Abidjan sous le numéro',
+    'leg_avec'=>'avec le',
+    'leg_num'=>'CI-ABJ-03-2022-B16-00086',
+    'leg_num_comp'=>'compte contribuable N°2242638H',
+    'leg_siege' => 'Le siège social de la société est situé en Côte d’Ivoire, à Abidjan, Cocody Angré 8ème tranche.',
+    'leg_toute_quest'=>'Pour toute question ou information, vous pouvez nous contacter à l’adresse email',
+    'leg_vst'=>'ou visiter notre site web',
+    'leg_heb' => 'Hébergement',
+    'leg_heb_gle' => 'Le site est hébergé par la société',
+    'leg_gle'=>'Google',
+    'leg_sti'=>'située au',
+    'leg_rue'=>'8 rue de Londres, 75009 Paris',
+    'leg_via'=>'via sa solution',
+    'leg_cld'=>'Google Cloud Platform',
     'leg_confi' => 'Politique de confidentialité',
-    'leg_men' => 'Ces mentions légales ont été mise à jour pour la dernière fois en Janvier 2023..',
+    'leg_men' => 'Ces mentions légales ont été mise à jour pour la dernière fois en décembre 2024.',
+
 
     'plc' => 'POLITIQUE DE CONFIDENTIALITE',
+    'plc_titre'=>'Politique de Confidentialité de PAYMETRUST',
     'plc_pre' => 'PRESENTATION',
-    'plc_remer' => 'Nous vous remercions d’utiliser notre site web et nos services. Nous sommes PAYMETRUST, Société par
-                Actions Simplifiées de Droit Ivoirien au capital d’un million (1.000.000) de Francs CFA, immatriculée au
-                Registre du Commerce et du Crédit Mobilier d’Abidjan sous le numéro CI-ABJ-03-2022-B16-00086',
-    'plc_compt' => 'Compte
-                Marchand contribuable N°2242638H et dont le siège social est situé en Côte d’Ivoire,
-                Abidjan,',
-    'plc_info' => 'La confidentialité des informations de nos utilisateurs est primordiale pour nous et nous nous engageons
-                à protéger vos informations personnelles.',
-    'plc_expli' => 'Par conséquent, la présente politique de confidentialité
-                explique comment vos informations personnelles sont collectées, pourquoi nous les collectons et ce que
-                nous en faisons.',
-    'plc_pres' => 'La présente Politique de confidentialité s\'applique à vos Données personnelles lorsque vous visitez notre
-                Site. Elle ne s\'applique pas aux sites et aux services dont nous ne sommes pas propriétaires ou que nous
-                ne contrôlons pas, notamment les sites et les services.',
-    'plc_tq' => 'En tant que Société offrant des prestations financières nous nous conformons à la réglementation en
-                vigueur et aux exigences relatives à la protection des données personnelles.',
-    'plc_pp' => 'La présente Politique de confidentialité a pour but de vous fournir des informations sur nos pratiques en
-                matière de respect de la vie privée et de vous présenter les options qui s\'offrent à vous lorsque vous
-                utilisez ou accédez à notre site Web, nos plateformes de paiement',
-    'plc_pla' => 'Plateformes',
-    'plc_api' => 'les API,
-                les applications logicielles ',
-    'plc_apli' => 'Applications',
-    'plc_noti' => 'les notifications par e-mail et les outils.',
-    'plc_poli_con' => 'La présente politique de confidentialité a pour but de fournir à toutes les personnes et organisations
-                dont nous détenons les données personnelles une description des types d\'informations personnelles que
-                nous collectons, les objectifs pour lesquels nous collectons ces informations personnelles, les autres
-                entités ou structures avec lesquelles nous pouvons les partager et les mesures que nous prenons pour
-                assurer la sécurité des données',
-    'plc_rai' => 'La raison de cette politique de confidentialité est de vous exposer comment nous collectons, utilisons,
-                communiquons, divulguons et utilisons autrement vos informations personnelles.',
-    'plc_cet' => 'Cette politique de confidentialité s\'applique à tous les sites Web, applications logicielles',
-    'plc_etp' => 'et/ou plateformes de paiement ',
+    'plc_remer' => 'Nous vous remercions d\'utiliser notre site web et nos services. Nous sommes PAYMETRUST, 
+                   une Société par Actions Simplifiées de Droit Ivoirien, au capital d’un million (1.000.000) de Francs CFA, 
+                   immatriculée au Registre du Commerce et du Crédit Mobilier d’Abidjan sous le numéro CI-ABJ-03-2022-B16-00086. 
+                   Notre compte contribuable est le N°2242638H, et notre siège social est situé en Côte d’Ivoire, Abidjan, Cocody Angré 8ème tranche.
+                   Vous pouvez nous joindre à l\'adresse e-mail ',
+     'plc_rem_ou'=>'ou visiter notre site web',
+    'plc_c' => 'INFORMATIONS SUPPLÉMENTAIRES',
+    'plc_vs' => 'La présente politique de confidentialité explique comment vos informations personnelles sont collectées, pourquoi nous les collectons et ce que nous en faisons.',
+    'plc_pricipe'=>'Principes Directeurs',
+    'plc_mar' => 'Le principe de responsabilité',
+    'plc_des' => 'En tant qu’entreprise offrant des prestations financières, nous respectons les réglementations en vigueur et les exigences relatives à la protection des données personnelles.',
+    'plc_cki' => 'Cette politique de confidentialité vous informe sur :',
+    'plc_princi1'=>'Nos pratiques en matière de respect de la vie privée.',
+    'plc_princi2'=>'Vos options concernant l’utilisation de notre site web, de nos plateformes de paiement (« Plateformes »), de nos applications (« Applications »), de nos notifications par e-mail et de nos outils.',
+    'plc_dcri'=>'Nous décrivons ci-dessous :',
+    'plc_dcri1'=>'Les types d’informations personnelles que nous collectons.',
+    'plc_dcri2'=>'Les objectifs de leur collecte.',
+    'plc_dcri3'=>'Les mesures de sécurité prises pour protéger vos données.',
+    'plc_def'=>'Définitions',
+    'plc_def1g'=>'Compte Marchand :',
+    'plc_def1'=>'Compte ouvert sur la plateforme PAYMETRUST',
+    'plc_def2g'=>'Cookies :',
+    'plc_def2'=>'Petit fichier de données transféré sur votre ordinateur ou appareil mobile, permettant de mémoriser les informations de connexion, les comportements sur le site, etc.',
+    'plc_def3g'=>'PAYMETRUST',
+    'plc_def3'=>'Désigne PAYMETRUST et ses filiales ou sociétés affiliées.',
+    'plc_def4g'=>'Informations personnelles :',
+    'plc_def4'=>'Toute information pouvant identifier une personne (e.g., adresse e-mail, informations financières, carte d\'identité).',
+    'plc_def5g'=>'Utilisateur :',
+    'plc_def5'=>'Personne physique utilisant les services de PAYMETRUST.',
+    'plc_prinapl'=>'Principes Appliqués',
+    'plc_prinaplg1'=>'Responsabilité :',
+    'plc_prinapl1'=>'Vous êtes responsable de vos informations personnelles et de vos choix.',
+    'plc_prinaplg2'=>'Sécurité des données :',
+    'plc_prinapl2'=>'Nous prenons toutes les mesures nécessaires pour protéger vos données personnelles.',
+    'plc_prinaplg3'=>'Transparence :',
+    'plc_prinapl3'=>'Nous expliquons comment nous collectons, utilisons et protégeons vos données.',
+    'plc_prinaplg4'=>'Respect des lois locales :',
+    'plc_prinapl4'=>'Nos pratiques varient selon les pays, pour respecter les règles locales.',
+    'plc_prinaplg5'=>'Consentement :',
+    'plc_prinapl5'=>'Nous collectons vos données avec votre accord.',
+    'plc_prinaplg6'=>'Finalité et pertinence :',
+    'plc_prinapl6'=>'Nous collectons uniquement les données nécessaires pour fournir nos services.',
+    'plc_prinaplg7'=>'Exactitude et confidentialité :',
+    'plc_prinapl7'=>'Nous veillons à l’exactitude et à la confidentialité de vos données.',
+    'plc_infocol'=>'Informations Collectées',
+    'plc_infocolp'=>'Nous pouvons collecter :',
+    'plc_infocolg1'=>'Données d’identité :',
+    'plc_infocol1'=>'Nom, numéro d’identité, date de naissance.',
+    'plc_infocolg2'=>'Données de contact :',
+    'plc_infocol2'=>'Adresse, e-mail, numéro de téléphone.',
+    'plc_infocolg3'=>'Documents d’identification :',
+    'plc_infocol3'=>'Passeport, carte d’identité.',
+    'plc_infocolg4'=>'Données techniques :',
+    'plc_infocol4'=>'Adresse IP, identifiant unique de l’appareil.',
+    'plc_infocolg5'=>'Données financières :',
+    'plc_infocol5'=>'Numéro de compte, transactions.',
+    'plc_infocolg6'=>'Données marketing :',
+    'plc_infocol6'=>'Historique d’abonnements ou préférences de communication.',
+    'plc_utinfo'=>'Utilisation des Informations',
+    'plc_utinfop'=>'Nous utilisons vos données pour :',
+    'plc_utinfo1'=>'Créer et gérer votre compte.',
+    'plc_utinfo2'=>'Vérifier votre identité.',
+    'plc_utinfo3'=>'Traiter vos transactions',
+    'plc_utinfo4'=>'Répondre à vos demandes.',
+    'plc_utinfo5'=>'Proposer des produits et services adaptés.',
+    'plc_utinfo6'=>'Respecter les lois, notamment celles contre le blanchiment d’argent.',
+    'plc_mjrdesc'=>'Cette politique peut être modifiée pour refléter des évolutions légales ou des changements dans nos pratiques. Nous vous informerons des modifications importantes via nos canaux habituels.',
+    
+    'plc_info_co_p'=>'Sécurité et Conservation',
+    'plc_info_co_pg1'=>'Sécurité : ',
+    'plc_info_co_p1'=>'Nous utilisons des contrôles administratifs, techniques et physiques pour protéger vos données (serveurs sécurisés, pare-feu, cryptage, etc.).',
+    'plc_info_co_pg2'=>'Conservation :',
+    'plc_info_co_p2'=>'Nous conservons vos données uniquement pendant la durée nécessaire pour remplir nos obligations ou défendre nos intérêts commerciaux.',
+    
+    'plc_patainfo'=>'Partage des Informations',
+    'plc_patainfop'=>'Vos données peuvent être partagées avec :',
+    'plc_patainfo1'=>'Nos sociétés affiliées.',
+    'plc_patainfo2'=>'Nos prestataires de services.',
+    'plc_patainfo3'=>'Les autorités réglementaires, en cas d’obligation légale.',
+    'plc_patainfo4'=>'Des tiers, avec votre consentement explicite.',
+    'plc_conta'=>'Contact',
+    'plc_contades'=>'Pour toute question ou préoccupation, veuillez nous contacter :',
+    'plc_mjr'=>'Mise à Jour',
+    'plc_ctpol' => 'Version : Décembre 2024',
 
-    'plc_propo' => 'proposés par
-                PAYMETRUST collectivement dénommées',
-    'plc_serv' => 'services',
-    'plc_ntr_of' => '"PAYMETRUST", "nous" "notre" ou nos" dans cette déclaration de confidentialité désigne l\'entité
-                PAYMETRUST qui est responsable du traitement de vos informations personnelles.',
-    'plc_avo' => 'Nous avons défini certains termes utilisés dans notre Politique de confidentialité. Les termes commençant
-                par une majuscule sont définis dans la section',
-    'plc_def' => 'Définition',
-    'plc_cn' => 'Contactez-nous si vous avez des questions sur nos pratiques en matière de respect de la vie privée qui ne
-                sont pas abordées dans la présente Politique de confidentialité',
-    'plc_c' => 'CONTACT',
-    'plc_vs' => 'Vous pouvez nous contacter pour toute question d\'ordre général, les soucis concernant l\'utilisation de
-                nos services ou si vous avez un commentaire concernant la présente Politique de confidentialité et les
-                avis complémentaires ou sur la manière dont nous traitons vos Données personnelles via l’adresse',
-    'plc_mar' => 'Compte Marchand',
-    'plc_des' => 'désigne un Compte ouvert sur la plateforme PAYMETRUST.',
-    'plc_cki' => ': un petit fichier de données qui est transféré sur votre ordinateur ou appareil mobile. Il
-                nous permet de mémoriser les informations de connexion à votre Compte Marchand, les adresses IP, le
-                nombre de visites sur le Web, le type et la version du navigateur, les détails de l\'appareil, la date et
-                l\'heure des visites, le pays et la ville de connexion, et tous autres comportements effectués sur le
-                site.',
-    'plc_despm' => ': désigne PAYMETRUST et ses filiales ou sociétés affiliées.',
-    'plc_iper' => 'Informations personnelles',
-    'plc_desi' => ': désigne toute information pouvant être utilisée pour identifier une
-                personne vivante, y compris l\'adresse e-mail, le nom de l\'entreprise, le mot de passe, la carte de
-                paiement, les informations financières telles que le numéro de',
-    'plc_cpte' => 'compte',
-    'plc_betc' => 'bancaire, etc., la carte
-                d\'identité émise par le gouvernement,) l\'identification du contribuable',
-
-    'plc_pe' => 'il peut également inclure
-                des informations anonymes qui vous sont liées, par exemple, votre protocole Internet (IP), les
-                informations de connexion, l\'adresse, l\'emplacement, l\'appareil ou les données de transaction.',
-    'plc_st' => 'Sites',
-    'plc_desig' => 'désigne toute plate-forme, y compris, mais sans s\'y limiter, les applications mobiles, les
-                sites Web et les plates-formes de médias sociaux.',
-    'plc_us' => 'Utilisateur',
-    'plc_des_per' => 'désigne une personne physique qui utilise les Services ou accède aux Sites et a
-                accepté d\'utiliser les services finaux de PAYMETRUST.',
-    'plc_cat' => 'Les catégories spéciales d\'informations personnelles désignent des détails sur votre race ou votre
-                origine ethnique, vos convictions religieuses ou philosophiques, votre vie sexuelle, votre orientation
-                sexuelle, vos opinions politiques, votre appartenance à un syndicat, des informations sur votre santé et
-                vos données génétiques et biométriques.',
-    'plc_nser' => 'NOS PRINCIPE',
-    'plc_p_su' => 'Les principes suivants sont appliqués dans l’encadrement de vos données personnelles',
-    'plc_pres' => 'Le principe de responsabilité',
-    'plc_souh' => ': PAYMETRUST souhaite que vous soyez responsable de vos
-                        informations personnelles et que vous fassiez vos propres choix volontaires en ce qui concerne
-                        l’introduction de vos données personnelles sur notre site web ou sur nos plateformes ;',
-    'plc_secu' => 'Le principe de conservation et sécurisation',
-    'plc_infper' => 'des informations personnelles',
-    'plc_pmtc' => 'PAYMETRUST
-                        ne tient pas pour acquis que vous lui faite confiance.',
-    'plc_pren' => 'Nous prenons la responsabilité de
-                        prendre toutes les mesures de sécurité appropriées pour que vos informations personnelles soient
-                        protégées',
-    'plc_princi' => 'Le principe de transparence et d’éducation des utilisateurs',
-
-    'plc_pk' => ': Pour que vous sachiez ce que
-                        sont les informations personnelles, comment nous les collectons, dans quel but nous les
-                        collectons et comment nous les sécurisons ;',
-    'plc_respe' => 'Le principe de respect des lois locales',
-
-    'plc_ocu' => ': PAYMETRUST est une entreprise qui tient à cœur les
-                        préoccupations de confidentialité. Nos pratiques de confidentialité peuvent varier selon les
-                        pays dans lesquels nous opérons pour refléter les pratiques locales et les exigences légales.
-                        Des avis de confidentialité spécifiques peuvent s\'appliquer à certains de nos produits et
-                        services. Veuillez visiter la page Web de l\'actif numérique du produit ou du service spécifique
-                        que vous voulez pour en savoir plus sur nos pratiques en matière de confidentialité et
-                        d\'informations en relation avec ce produit ou ce service ;',
-    'plc_prin' => 'Le principe de consentement et de légitimité',
-    'plc_trai' => 'du traitement des données personnelles : Nous
-                        nous conformons aux obligations légales auxquelles nous sommes soumis ;',
-
-    'plc_trai' => 'du traitement des données personnelles : Nous
-                        nous conformons aux obligations légales auxquelles nous sommes soumis ;',
-    'plc_equi' => 'Le principe de l’équité',
-    'plc_dtd' => 'du traitement des données à caractère personnel ;',
-    'plc_fina' => 'Le principe de finalité, de pertinence',
-
-    'plc_cara' => 'des données à caractère personnel traitées ;',
-    'plc_exa' => 'Le principe d’exactitude',
-    'plc_dper' => 'des données à caractère personnel ;',
-    'plc_pconfi' => 'Le principe de confidentialité',
-    'plc_tcp' => 'des traitements de données à caractère personnel.',
-    'plc_col' => 'Pour collecter et stocker des informations personnelles sur la base du',
-
-    'plc_bescol' => 'besoin de
-                collecter',
-    'plc_pmtinh' => ': PAYMETRUST collecte des informations personnelles pour exécuter ses services
-                pour vous.',
-    'plc_mer' => 'Nous mettrons en place des mesures pour empêcher la collecte et le stockage de données
-                personnelles au-delà de ce dont nous avons besoin.',
-    'plc_tinf' => 'INFORMATIONS PERSONNELLES QUE NOUS POUVONS COLLECTER À VOTRE SUJET',
-
-    'plc_icol' => 'Nous pouvons collecter, utiliser, traiter, stocker ou transférer des informations personnelles à tous les
-                niveaux d’utilisation de nos services. Nous pouvons collecter, utiliser, traiter, stocker ou transférer
-                des informations personnelles telles que',
-    'plc_ins' => 'Informations sur l\'inscription et l\'utilisation',
-    'plc_did' => 'Données d\'identité',
-
-    'plc_gouv' => ': informations
-                        telles que votre (vos) nom(s) complet(s), votre numéro d\'identité émis par le gouvernement,
-                        votre numéro de vérification bancaire (BVN) et votre date de naissance. Ces données nous
-                        permettent de vérifier votre identité afin de vous proposer nos services ;',
-    'plc_dc' => 'Données de contact',
-
-    'plc_iop' => ': il s\'agit des données nécessaires pour vous contacter, telles que votre
-                        adresse de contact, votre adresse e-mail, votre numéro de téléphone, les détails de l\'appareil
-                        que vous utilisez et les détails de facturation ;',
-    'plc_docid' => 'Documents d\'identification',
-    'plc_telk' => ': (tels que votre passeport ou toute carte d\'identité émise par
-                        le gouvernement), une photographie (le cas échéant) et toute autre information d\'enregistrement
-                        que vous pouvez fournir pour prouver que vous êtes éligible pour utiliser nos services ;',
-    'plc_itek' => 'Informations techniques',
-    'plc_lsk' => ': lorsque vous accédez aux services PAYMETRUST, nos serveurs
-                        enregistrent automatiquement les informations que votre navigateur envoie chaque fois que vous
-                        visitez un site Web, les liens sur lesquels vous avez cliqué, la durée de la visite sur
-                        certaines pages, l\'identifiant unique de l\'appareil, les informations de connexion,
-                        l\'emplacement et autres détails de l\'appareil.',
-    'plc_fin' => 'Données financières',
-    'plc_infkl' => ': informations, telles que le numéro de Compte Marchand personnel, le
-                        nom et l\'emplacement du commerçant, la date et le montant total de la transaction, et d\'autres
-                        informations fournies par les institutions financières ou les commerçants lorsque nous agissons
-                        en leur nom ;',
-    'plc_injp' => 'Informations sur les transactions et l\'expérience',
-
-    'plc_dtrans' => ' Données transactionnelles',
-    'plc_il' => 'il s\'agit d\'informations relatives à un paiement lorsque vous, en tant que commerçant (en utilisant
-                        un ou plusieurs de nos services de traitement des paiements) ou en tant que client, utilisez nos
-                        produits ou services ;',
-    'plc_mak' => 'Données de marketing et de communication',
-    'plc_cela' => 'cela inclut à la fois un enregistrement de votre
-                        décision de vous abonner ou de vous retirer de la réception de documents marketing de notre part
-                        ou de nos tiers.',
-    'plc_entr' => 'Les enregistrements de vos discussions avec nous, si nous vous contactons et si vous nous
-                        contactez.',
-    'plc_nspou' => 'Nous pouvons également collecter, stocker, utiliser et transférer des informations non personnelles ou
-                des données anonymisées telles que des données statistiques ou démographiques.',
-    'plc_cmtns' => 'COMMENT NOUS OBTENONS VOS INFORMATIONS PERSONNELLES ET POURQUOI NOUS LES AVONS',
-
-    'plc_ifop' => 'Les informations personnelles que nous détenons à votre sujet sont directement mises à notre disposition
-                lorsque vous :',
-    'plc_incv' => 'Inscrivez-vous pour un Compte Marchand ;',
-    'plc_uti' => 'Utiliser l\'un de nos services',
-    'plc_cteki' => 'Contactez notre équipe de support client ;',
-    'plc_rfor' => 'Remplissez nos formulaires en ligne ;',
-    'plc_trperso' => 'TRAITEMENT DES DONNEES PERSONNELS',
-
-    'plc_ptrs' => 'Pour le traitement de vos informations personnelles nous nous appuyons sur',
-    'plc_vtr_ens' => 'Votre consentement',
-    'plc_lske' => ': lorsque vous acceptez que nous collections vos informations
-                        personnelles en utilisant nos services.',
-    'plc_obli' => 'L’obligation contractuelle',
-    'plc_svo' => 'sans vos informations personnelles, nous ne pouvons pas vous
-                        fournir nos services',
-    'plc_obleg' => 'L’obligation légale',
-    'plc_nsvs' => 'nous vous assurons que nous sommes pleinement conformes à toutes les
-                        législations financières applicables telles que les lois contre le blanchiment d\'argent et le
-                        financement du terrorisme par conséquent nous devons collecter et stocker vos informations
-                        personnelles. Nous vous protégeons contre la fraude en vérifiant votre identité avec vos
-                        informations personnelles.',
-    'plc_pkoi' => 'POURQUOI CONSERVONS NOUS VOS DONNEES PERSONNELLES',
-
-    'plc_nscon' => 'Nous conservons vos Données personnelles dans un format identifiable pendant la durée minimale nécessaire
-                pour remplir nos obligations légales ou réglementaires, et pour nos besoins opérationnels. Nous pouvons
-                être amenés à conserver vos Données personnelles pendant des périodes plus longues pour défendre nos
-                intérêts commerciaux légitimes, sans toutefois contrevenir à la loi.',
-    'plc_alac' => 'A la clôture de votre compte Marchand, nous pouvons prendre des mesures pour masquer les Données
-                personnelles et d\'autres informations, mais nous nous réservons le droit de conserver et d\'accéder
-                auxdites données aussi longtemps que nécessaire pour respecter les lois en vigueur. Nous continuerons
-                d\'utiliser et de divulguer lesdites Données personnelles conformément à la présente Politique de
-                confidentialité.',
-    'plc_comt' => 'COMMENT NOUS POUVONS UTILISER VOS INFORMATIONS PERSONNELLES',
-    'plc_nsuti' => 'Nous pouvons utiliser vos informations personnelles collectées pour',
-    'plc_creg' => 'Créer et gérer vos Compte Marchands que vous pourriez avoir avec nous, vérifier votre identité,
-                        fournir nos services et répondre à vos demandes de renseignements',
-    'plc_trvos' => 'Traiter vos transactions de paiement (y compris l\'autorisation, la compensation, les
-                        rétrofacturations et d\'autres activités de résolution des litiges connexes)',
-    'plc_prote' => 'Protéger et prévenir contre la fraude, les transactions non autorisées, les réclamations et
-                        autres responsabilités',
-    'plc_founir' => 'Fournir, administrer et communiquer avec vous au sujet des produits, services, offres, programmes
-                        et promotions de PAYMETRUST, des institutions financières, des commerçants et des
-                        partenaires',
-    'plc_eva' => 'Évaluer votre intérêt pour l\'emploi et vous contacter au sujet d\'un éventuel emploi chez
-                        PAYMETRUST',
-    'plc_evalu' => 'Évaluer et améliorer notre entreprise, y compris le développement de nouveaux produits et
-                        services',
-    'plc_cib' => 'Pour cibler les publicités, les newsletters et les mises à jour de service',
-    'plc_preta' => 'Pour établir si nécessaire , exercer et défendre les droits légaux ;Comme cela peut être requis
-                        par les lois et réglementations applicables, y compris pour le respect des exigences « KYC »
-                        (Know your customers / Connaître son client et évaluation des risques, la lutte contre le
-                        blanchiment d\'argent, la lutte contre la corruption et les exigences de filtrage des sanctions),
-                        ou tel que requis par toute procédure judiciaire, application de la loi ou agence
-                        gouvernementale ayant ou prétendant avoir une compétence juridictionnelle sur PAYMETRUST
-                        ou les sociétés affiliées de PAYMETRUST ;',
-    'plc_uti' => 'Pour utiliser l\'analyse de données pour améliorer notre site Web, nos produits ou services et les
-                        expériences des utilisateurs.',
-    'plc_adpr' => 'À d\'autres fins pour lesquelles nous fournissons un avis spécifique au moment de la collecte.',
-    'plc_secu' => 'SÉCURITÉ DES DONNÉES PERSONNELLES',
-    'plc_secuinfo' => 'La sécurité des informations personnelles est importante pour PAYMETRUST.',
-    'plc_nseng' => 'Nous nous engageons à
-                protéger les informations que nous collectons.',
-    'plc_nmaint' => 'Nous maintenons des contrôles administratifs,
-                techniques et physiques conçus pour protéger les Informations personnelles que vous fournissez ou que
-                nous collectons contre la perte ou le vol, ainsi que contre tout accès non autorisé, risque de perte,
-                divulgation, copie, utilisation abusive ou modification.',
-    'plc_dotr' => 'D\'autres mesures de sécurité sont de mise mais sans s\'y limiter : des serveurs sécurisés, un pare-feu, le
-                cryptage des données et l\'octroi de l\'accès uniquement aux employés afin de s\'acquitter de leurs
-                responsabilités professionnelles.',
-    'plc_lsq' => 'Lorsque vous utilisez un mot de passe pour l\'un de vos Compte Marchands, assurez-vous de ne le partager
-                avec personne et que le mot de passe reste confidentiel à tout moment.',
-    'plc_nsnseng' => 'Nous nous engageons à mener nos activités conformément à ces principes afin de garantir la protection
-                continue de vos informations personnelles.',
-    'plc_nsprendnd' => 'Nous prendrions toutes les mesures raisonnables pour
-                nous assurer que vos informations personnelles sont sécurisées et bien protégées.',
-    'plc_cdp' => 'CONSERVATION DES DONNEES PERSONNELLES',
-    'plc_nciform' => 'Nous ne conserverons les informations personnelles sur nos serveurs que pendant la durée nécessaire à la
-                réalisation du ou des services auxquels vous avez souscrit.',
-    'plc_nea' => 'Néanmoins lorsque vous fermez votre Compte Marchand, vos informations sont stockées sur nos serveurs
-                pendant une période précise ceci pour se conformer aux obligations réglementaires aux fins de
-                surveillance, de détection et de prévention des fraudes.',
-    'plc_lskc' => 'Lorsque nous conservons vos données
-                personnelles, nous le faisons conformément aux délais de prescription prévus par la loi applicable.',
-    'plc_divinfo' => 'DIVULGATION DE VOS INFORMATIONS PERSONNELLES',
-    'plc_nsdivulg' => 'Nous pouvons divulguer ou partager vos informations personnelles avec des tiers, notamment nos sociétés
-                affiliées, employés, dirigeants, prestataires de services, agents, fournisseurs, sous-traitants, dans la
-                mesure où cela peut être raisonnablement nécessaire aux fins énoncées dans la présente politique.',
-    'plc_pmtpa' => 'PAYMETRUST ne partage des informations personnelles avec des tiers externes que dans les circonstances
-                limitées suivantes',
-    'plc_accd' => 'Nous avons votre accord',
-    'plc_nstem' => 'Nous avons besoin d\'un consentement pour le partage de toute information
-                personnelle',
-    'plc_painfo' => 'Nous partageons des informations personnelles avec des tiers directement
-                autorisés par vous à recevoir des informations personnelles, par exemple lorsque vous autorisez un
-                fournisseur d\'applications tiers à accéder à votre Compte Marchand.',
-    'plc_utis' => 'L\'utilisation de vos
-                informations personnelles par un tiers autorisé est soumise à la politique de confidentialité du tiers
-                et PAYMETRUST n\'assumera aucune responsabilité pour toute violation pouvant découler d\'une telle
-                autorisation de votre part.',
-    'plc_frs' => 'Nous fournissons ces informations à nos filiales, sociétés affiliées ou autres entreprises ou personnes
-                de confiance dans le but de traiter les informations personnelles en notre nom.',
-    'plc_exig' => 'Nous exigeons que
-                ces parties acceptent de traiter ces informations sur la base de nos instructions et en conformité avec
-                la présente politique de confidentialité et toute autre mesure de confidentialité et de sécurité
-                appropriée',
-    'plc_bnfoi' => 'Nous pensons de bonne foi que l\'accès, l\'utilisation, la conservation ou la divulgation de ces
-                informations est raisonnablement nécessaire pour',
-    'plc_sa' => 'satisfaire à toute loi, réglementation, procédure légale ou demande gouvernementale exécutoire,',
-    'plc_appcond' => 'appliquer les conditions d\'utilisation applicables, y compris les enquêtes sur les violations
-                        potentielles de celles-ci,',
-    'plc_dect' => 'détecter, prévenir ou résoudre les problèmes de fraude, de sécurité ou techniques, ou',
-    'plc_prote' => 'protéger contre les dommages imminents aux droits, à la propriété ou à la sécurité de PAYMETRUST,
-                        de ses utilisateurs ou du public tel que requis ou autorisé par la loi.',
-    'plc_sipay' => 'Si PAYMETRUST est impliqué dans une fusion, une acquisition ou toute forme de vente de tout ou partie de
-                ses actifs, nous vous en informerons avant que les informations personnelles ne soient transférées et
-                soumises à une politique de confidentialité différente.',
-    'plc_mktg' => 'MARKETING',
-    'plc_nspov' => 'Nous pouvons traiter vos informations personnelles afin de vous contacter ou de vous envoyer du contenu
-                marketing et des communications sur nos produits, services ou sondages.',
-    'plc_vspver' => 'Vous pouvez exercer votre
-                droit de vous opposer à un tel contact de notre part ou de vous retirer du contenu
-                marketing',
-    'plc_vller' => 'Veuillez noter cependant que si vous vous désabonnez du contenu marketing, nous pouvons
-                toujours vous envoyer des messages relatifs aux transactions et à nos Services liés à notre relation
-                commerciale en cours.',
-    'plc_nsdem' => 'Nous pouvons vous demander la permission de vous envoyer des notifications.&nbsp;Nos Services
-                fonctionneront toujours si vous ne nous autorisez pas à vous envoyer des notifications.',
-    'plc_vdrt' => 'VOS DROITS EN MATIÈRE DE PROTECTION DES DONNÉES',
-    'plc_enfoc' => 'En fonction de votre situation géographique et des lois applicables, vous disposez de certains droits en
-                tant qu\'utilisateur en ce qui concerne vos informations personnelles',
-    'plc_drt' => 'Droit d\'être informé',
-    'plc_drdem' => 'Droit de demander l\'accès ou des copies de vos informations personnelles en vous connectant à
-                        votre Compte Marchand ou en nous contactant',
-    'plc_drpmt' => 'Droit de demander à PAYMETRUST d\'effacer vos informations personnelles.',
-    'plc_vsdrt' => 'Vous avez le droit
-                        de nous demander d\'effacer vos informations personnelles.',
-    'plc_vlntr' => 'Veuillez noter qu\'il s\'agit d\'un
-                        droit limité qui s\'applique lorsque les données ne sont plus nécessaires ou que le traitement
-                        n\'a aucune justification légale.',
-    'plc_exidrt' => 'Les exceptions à ce droit sont lorsque la loi applicable exige que PAYMETRUST conserve une archive historique ou lorsque nous conservons un ensemble de base de vos données personnelles pour nous assurer que nous ne vous contacterons pas par inadvertance à l\'avenir lorsque vous vous opposez à ce que vos données soient utilisées à des fins de marketing.',
-    'plc_drtcori' => 'Droit de corriger ou de rectifier toute information personnelle que vous fournissez qui peut être
-                        incorrecte, périmée ou inexacte.',
-    'plc_vsegl' => 'Vous avez également le droit de nous demander de compléter
-                        les informations que vous jugez incomplètes.',
-    'plc_drtopo' => 'Droit de vous opposer au traitement de vos informations personnelles à des fins de
-                        marketing.',
-    'plc_vsdrt' => 'Vous avez le droit de nous demander de ne pas vous contacter à des fins de marketing en ajustant votre préférence de notification sur la page des paramètres ou en vous désinscrivant via le lien de désabonnement dans les e-mails marketing que nous vous envoyons.',
-    'plc_drtopo' => 'Droit de vous opposer au traitement : Vous avez le droit de vous opposer au traitement de vos
-                        Informations personnelles dans certaines circonstances.',
-    'plcv_vsldrt' => 'Veuillez noter que si vous vous
-                        opposez à ce que nous traitions vos informations personnelles, nous pourrions être dans
-                        l\'incapacité de vous fournir les services.',
-    'plc_retr' => 'Droit de rétracter votre consentement en ce qui concerne le traitement de vos informations
-                        personnelles',
-    'plc_vsreti' => ': vous pouvez à tout moment retirer le consentement que vous avez donné.',
-    'plc_drtact' => 'Droit de désactiver votre Compte Marchand à tout moment.',
-    'plc_sivs' => 'Vous pouvez nous contacter si vous
-                        souhaitez désactiver votre Compte Marchand à tout moment via le segment Contactez-nous
-                        ci-dessous ou envoyez-nous un e-mail à',
-    'plc_sish' => 'Si vous souhaitez exercer l\'un des droits énoncés ci-dessus, veuillez',
-    'plc_nsconter' => 'nous contacter en utilisant
-                les coordonnées fournies dans le segment Contactez-nous ci-dessous.',
-    'plc_nsconter' => 'nous contacter en utilisant
-                les coordonnées fournies dans le segment Contactez-nous ci-dessous.',
-    'plc_lskq' => 'Lorsque nous ne sommes pas sûrs
-                de votre identité, nous pouvons vous demander une preuve de votre identité pour des raisons de sécurité
-                avant de traiter votre demande.',
-    'plc_ckies' => 'COOKIES',
-    'plc_cmnbr' => 'Comme de nombreux autres sites web, nous utilisons des cookies pour vous distinguer des autres
-                utilisateurs et pour personnaliser et améliorer nos services.',
-    'plc_ctnav' => 'Certains navigateurs peuvent accepter automatiquement les cookies tandis que d\'autres peuvent être
-                modifiés pour refuser les cookies ou vous alerter lorsqu\'un site Web souhaite placer un cookie sur votre
-                ordinateur.',
-    'plc_ctnav' => 'Si vous choisissez de désactiver les cookies, cela peut limiter votre capacité à
-                utiliser notre site Web.&nbsp;Pour des informations détaillées sur les cookies et comment nous les
-                utilisons, consultez notre politique en matière de cookies',
-    'plc_mr' => 'MINEUR',
-
-    'plc_lsite' => 'Les sites web et les applications de PAYMETRUST ne s\'adressent pas aux personnes de moins de dix-huit
-                (18) ans et nous ne collectons aucune information personnelle sciemment ou directement auprès de mineurs
-                qui entrent dans cette catégorie.',
-    'plc_sivpmt' => 'Si vous pensez que PAYMETRUST a collecté par erreur ou sans le savoir des informations auprès d\'un
-                mineur, veuillez',
-    'plc_uti' => 'en utilisant les informations fournies dans la section Contactez-nous pour permettre d\'enquêter et de
-                restreindre ces données.',
-    'plc_trsd' => 'TRANSFERTS DE DONNÉES INTERNATIONAUX',
-    'plc_ntrentr' => 'Notre entreprise est présente dans plusieurs pays avec des filiales et des fournisseurs de services
-                situés dans le monde entier.',
-    'plc_enftl' => 'En tant que telles, les informations personnelles peuvent être
-                stockées et traitées dans n\'importe quel pays où nous avons des opérations.',
-    'plc_dplu' => 'De plus, vos données
-                personnelles peuvent être transférées vers des pays qui peuvent ne pas avoir les mêmes lois sur la
-                protection des données que le pays dans lequel vous avez initialement fourni vos informations
-                personnelles, mais chaque fois que nous transférons ou transmettons vos informations personnelles à
-                l\'échelle internationale, nous veillerons à des mesures raisonnables pour garantir que les informations
-                personnelles soient traitées de manière sécurisée conformément aux lois applicables en matière de
-                protection des données et aux clauses contractuelles types.',
-    'plc_msntr' => 'MISES À JOUR DE NOTRE POLITIQUE DE CONFIDENTIALITÉ',
-    'plc_igty' => 'Nous pouvons changer, amender ou réviser cette politique de confidentialité de temps à autre pour
-                refléter de nouveaux services ou des changements dans notre politique de confidentialité et placer des
-                mises à jour sur notre',
-    'plc_stb' => 'ite web.',
-    'plc' => 'Toutes les modifications apportées seront publiées sur
-                notre',
-    'plc_tmod' => 'Toutes les modifications apportées seront publiées sur
-                notre',
-    'plc_tmod' => 'site web et lorsque des modifications vous affecteront matériellement, nous vous informerons
-                de cette modification en plaçant un avis en ligne ou par courrier.',
-    'plc_sivctr' => 'Si vous continuez à utiliser nos
-                services, vous consentez à toutes les modifications de cette politique de confidentialité.',
-    'plc_info' => 'INFORMATIONS SUPPLEMENTAIRES',
-    'plc_prbes' => 'Pour tout besoin d’information supplémentaire concernant la politique de confidentialité veuillez envoyer
-                votre demande à',
-    'plc_ndels' => 'Nous pouvons vous demander des détails supplémentaires concernant vos plaintes et conserver des
-                enregistrements de vos demandes et de leur résolution.',
-    'plc_ctpol' => 'Cette politique de confidentialité a été mise à jour pour la dernière fois en Janvier 2023..',
 
     'ab_fa' => 'Nous facilitons les transactions de mobile money en Afrique pour ce type de business.',
-
     'ab_def' => 'Faites défiler',
     'ab_ba' => 'vers le bas',
     'ab_pmt' => 'Notre technologie de paiement avancée, notre connaissance des méthodes de paiements africain et nos solutions sur mesure pour des centaines de marchés et d\'industries permettent à des entreprises africaines de toutes tailles de réaliser leurs objectifs plus rapidement, plus facilement et en toute sécurité.',
