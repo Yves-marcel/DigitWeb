@@ -168,16 +168,9 @@
                 <p>@lang('property.vvcomp')&nbsp;<a href="http://www.paymetrust.net" style="color:#007cf5">www.paymetrust.net</a>
                     et&nbsp;<a href="mailto:contact@paymetrust.net" style="color:#007cf5">contact@paymetrust.net</a>.&nbsp;
                 </p>
-                <p><br></p>
-                <ol start="14">
-                    <li>
-                        <h5>@lang('property.uti')</h5>
-                    </li>
-                </ol>
-                <p>@lang('property.auto_pay')</p>
 
                 <p><br></p>
-                <ol start="15">
+                <ol start="14">
                     <li>
                         <h5>@lang('property.gene')</h5>
                     </li>
@@ -187,7 +180,7 @@
                     @lang('property.regira')</p>
                 <p>@lang('property.dleca')</p>
                 <p><br></p>
-                <ol start="16">
+                <ol start="15">
                     <li>
                         <h5>@lang('property.droi_app')</h5>
                     </li>
