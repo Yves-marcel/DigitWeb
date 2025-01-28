@@ -165,8 +165,10 @@
                 <p>@lang('property.af_ser_pmt')&nbsp;@lang('property.cdtion')&nbsp; @lang('property.ett')
                     &nbsp;@lang('property.politi_confodem')&nbsp;</p>
                 <p>@lang('property.ts_fond')&nbsp;@lang('property.condition_uti_pmt')</p>
-                <p>@lang('property.vvcomp')&nbsp;<a href="http://www.paymetrust.net" style="color:#007cf5">www.paymetrust.net</a>
-                    et&nbsp;<a href="mailto:contact@paymetrust.net" style="color:#007cf5">contact@paymetrust.net</a>.&nbsp;
+                <p>@lang('property.vvcomp')&nbsp;<a href="{{ env('PMT_WEB_SITE_LINK') }}"
+                        style="color:#007cf5">{{ env('PMT_WEB_SITE_TEXT') }}</a>
+                    et&nbsp;<a href="{{ env('EMAIL_CONTACT_LINK') }}"
+                        style="color:#007cf5">{{ env('CONTACT_EMAIL_TEXT') }}</a>.&nbsp;
                 </p>
 
                 <p><br></p>
@@ -176,7 +178,9 @@
                     </li>
                 </ol>
                 <p>@lang('property.rev_cond')
-                    &nbsp;<a href="http://www.paymetrust.net" style="color:#007cf5">www.paymetrust.net</a>
+                    &nbsp;<a href="{{ env('PMT_WEB_SITE_LINK') }}" style="color:#007cf5">
+                        {{ env('PMT_WEB_SITE_LINK_TEXT') }}
+                    </a>
                     @lang('property.regira')</p>
                 <p>@lang('property.dleca')</p>
                 <p><br></p>

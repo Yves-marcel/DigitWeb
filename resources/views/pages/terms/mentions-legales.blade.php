@@ -27,8 +27,10 @@
                     &nbsp;<b>@lang('property.leg_num_comp')</b>.<br>
                     @lang('property.leg_siege')<br>
                     @lang('property.leg_toute_quest')
-                    <b><a href="{{ env('CONTACT') }}">contact@paymetrust.net</a></b>&nbsp; @lang('property.leg_vst')
-                    <a href="{{ env('PMTWS') }}" style="color: #007cf5;">www.paymetrust.net</a>.
+                    <b><a href="{{ env('EMAIL_CONTACT_LINK') }}">{{ env('CONTACT_EMAIL_TEXT') }}</a></b>&nbsp;
+                    @lang('property.leg_vst')
+                    <a href="{{ env('PMT_WEB_SITE_LINK') }}" style="color: #007cf5;">
+                        {{ env('PMT_WEB_SITE_LINK_TEXT') }}</a>.
                 </p>
                 <ul start="3">
                     <li style=" list-style-type: none;">
@@ -37,7 +39,7 @@
                 </ul>
                 <p>@lang('property.leg_heb_gle') &nbsp; <b>@lang('property.leg_gle')</b>, @lang('property.leg_sti') &nbsp; <b>@lang('property.leg_rue')</b>,
                     &nbsp;@lang('property.leg_via') <b>@lang('property.leg_cld')</b></p>
-                <p><a href="{{ env('CONDITION') }}">@lang('property.leg_confi')</a>
+                <p><a href="{{ env('CONDITION_GENERALE_LINK') }}">@lang('property.leg_confi')</a>
                 </p>
                 <p>&nbsp;</p>
                 <p>@lang('property.leg_men')</p>
