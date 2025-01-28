@@ -71,7 +71,7 @@
                 <p>@lang('property.plus_info_f')&nbsp;@lang('property.con_po')&nbsp; @lang('property.ct_pol')&nbsp;@lang('property.po_util')</p>
                 <p><br></p>
                 <h4>@lang('property.cki_cal')</h4>
-                <p>@lang('property.cki_ttes_acss')&nbsp;<b><a href="mailto:dcp@paymetrust.net">dcp@paymetrust.net</a></b>.</p>
+                <p>@lang('property.cki_ttes_acss')&nbsp;<b><a href="{{ env('SUPPORT_EMAIL') }}">dcp@paymetrust.net</a></b>.</p>
                 <p><br></p>
                 <p>@lang('property.cki_ms_jr')</p>
                 <p><br></p>
