@@ -77,7 +77,6 @@
                 <p>@lang('property.cki_ms_jr')</p>
                 <p><br></p>
                 <p><br></p>
-                <p><br></p>
             </div>
         </div>
     </div>

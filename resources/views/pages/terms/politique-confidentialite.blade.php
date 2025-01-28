@@ -97,7 +97,7 @@
                 </ul>
                 <br>
                 <h4>@lang('property.plc_conta')</h4>
-                <p>@lang('property.plc_contades')<br> E-mail:<a href="{{ env('EMAIL_CONTACT_LINK') }}" style="color:#007cf5 ">
+                <p>@lang('property.plc_contades')<br> E-mail: <a href="{{ env('EMAIL_CONTACT_LINK') }}" style="color:#007cf5 ">
                         {{ env('CONTACT_EMAIL_TEXT') }}</a> </p>
                 <br>
                 <h4>@lang('property.plc_mjr')</h4>

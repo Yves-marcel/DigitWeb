@@ -44,7 +44,7 @@
                 <p>&nbsp;</p>
                 <p>@lang('property.leg_men')</p>
                 <p>&nbsp;</p>
-                <p><br></p>
+                <p><br></p><br>
             </div>
         </div>
     </div>
