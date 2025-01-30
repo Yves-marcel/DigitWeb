@@ -253,878 +253,523 @@ Keep a history of events and obtain statistics on your various mass transfers. l
     'dp_ordi' => 'From your computer or smartphone',
     'ns_cyons' => 'We believe in working how and where you want. To keep you mobile, we have made your dashboard responsive so that it is explainable on all devices. Whether you\'re in the office or on the go, you can use all the functions of your dashboard.',
 
+
     'gest_simpl' => 'Manage your activity with ease',
     'explo_etud' => 'Explore case studies illustrating optimal use of our solutions.',
     'sltio' => 'Solution',
     'sect_acty' => 'Sector of activity',
     'etd_simi' => 'Similar case studies:',
-    'condition_gene_uti' => 'GENERAL CONDITIONS OF USE',
-    'condi_site_web' => 'These general conditions of the website below',
-    'coditio' => 'Conditions',
-    'mentio_lega' => 'mentioned herein, will govern your
- access and use of our website, including all pages within this website
- collectively called this ',
-    'st_web' => 'website',
-    'conditio_appli' => 'These conditions apply in full force to the use of our website. Using
- our website, you expressly accept in full all terms and
- conditions contained herein. You must not use this website if you have a
- objection to any of these conditions.',
-    'condi_pmt' => 'PAYMETRUST, is a FINTECH, payment method aggregator specializing in
- digital payment, Artificial Intelligence (AI) and the Internet of Things (IOT). She has
- set up a payment and money transfer gateway which aggregates the means of
- mobile money payments and other means of payment.',
-    'condi_confiden' => 'By creating and using a Merchant Account, (as defined in the policy of
- confidentiality in the definitions section), you accept and undertake
- to comply with these General Conditions. You accept
- also and you undertake to respect any conditions
- additional information specific to the products and services used',
-    'cnd_sup' => 'Additional Conditions',
-    'cnd_sup_deta' => 'such as the Conditions
- General relating to Payments, which become an integral part of
- the agreement concluded with us. If you disagree with these
- General Conditions or any Additional Conditions which may be available to you
- applicable, you are not authorized to access the Services or
- to use them, and you should not accept these Terms
- General.',
-    'cnd_eche' => 'Where applicable, it is your responsibility to ensure that your colleagues or others
- representatives using the Services on your behalf have read and understood these
- General Conditions and any Additional Conditions, and
- agree to be bound by them.',
-    'cnd_lect' => 'PLEASE READ AND UNDERSTAND THE TERMS OF THE AGREEMENT CAREFULLY BEFORE AGREEING TO BE
- BOUND BY THESE TERMS.',
-    'res_age' => 'Age restriction',
-    'pour_serv' => 'To use payment services, you must have more than',
-    '' => '18 years old.',
-    'prop_int' => 'Intellectual property',
-    'except_indi' => 'Unless otherwise stated, PAYMETRUST holds the intellectual property rights
- on the elements of the website subject to the license below. We do not grant you
- no right, license, title or interest in our proprietary rights
- intellectual property to which you may or may not have access.',
-    'lic_uti' => 'License to use our website',
-    'acc_uti' => 'We grant you non-transferable, non-exclusive and revocable use of the
- software provided as part of our services in the manner authorized by the
- these Conditions. This use includes all updates, updates
- level, new versions and replacement software that you can use as part of our
- services.',
-    'serv_prote' => 'The Services are protected by copyright, trademark and other laws
- countries where PAYMETRUST is present or foreign countries. Nothing in the
- these Terms do not give you the right to use the name PAYMETRUST or
- any of the trademarks, logos, trade names and other distinctive characteristics of the
- PAYMETRUST brand. All right, title and interest in and to the Services are and
- will remain the exclusive property of PAYMETRUST.',
-    'respe_dispo' => 'If you do not comply with all the provisions, you will then be responsible for all damages
- resulting and affecting you, PAYMETRUST and all third parties. Unless otherwise provided by law
- in force in any of the countries, you agree not to modify, redesign, reproduce, adapt,
- display, distribute, translate, disassemble, reverse engineer or otherwise attempt
- way of creating source code derived from the software.',
-    'cnd_com' => 'Any comments, annotations or suggestions you may provide to us and our services are
- entirely voluntary and we will be free to use these comments, annotations or
- suggestions as we see fit without any obligation to you.',
-    'qua_uti' => 'Quality of user of PAYMETRUST services',
-    'uti_serv' => 'You may only use the Services if you agree to enter into a contract with PAYMETRUST and if
- you are not a person prohibited from receiving services under the laws of the
- applicable jurisdiction in the country where the services are available. If you agree to these Terms and
- use the Services on behalf of an individual, a company,
- of a business or organization, you must represent and warrant that you
- are allowed to do so.',
-    'clo_pa' => 'Guarantee clause',
-    'pmt_assur' => 'PAYMETRUST will always ensure that the website is available at all times and without bugs.
- However, it is used at your own risk. We provide all services',
-    'pmt_eta' => 'as is',
-    'sans_garan' => 'without any warranty, express or implied,
- of any kind. We expressly disclaim all warranties and conditions, including
- including any implied warranty or condition of merchantability, fitness for purpose,
- particular use, availability, security, title and non-infringement
- intellectual property rights, without limitation, no guarantee that our site
- web and our services will meet your requirements or that our website will remain free from
- any interruption, bug, inaccuracy and error-free.',
-    'expli_uti_serv' => 'Your use of our services is at your own risk and you will be solely responsible for all
- damage resulting in loss of data or damage to your system
- computer science. No advice or information, whether oral or written, obtained by you from
- our website or services will not create any warranty or condition not expressly
- stated.',
-    'close_lim' => 'Limitation of liability clause',
-    'acep_lim' => 'You accept the limitation of liability clause to the maximum extent permitted
- by applicable law:',
-    'pmt_restri' => 'PAYMETRUST will in no case be liable for direct damages,
- indirect, punitive, consequential, special or exemplary accessories or any
- harm resulting from damage linked to the misuse of
- data, goodwill, interruption of activities or any other
- intangible losses (that PAYMETRUST has been advised of the possibility of such damages or not)) arising from the website or PAYMETRUST services whether such damages are
- based on warranty, tort, contract, statute or other theory
- legal.',
-    'cnd_hypo' => 'In the event that some jurisdictions do not allow
- the exclusion of certain warranties or limitations on the scope and duration of these
- warranties, the above disclaimers may not apply to
- their entities. However, they will apply to the maximum extent permitted by
- the applicable law in the country where PAYMETRUST services are available.',
-    'respo_indem' => 'Liability and Compensation',
-    'par_pres' => 'You hereby indemnify PAYMETRUST and undertake to maintain PAYMETRUST
- harmless from any loss, damage, costs, liability and expenses (including, without
- limitation of reasonable legal fees) in the event of your violation of any
- provision of these Conditions, or in the event of any claim arising
- any provision of these Terms that you have breached.',
-    'vltio_cnd' => 'Violations of these Terms',
-    'sans_preju' => 'Without prejudice to PAYMETRUST\'s other rights and under these Conditions, if
- you violate these Terms in any way, PAYMETRUST may take
- measures it deems appropriate to address the violation, including suspending your
- access to the website, prohibit you from accessing the website, block computers
- using your IP address to access the website, contact your provider
- Internet access service to ask them to block your access to the website and/or initiate
- legal proceedings against you.',
-    'sans_preju' => 'Without prejudice to PAYMETRUST\'s other rights and under these Conditions, if
- you violate these Terms in any way, PAYMETRUST may take
- measures it deems appropriate to address the violation, including suspending your
- access to the website, prohibit you from accessing the website, block computers
- using your IP address to access the website, contact your provider
- Internet access service to ask them to block your access to the website and/or initiate
- legal proceedings against you.',
-    'cki' => 'Cookies',
-    'cnd_sur_web' => 'Like many websites, we use cookies to identify you as a user and
- to personalize and improve our services. A cookie is a small data file
- which is transferred to your computer or mobile device. It allows us to
- remember your account login information, IP addresses, web traffic,
- number of times you visit, date and time of visits and different actions
- that you have done on our website.',
-    'nav_cki' => 'Some browsers may automatically accept cookies while others may
- be modified to refuse cookies or alert you when a website wants
- place a cookie on your computer. If you choose to disable cookies, this may
- limit your ability to use our website. For more information
- please refer to the cookie policy by clicking here…',
-    'mach_pro' => 'Prohibited merchants',
-    'reco_pmt' => 'PAYMETRUST recognizes that certain types of merchants carry more risks than others
- or require specialized expertise for monitoring their activity and control of related risks. In addition, certain types of
- merchants, while acceptable as direct merchants, will not be acceptable as
- sub-merchants because they are prohibited by card processors and currency issuers
- electronic. For these reasons, the merchant types below will not be
- considered merchants or sub-merchants.',
-    'list_exo' => 'This list is not exhaustive. Other merchants or sub-merchants of merchants may
- be refused on a case-by-case basis due to the type of products or activity.',
-    'marchand_prohi' => 'List of prohibited merchants',
-    'ma_pro' => 'Merchants or owner(s)/principal(s) on MATCH',
-    'tp_ma' => 'Prohibited Card Brand Merchants and Merchant Types (All)',
-    'ag_op' => 'Adoption agencies - for profit',
-    'prod_ser' => 'Products and services for adults, of a sexual or pornographic nature (all types
- media: Internet, telephone, printed material, etc.) - y
- including, but not limited to:',
-    'li_adu' => 'Adult books / video stores',
-    'anim_adu' => 'Animation for adults',
-    't_prod' => 'Any product on the Internet containing graphic or nude content',
-    'app_tel' => 'Devices such as personal massagers/vibrators, sex toys and accessories',
-    'audio_sx' => 'Audio (phone sex and phone/text chat for
- adults)',
-    'serv_accom' => 'Accompaniment/escort services (of a sexual nature) or
- prostitution, dating services',
-    'pro_fe' => 'Fetish products',
-    'club_hom' => 'Men\'s Clubs, Topless Bars and Strip Clubs',
-    'acti_illega' => 'Illegal activities (e.g. child pornography, bestiality, rape,
- violence)',
-    'im_compo' => 'Images of non-consensual sexual behavior',
-    'salon_sex' => 'Massage parlors (of a sexual nature)',
-    'ad_clu' => 'Memberships, clubs, subscriptions',
-    'ag_mane' => 'Modelling agencies',
-    'compo_sex' => 'Non-consensual sexual behavior',
-    'vt' => 'Text video',
-    'pay_anti' => 'Advance payments greater than 1 year (any product or service)',
-    'entr_mak' => 'Affiliate Marketing Companies',
-    'serv_veri' => 'Age Verification Services',
-    'ag_pro_serv' => 'Age or products or services subject to legal restrictions (e-commerce /
- CNP)',
-    'acty_agr' => 'Aggregation/consolidation activities',
 
-    'vt_alco' => 'Sales of alcohol or alcoholic beverages (Internet / MOTO), to
- the exclusion of wineries that follow the verification of
- age at the time of sale and delivery and business-to-business',
-    'ele' => 'Breeding',
-    'tma' => 'Any merchant operating outside our operating area',
-    'av_respo' => 'Authenticity Disclaimer',
-    'dis_carbu' => 'Automated fuel dispensers',
-    'pret_auto' => 'Auto title lenders',
-    'obl_caut' => 'Guarantee obligations',
-    'band_pass' => 'Bandwidth or data transfer / related services',
-    'avca_dro' => 'Bankruptcy Lawyers',
-    'act_por' => 'Bearer shares',
-    'ench_fr' => 'Auction fee auctions, including Penny auctions',
-    'sev_pay' => 'Bill payment services',
-    'acty_nui' => 'Activities harmful to the brand or reputation, potential or
- others, including but not limited to occult material, mutilation not
- consensual of a person or part of the body',
-    'outi_mak' => 'Mass marketing tools that include mailing lists, software or
- other products that allow unsolicited electronic messages
- (spam)',
-    'club_ach_mem' => 'Buyers clubs / members clubs',
-    'don_esp' => 'Cash donations',
-    'serv_reser' => 'Centralized reservation services',
-    'ch_let' => 'Strings of letters',
-    'serv_faci_pay' => 'Payment facilitation service',
-    'pensi_al' => 'Child support / alimony',
-    'ag_recou' => 'Collection agencies engaged in the collection of:',
-    'serv_re_hyp' => 'Mortgage Reduction Services',
-    'mod_pret' => 'Modification of the mortgage / loan',
-    'recu_recou' => 'Recovery / recovery of arrears',
-    'conso_debit' => 'Debit consolidation, interest consolidation services or reduction services',
-    'fd_pert' => 'Funds / loss recovery',
-    'pay_der' => 'Last resort payment when the previous payment method has been
- difficult to collect or was uncollectible as defined
- by Card Brands or deemed uncollectible by another merchant; or',
-    'pay_hono' => 'Payment of a dishonored check',
-    'nego_ma' => 'Commodity trading or Securities trading (which
- includes stocks, bonds, mutual funds or financial products
- or related investments)',
-    'logi_info' => 'Computer software (for example, antivirus sold via inaccurate advertisements)',
-    'mat_info' => 'Computer equipment and repair (at home or when services are
- provided by third parties)',
-    'sup_prote' => 'Copyrighted materials, which include non-copyrighted copies
- authorized books, music, films and other licensed content or
- protected',
-    'logi_sou_co' => 'Copyrighted software that includes unauthorized copies of software, games
- video and other licensed or copyrighted materials, including
- OEM or bundled software',
-    'protec_catego' => 'Credit card protection or identity theft service',
-    'serv_con_rep' => 'Credit counseling, credit repair or restoration services',
-    'trsns_transfo' => 'Cross-border transactions',
-    'colect_fond' => 'Participatory fundraising for the purchase of shares or equity, a
- promise is made to provide a good or service in the future, or there is no
- or little consideration in exchange for the payment or donation',
-    'bourse_mard' => 'Commodity or merchant exchange',
-    'mad_cyb' => 'Publicly accessible \'cyberlocker\' merchants (also known as
- file hosting services, cloud storage services and data storage
- online files), including',
-    'stock_fich' => 'Archive file storage (for remote access)',
-    'transfert_fich' => 'File transfer (facilitating the transfer or storage of large files)',
 
-    'pat_fich' => 'File sharing (distribution of files via download or "
- streaming »',
-    'serv_el_dette' => 'Decryption, descrambler and bypass products including:',
+    'condition_gene_ut' => 'GENERAL CONDITIONS OF USE',
 
-    'available' => 'Copyright unlocking devices that include modification chips or other devices designed to circumvent copyright protection',
-    'cdft' => 'Cable TV descramblers and black boxes that include devices intended to obtain free cable and satellite signals',
+    
+    'condi_gene_ut' => 'GENERAL TERMS OF USE',
+'condi_gene_tittre'=>'General Terms of Use of PAYMETRUST Website',
+'condi_site_web' => 'The following general terms of the website, hereinafter referred to as "Terms," govern your access and use of our website, including all pages within this website collectively referred to as this "website."',
+'conditio_appli' => 'These terms fully apply to the use of our website. By using our website, you expressly accept in full all the terms and conditions contained herein. You must not use this website if you object to any of these terms.',
+'condi_pmt' => 'PAYMETRUST is a FINTECH company, a payment aggregator specialized in digital payment, Artificial Intelligence (AI), and the Internet of Things (IoT). It has set up a payment gateway and money transfer service that aggregates mobile money payment methods and other payment solutions.',
+'condi_confiden' => 'By creating and using a merchant account (as defined in the privacy policy under the definition section), you agree and commit to complying with these General Terms. You also agree and commit to respecting any additional terms specific to the products and services used ("Supplementary Terms"), such as the General Terms related to Payments, which become an integral part of the agreement concluded with us. If you disagree with these General Terms or any applicable Supplementary Terms, you are not authorized to access or use the Services, and you should not accept these General Terms.',
+'cnd_sup' => 'Supplementary Terms',
+'cnd_eche' => 'Where applicable, it is your responsibility to ensure that your employees or other representatives using the Services on your behalf have read and understood these General Terms and any applicable Supplementary Terms and agree to be bound by them.',
+'cnd_lect' => 'PLEASE READ AND UNDERSTAND THESE TERMS OF THE AGREEMENT CAREFULLY BEFORE AGREEING TO BE BOUND BY THESE TERMS.',
+'res_age' => 'Age Restriction',
+'pour_serv' => 'To use the payment services, you must be over 18 years old.',
+'prop_int' => 'Intellectual Property',
+'except_indi' => 'Unless otherwise stated, PAYMETRUST holds the intellectual property rights over the elements of the website subject to the license below. We do not grant you any right, license, title, or interest in our intellectual property rights to which you may or may not have access.',
+'lic_uti' => 'Website Usage License',
+'acc_uti' => 'We grant you a non-transferable, non-exclusive, and revocable right to use the software provided as part of our services in the manner authorized by these Terms. This includes all updates, upgrades, new versions, and replacement software that you may use as part of our services.',
+'serv_prote' => 'The services are protected by copyright, trademarks, and other laws of the countries where PAYMETRUST operates or foreign countries. Nothing in these Terms grants you the right to use the PAYMETRUST name or any of its trademarks, logos, trade names, or other distinctive features of the PAYMETRUST brand. All rights, titles, and interests related to the services are and will remain the exclusive property of PAYMETRUST.',
+'respe_dispo' => 'If you fail to comply with all provisions, you will be liable for all resulting damages affecting you, PAYMETRUST, and any third parties. Unless otherwise provided by the applicable law in one of the countries, you agree not to modify, redesign, reproduce, adapt, display, distribute, translate, disassemble, reverse engineer, or otherwise attempt to create derivative source code from the software.',
+'cnd_com' => 'All feedback, annotations, or suggestions you may provide about our services are entirely voluntary, and we will be free to use such feedback, annotations, or suggestions at our sole discretion without any obligation to you.',
+'qua_uti' => 'Quality of PAYMETRUST Services Users',
+'uti_serv' => 'You may use the services only if you agree to enter into a contract with PAYMETRUST and if you are not a person prohibited from receiving services under the laws of the applicable jurisdiction in the country where the services are available. If you accept these Terms and use the Services on behalf of an individual, a company, a business, or an organization, you must declare and warrant that you are authorized to do so.',
+'clo_pa' => 'Warranty Clause',
+'pmt_assur' => 'PAYMETRUST will always ensure that the website is available at all times and without bugs. However, it is used at your own risk. We provide all services',
+'pmt_eta' => 'as is',
+'sans_garan' => 'without any warranty, express or implied, of any kind. We expressly disclaim all warranties and conditions, including any implied warranty or condition of merchantability, fitness for a particular purpose, availability, security, title, and non-infringement of intellectual property rights, without limitation, any warranty that our website and services will meet your requirements or that our website will remain free from interruptions, bugs, inaccuracies, and errors.',
+'expli_uti_serv' => 'Your use of our services is at your own risk, and you will be solely responsible for any damage resulting in data loss or damage to your computer system. No advice or information, whether oral or written, obtained by you from our website or services will create any warranty or condition not expressly stated.',
+'close_lim' => 'Limitation of Liability Clause',
+'acep_lim' => 'You accept the limitation of liability clause to the maximum extent permitted by applicable law:',
+'pmt_restri' => 'PAYMETRUST will in no event be liable for direct, indirect, incidental, punitive, consequential, special, or exemplary damages, or any damages arising from data misuse, goodwill, business interruption, or other intangible losses (whether PAYMETRUST has been advised of the possibility of such damages or not), resulting from PAYMETRUST’s website or services, whether such damages are based on warranty, tort, contract, law, or any other legal theory.',
+'cnd_hypo' => 'In jurisdictions where certain warranties or limitations on the scope and duration of warranties are not allowed, the above disclaimers may not apply to their entities. However, they will apply to the maximum extent permitted by applicable law in the country where PAYMETRUST services are available.',
+'respo_indem' => 'Liability and Indemnification',
+'par_pres' => 'You hereby indemnify PAYMETRUST and agree to hold PAYMETRUST harmless from any loss, damage, cost, liability, and expense (including, without limitation, reasonable legal fees) arising from your breach of any provision of these Terms or any claim arising from your breach of any provision of these Terms.',
+'vltio_cnd' => 'Violations of these Terms',
+'sans_preju' => 'Without prejudice to PAYMETRUST’s other rights under these Terms, if you breach these Terms in any way, PAYMETRUST may take the actions it deems appropriate to address the breach, including suspending your access to the website, prohibiting you from accessing the website, blocking computers using your IP address from accessing the website',
 
-    'post_meous' => 'Cable TV descramblers and black boxes that include devices intended to obtain free cable and satellite signals',
+'cki' => 'Cookies',
+'cnd_sur_web' => 'Like many websites, we use cookies to identify you as a user and to customize and enhance our services. A cookie is a small data file that is transferred to your computer or mobile device. It allows us to remember account login information, IP addresses, web traffic, the number of times you visit, the date and time of visits, and the various actions you have taken on our website.',
+'nav_cki' => 'Some browsers may automatically accept cookies, while others can be modified to refuse cookies or alert you when a website wants to place a cookie on your computer. If you choose to disable cookies, it may limit your ability to use our website. For more information, please refer to the cookie policy.',
+'mach_pro' => 'Prohibited Merchants',
+'reco_pmt' => 'PAYMETRUST recognizes that certain types of merchants carry more risks than others or require specialized expertise to monitor their activities and control associated risks. Additionally, some types of merchants, while acceptable as direct merchants, will not be acceptable as sub-merchants as they are prohibited by card processors and electronic currency issuers. For these reasons, the types of merchants listed below will not be considered as merchants or sub-merchants.',
+'list_exo' => 'This list is not exhaustive. Other merchants or sub-merchants may be refused on a case-by-case basis due to the type of products or activity.',
+'marchand_prohi' => 'List of Prohibited Merchants',
+'ma_titr' => 'This list includes merchants, products, or services deemed illegal, risky, or unethical. Here are the main categories:',
+'ma_sou_titr1' => 'Sexual or Adult-Oriented Products and Services',
+'ma_sou_titr1_li1' => 'Pornographic content (books, videos, online services).',
+'ma_sou_titr1_li2' => 'Devices and accessories related to sexuality.',
+'ma_sou_titr1_li3' => 'Escort services, strip clubs, sexual massages, etc.',
+'ma_sou_titr2' => 'Illegal and Fraudulent Activities',
+'ma_sou_titr2_li1' => 'Sale of illegal substances (drugs, hacking equipment).',
+'ma_sou_titr2_li2' => 'Counterfeits, money laundering, terrorist financing.',
+'ma_sou_titr2_li3' => 'Material inciting hate, violence, or encouraging criminal activities.',
+'ma_sou_titr3' => 'Restricted Products and Services',
+'ma_sou_titr3_li1' => 'Online sales of alcohol and tobacco without age verification.',
+'ma_sou_titr3_li2' => 'Prescription drugs, psychoactive products, or health-related items without regulation.',
+'ma_sou_titr3_li3' => 'Substances or products imitating illegal drugs.',
+'ma_sou_titr4' => 'Prohibited Financial Activities',
+'ma_sou_titr4_li1' => 'Illegal cross-border transactions, non-banking cash advances.',
+'ma_sou_titr4_li2' => 'Abusive loan or credit services.',
+'ma_sou_titr4_li3' => 'Payments related to gambling, online or unregulated lotteries.',
+'ma_sou_titr5' => 'Counterfeit Products or Intellectual Property Infringements',
+'ma_sou_titr5_li1' => 'Unauthorized copies (software, books, movies, etc.).',
+'ma_sou_titr5_li2' => 'Counterfeit goods or products.',
+'ma_sou_titr6' => 'Deceptive or High-Risk Services',
+'ma_sou_titr6_li1' => 'Pyramid schemes, Ponzi schemes.',
+'ma_sou_titr6_li2' => 'Aggressive or deceptive marketing practices (fake discounts, hidden subscriptions).',
+'ma_sou_titr6_li3' => 'Coaching services or products with exaggerated promises (health, quick wealth, etc.).',
+'ma_sou_titr7' => 'Unethical or Dangerous Commerce',
+'ma_sou_titr7_li1' => 'Trafficking of human body parts or protected species.',
+'ma_sou_titr7_li2' => 'Sale of goods or services associated with activities harmful to reputation or ethics.',
+'ma_pro' => 'Merchants or Owner(s)/Principal(s) on MATCH',
+'tp_ma' => 'Merchants and Types of Card Brand Prohibited Merchants (all)',
+'ag_op' => 'Adoption Agencies - For-Profit',
+'prod_ser' => 'Adult, Sexual, or Pornographic Products and Services (all types of media: Internet, phone, printed material, etc.) - including but not limited to:',
+'li_adu' => 'Adult Bookstores/Video Stores',
+'anim_adu' => 'Adult Animation',
+'t_prod' => 'Any Internet Product Containing Graphic or Nude Content',
+'app_tel' => 'Devices such as Personal Massagers/Vibrators, Sexual Toys, and Accessories',
+'audio_sx' => 'Audio (Phone Sex and Adult Phone/Text Chat)',
+'serv_accom' => 'Escort/Companionship Services (sexual in nature) or Prostitution, Dating Services',
+'pro_fe' => 'Fetish Products',
+'club_hom' => 'Gentlemen’s Clubs, Topless Bars, and Strip Clubs',
+'acti_illega' => 'Illegal Activities (e.g., Child Pornography, Bestiality, Rape, Violence)',
+'im_compo' => 'Images of Non-Consensual Sexual Behavior',
+'salon_sex' => 'Massage Parlors (sexual in nature)',
+'ad_clu' => 'Memberships, Clubs, Subscriptions',
+'ag_mane' => 'Modeling Agencies',
+'compo_sex' => 'Non-Consensual Sexual Behavior',
+'vt' => 'Text Video',
+'pay_anti' => 'Advance Payments Over 1 Year (any product or service)',
+'entr_mak' => 'Affiliate Marketing Companies',
+'serv_veri' => 'Age Verification Services',
+'ag_pro_serv' => 'Age-Restricted Products or Services (e-commerce/CNP)',
+'acty_agr' => 'Aggregation/Consolidation Activities',
 
-    'peri_decrip' => 'HD DVD and Blu-ray disc decryption devices',
-    'dispo_conto' => 'Game console bypass devices',
-    'bro_app' => 'Jammers or devices designed to block, jam or interfere with
- cellular and personal communication devices/signals (e.g. GPS)',
+'vt_alco' => 'Alcohol sales or alcoholic beverages (Internet / MOTO), excluding wineries that perform age verification at the time of sale and delivery, and business-to-business transactions',
+'ele' => 'Livestock farming',
+'tma' => 'Any merchant operating outside our area of activity',
+'av_respo' => 'Authenticity disclaimer',
 
-    'portf' => 'Digital wallet or prepaid businesses',
+'dis_carbu' => 'Automated fuel distributors',
+'pret_auto' => 'Car title lenders',
+'obl_caut' => 'Surety bonds',
+'band_pass' => 'Bandwidth or data transfer / related services',
+'avca_dro' => 'Bankruptcy attorneys',
+'act_por' => 'Bearer securities',
+'ench_fr' => 'Fee auction bids, including penny auctions',
+'sev_pay' => 'Bill payment services',
+'acty_nui' => 'Activities harmful to the brand or reputation, potential or otherwise, including but not limited to occult material, non-consensual mutilation of a person or body part',
+'outi_mak' => 'Mass marketing tools that include mailing lists, software, or other products enabling unsolicited electronic messages (spam)',
+'club_ach_mem' => 'Buyers / membership clubs',
+'don_esp' => 'Cash donations',
+'serv_reser' => 'Centralized booking services',
+'ch_let' => 'Chain letters',
+'serv_faci_pay' => 'Payment facilitation service',
+'pensi_al' => 'Child support / alimony',
+'ag_recou' => 'Collection agencies engaged in debt recovery:',
+'serv_re_hyp' => 'Mortgage reduction services',
+'mod_pret' => 'Mortgage / loan modification',
+'recu_recou' => 'Recovery / debt collection',
+'conso_debit' => 'Debt consolidation, interest consolidation services, or reduction services',
+'fd_pert' => 'Loss recovery / funds',
+'pay_der' => 'Last resort payment when the prior payment method was difficult to collect or was uncollectible as defined by Card Brands or deemed uncollectible by another merchant;',
+'pay_hono' => 'Payment of a dishonored check',
 
-    'mk_dir' => 'Direct marketing:',
-    'marchan_conti' => 'Continuity or subscription merchants, including lifetime subscriptions (all
- products or services)',
+'nego_ma' => 'Commodity trading or securities trading (including stocks, bonds, mutual funds, or related financial products or investments)',
+'logi_info' => 'Computer software (e.g., antivirus sold via misleading ads)',
+'mat_info' => 'Computer hardware and repair (at home or provided by third parties)',
+'sup_prote' => 'Copyright-protected media, including unauthorized copies of books, music, movies, and other licensed or protected content',
+'logi_sou_co' => 'Copyright software, including unauthorized copies of software, video games, and other licensed or protected materials, including OEM or bundled software',
+'protec_catego' => 'Credit card protection or identity theft services',
+'serv_con_rep' => 'Credit counseling, credit repair, or restoration services',
+'trsns_transfo' => 'Cross-border transactions',
+'colect_fond' => 'Crowdfunding for the purchase of shares or equity, a promise to provide a good or service in the future, or little or no consideration in exchange for the payment or donation',
+'bourse_mard' => 'Commodity exchange or brokers',
+'mad_cyb' => 'Publicly accessible “cyberlocker” merchants (also known as file hosting services, cloud storage, and online file storage), including:',
+'stock_fich' => 'Archive file storage (for remote access)',
+'transfert_fich' => 'File transfer (facilitating the transfer or storage of large files)',
 
-    'serv_voy' => 'Organizational services related to travel,',
-    'tel_emftran' => 'Inbound telemarketing, including videotext services',
-    'mard_reduc' => 'Voucher merchants or online sites',
-    'medi_dent' => 'Discounted medical or dental plans, including discounted insurance',
-    'vte_mack' => 'Distressed Property Sales and/or Marketing',
-    'vt_port_port' => 'Door to door sales',
-    'expe_direc' => 'Goods shipped directly',
-    'outil_contou' => 'Drug test circumvention tools, including kits
- cleaners for medicines, additives for urine tests and articles
- related.',
-    'exp_men' => 'Threatened species (or any part or derivative thereof), which
- includes plants, animals or other organisms in danger of extinction',
-    'usi_ess' => 'Assay Factories/Stationery Mills (i.e. Ghostwriting Services
- who sell essays, term papers, etc. with the intention that the buyer
- submit your own documents)',
-    'faus_ref' => 'False references and other services/products that promote deception (including
- including fake IDs and government documents)',
-    'trans_fine' => 'Financial transactions, including but not limited to:',
-    'av_fond' => 'Cash advances (by non-financial institutions)',
-    'enc_chu' => 'Cashing of checks',
-    'bureau' => 'Exchange office or reseller',
-    'vent_ech' => 'Sale or exchange of foreign currencies',
-    'entr_trans' => 'Money transfer companies, electronic transfers, money orders and
- issuers, including merchants required to be registered as
- as money services businesses',
+'pat_fich' => 'File sharing (file distribution via download or streaming)',
+'serv_el_dette' => 'Decryption, descrambler, and circumvention products, including:',
+'dispo' => 'Devices designed to unlock copyright rights, including modification chips or other devices created to circumvent rights protection.',
+'cdft' => 'Cable TV descramblers and black boxes, including devices intended to obtain cable and satellite signals for free.',
+'post_meous' => 'Cable TV descramblers and black boxes, including devices intended to obtain cable and satellite signals for free.',
+'peri_decrip' => 'HD DVD and Blu-ray disc decryption peripherals.',
+'dispo_conto' => 'Game console circumvention devices.',
+'bro_app' => 'Jammers or devices designed to block, jam, or interfere with cellular and personal communication devices/signals (e.g., GPS).',
+'portf' => 'Digital wallets or prepaid businesses.',
+'mk_dir' => 'Direct marketing:',
+'marchan_conti' => 'Continuity or subscription merchants, including lifetime subscriptions (for any product or service).',
+'serv_voy' => 'Travel-related organization services.',
+'tel_emftran' => 'Inbound telemarketing, including videotext services.',
+'mard_reduc' => 'Discount voucher merchants or online coupon sites.',
+'medi_dent' => 'Discounted medical or dental plans, including discounted insurance.',
+'vte_mack' => 'Sales and/or marketing of distressed properties.',
+'vt_port_port' => 'Door-to-door sales.',
+'expe_direc' => 'Goods shipped directly.',
+'outils_contou' => 'Drug test circumvention tools, including cleansing kits, urine test additives, and related items.',
+'exp_men' => 'Endangered species (or any parts or derivatives of them), including plants, animals, or other organisms.',
+'usi_ess' => 'Essay mills/paper mills (i.e., ghostwriting services selling essays, term papers, etc., intended for submission as the buyer\'s own work).',
+'faus_ref' => 'Fake references and other services/products promoting deception (including fake IDs and government documents).',
+'trans_fine' => 'Financial transactions, including but not limited to:',
+'av_fond' => 'Cash advances (by non-financial institutions).',
+'enc_chu' => 'Check cashing.',
+'bureau' => 'Currency exchange or reseller.',
+'vent_ech' => 'Sale or exchange of foreign currencies.',
+'entr_trans' => 'Money transfer businesses, wire transfers, money orders, and issuers, including merchants required to register as money services businesses.',
+'fourrevend' => 'Provider or seller of prepaid/stored value access, both open-loop and closed-loop, exceeding 1,000,000 FCFA (2000 USD).',
+'qua_cast' => 'Quasi-cash or stored value.',
+'chqvoy' => 'Traveler\'s checks.',
+'trans_cour' => 'Freight forwarders/shipping brokers or consolidators.',
+'garan_fonct' => 'Foreclosure protection/warranty (including guides).',
+'ctr_disp' => 'Distribution centers/warehouses.',
+'acty_eta' => 'Gambling activities in physical establishments and online, including but not limited to:',
+'paris' => 'Bets.',
+'j_casi' => 'Gambling activities in physical establishments and online, including but not limited to:',
+'ccou' => 'Contests.',
+'spof' => 'Fantasy sports.',
+'jill' => 'Illegal gambling.',
+'jard' => 'Internet gambling.',
+'jlegal' => 'Legal gambling where the cardholder is not present during the wager, as well as direct purchases of bets/tokens via payment card.',
+'loto' => 'Lotteries.',
+'ad_ins' => 'Memberships/registrations to online gambling sites.',
+'phop' => 'Off-track betting.',
+'achligp' => 'Online purchase of bets/poker tokens or gaming credits via payment card.',
+'poker_p' => 'Poker (intra-state) from a legal and regulated casino.',
+'rf' => 'Raffles.',
+'jadrr' => 'Skill games.',
+'prev_sp' => 'Sports forecasts/odds creation.',
+'entr_pok' => 'Online poker "start-up" companies not affiliated or backed by an existing card and licensed gaming operator.',
+'phcse' => 'Racing bets.',
+'servjuri' => 'Gambling services in jurisdictions where it is illegal or (where applicable) offering gambling services without a valid license for the relevant jurisdiction.',
+'club_go' => 'Golf clubs/accessories (online only).',
+'bien_serv' => 'Goods or services that represent a violation of any applicable laws, statutes, or regulations (federal, state, local, or international, including laws of Côte d’Ivoire) or any merchant engaging in illegal activity.',
+'sub_gou' => 'Government subsidies.',
+'mat_pira' => 'Hacking and cracking materials, including manuals, guides, information, or equipment enabling illegal access to software, servers, websites, or other protected properties.',
+'pret_conso' => 'High-interest non-bank consumer loans, including payday loans, unsecured loans, and title loans.',
+'pro_serv_ris' => 'High-risk products and services (pharmaceuticals, gambling, casinos, etc.).',
+'cmt_livres' => 'How-to books, newsletters, subscriptions, or online access for any industry listed under prohibited activities.',
+'phum' => 'Human/animal body parts, organs, remains, cells, tissues, etc., either living, preserved, or derived from corpses.',
+'prod_serv_ill' => 'Illegal products and services, including materials, products, or information promoting illegal goods or enabling illegal acts.',
+'in_an' => 'Amyl Nitrite inhalants.',
+'all_serv' => 'Any service providing peripheral support to illegal activities (e.g., drugs).',
+'sel_bain' => 'Bath salts (containing mephedrone, methylone, or MDPV).',
+'enr_boo' => 'Bootleg recordings.',
+'arti_contr' => 'Counterfeit, imitation/replica, or fake items (e.g., designer goods, celebrity-endorsed items without required association, fake autographs, counterfeit stamps, and potentially unauthorized products).',
+'drg_ac' => 'Drugs and drug accessories.',
+'drg_annex' => 'Schedule 1 drugs under the Controlled Substances Act.',
+'mdse_emb' => 'Embargoed goods, prohibited countries.',
+'eph_ephe' => 'Embargoed goods, prohibited countries.',
+'crifin' => 'Financial crimes.',
+'ch_ep' => 'Psilocybin mushrooms and spices.',
+'pro_bs' => 'Psychoactive plant-based products.',
+'vte_medi' => 'Sale of prescription medications.',
+'bvol' => 'Stolen goods.',
+'sub_concu' => 'Substances designed to mimic illegal drugs and/or other psychoactive products.',
+'sub_ress' => 'Substances designed to resemble illegal substances.',
+'sub_com_pro' => 'Substances marketed as producing effects similar to illegal substances.',
+'mar_info' => 'Advertising information merchants.',
+'fin_inter' => 'Internal financing (e.g., "buy here, pay here").',
+'inves_dev' => 'Investment or "get rich quick" merchants, companies, programs, or opportunities (e.g., real estate with no money down, government grants).',
+'an_viv' => 'Live animals or hides/skins/teeth, nails, and other parts.',
+'pay_pre_eff' => 'Loan payments made on a Visa-branded credit card.',
+'club_lo' => 'Lottery clubs.',
+'con_vente' => 'Mail-order sales and international matchmaking services.',
+'acty_macke' => 'Marketing activities involving "pay only for shipping" and/or "free trial" periods.',
+'marijua' => 'Marijuana, marijuana products, marijuana services, and marijuana-related businesses (medical or otherwise, including hemp).',
+'salon_mass_li' => 'Unlicensed massage salons.',
+'dispo_medi' => 'Medical devices sold directly to consumers requiring a license to obtain.',
+'mads_eng' => 'Merchants engaging in Data Pass (i.e., merchants sell or upsell products or other merchants, then share cardholder data with third parties or receive data from third parties).',
+'mds_eng_pr' => 'Merchants engaged in deceptive marketing practices (e.g., hidden disclosures, false claims and endorsements, avoidance of refunds/cancellations, poorly disclosed negative options, pre-checked acceptance boxes for payment, or upselling without active cardholder consent).',
+'mds_gre' => 'Merchants engaged in aggregation and unlicensed factoring (defined as charging your own personal credit or debit card).',
+'offre_rabis' => 'Merchants offering "rebates or refunds" (especially where the rebate or refund equals or exceeds the purchase price/value of the product/service), prizes, free giveaways, sweepstakes, contest winnings, special incentives, or inducements to purchase a product and/or service.',
+'mds_acty_ven' => 'Merchants whose primary activity is selling coupons, gift cards, stored-value cards without a card (card-not-present sales represent 50% or more of merchant sales).',
+'mds_base_ran' => 'Merchants using ransom-based or extortion-like business models (e.g., photo removal).',
 
-    'fourrevend' => 'Supplier or seller of prepaid access / stored value, including
- including both open loop and closed loop exceeding 1,000,000
- FCFA (2000 USD)',
-    'qua_cast' => 'Quasi cash or stored value',
-    'chqvoy' => 'Traveller\'s checks',
-    'trans_cour' => 'Freight forwarders / shipping brokers or freight forwarders',
-    'garan_fonct' => 'Foreclosure protection/guarantees (including practical guides)',
-    'ctr_disp' => 'Distribution centers / houses',
+   'mds_util_sta' => 'Merchants using tactics to evade excessive chargeback programs of the card brand or fraud monitoring.',
+   'bl_ag' => 'Money laundering or financing of terrorist activities.',
 
-    'acty_eta' => 'Gaming activities in physical establishments and online, including, but
- without limitation:',
-    'paris' => 'Paris',
-    'j_casi' => 'Gaming activities in physical establishments and online, including, but
- without limitation:',
-    'ccou' => 'Competition',
-    'spof' => 'Fantasy Sports',
-    'jill' => 'Illegal gambling',
-    'jard' => 'Internet gambling',
-    'jlegal' => 'Legal game where the card holder is not present during the bet
- as well as for the direct purchase of bets / tokens via payment card',
-    'lotto' => 'Loteries',
-    'ad_ins' => 'Memberships / registration to online gambling sites',
-    'phop' => 'Paris off-piste',
-    'achligp' => 'Online purchase of bets / poker chips or game credits via payment card',
-    'poker_p' => 'Poker (intrastate) from a legal casino and
- regulated',
-    'rf' => 'Raffles',
-    'jadrr' => 'Skill games',
-    'prev_sp' => 'Sports forecasts / odds creation',
+   'opt_mega' => 'Negative option, renewal, or continuity subscription practices or any negative response marketing techniques by any merchant (i.e., the customer is automatically charged if the merchandise is not returned at the end of a free trial period).',
+   'mds_offen' => 'Offensive goods, crime that includes photos of crime scenes or objects, such as personal effects, associated with criminals.',
+   'pro_pay' => 'Payment processors with transactional processing.',
+   'pro_ame' => 'Self-improvement products, supplements, and/or nutraceuticals.',
+   'phama_inter_m' => 'Pharmacies (Internet/MOTO) – where medications are taken through an Internet or phone consultation, without an in-person visit with a doctor. Reimportation of pharmaceutical products from foreign countries.',
+   'site_ref_pph' => 'Pharmacies (Internet/MOTO) – where medications are taken through an Internet or phone consultation, without an in-person visit with a doctor. Reimportation of pharmaceutical products from foreign countries.',
+   'site_ref_ph' => 'Pharmacy reference sites (Internet/MOTO).',
+   'serv_deverou' => 'Phone unlocking services and unlocked cell phones.',
+   'web_pon' => 'Ponzi/Pyramid Schemes/Websites or Matrix sites using a matrix approach.',
+   'act_trom' => 'Deceptive, unfair, predatory, or prohibited products, services, or activities by one or more card brands.',
+   'race_ethy' => 'Products/services that defame or slander any individual or group based on race, ethnicity, national origin, religion, gender, or other factors.',
+   'prouser' => 'Products/services promoting intolerance, hate, violence, harassment, or abuse.',
+   'prods_enfrei' => 'Products infringing intellectual property rights of others, including counterfeit products or any product or service infringing the copyright, trademark, or trade secrets of any third party (any merchant).',
+   'proga' => 'Products or services with unreasonable claims or guarantees.',
+   'progra_dem' => 'Programs teaching how to apply for low-interest credit cards.',
+   'pseudo_phama' => 'Pseudo-pharmaceuticals (nutraceuticals and supplements), food products, or other ingestibles marketed with unfounded and/or illegal health or medical claims – including but not limited to:',
+   'rem_mir' => 'Miracle remedies.',
+   'pil_anti' => 'Anti-aging pills.',
+   'nutri_sex' => 'Nutrients/sexual stimulants.',
+   'pil_amai' => 'Weight-loss/slimming pills.',
+   'pl_ener' => 'Enhanced energy pills.',
+   'serv_phy' => 'Psychic services (e.g., astrology/tarot card/fortune telling/spells/witchcraft).',
+   'sub_psy' => 'Psychoactive substances.',
+   'dispo_mat' => 'Pyrotechnic devices and hazardous materials, including fireworks and related products; toxic, flammable, and radioactive materials and substances.',
+   'gr_id' => 'Radical ideology groups.',
+   'inves_im' => 'Real estate investment.',
+   'asso_reli' => 'Religious associations not registered as nonprofit organizations with the relevant government/regulatory authority.',
+   'mds_regl' => 'Regulated goods that include airbags, mercury-containing batteries, Freon or similar substances/refrigerants, chemical/industrial solvents, government uniforms, car titles, license plates, police badges, law enforcement equipment, lock-picking devices, pesticides, postal meters, recalled items, slot machines, surveillance equipment, goods regulated by government or other agency specifications.',
+   'ctr_pay' => 'Sales against payment resulting from another business entity providing goods or services to the cardholder, including businesses that might otherwise qualify as a payment service or payment facilitator (any merchant).',
+   'lead_vte' => 'Sales leads/lead generation.',
+   'termi_dis' => 'Script distribution terminals accepting credit cards (any merchant).',
+   'opt_mo_re' => 'Search engine optimization.',
+   'vte_re' => 'Sale or resale of "click farms" on social networks (e.g., sale of clicks/likes/reviews/recommendations) and other activities.',
+   'bank_shl' => 'Shell banks (defined as a bank that does not maintain a physical presence in any country).',
+   'logi_tel' => 'Software/downloadable software or other items such as ringtones/spyware/malware.',
+   'fract_transac' => 'Transaction splitting to bypass account limitations/structuring (defined as processing the same credit or debit card multiple times over a 24-hour period).',
+   'port_num' => 'Step wallets.',
+   'difi_str' => 'Streaming.',
+   'blanc_dent' => 'Teeth whitening (Internet/MOTO).',
+   'soci_tel' => 'Telemarketing companies engaged in the following operational methods:',
+   'entr_tel_mak' => 'Inbound telemarketing companies receiving calls resulting from postcards or similar mailings (as opposed to catalog or media advertising).',
+   'telmai' => 'Inbound telemarketing with upselling.',
+   'ofici' => 'Offering an incentive to purchase their product or service.',
+   'kin_sor' => 'Outbound telemarketing.',
+   'vt_pr' => 'Selling products/services as an agent for a third party.',
+   'vt_ciga' => 'Tobacco sales, including cigars, cigarettes, chewing tobacco, e-cigarettes, and "vape" supplies and accessories (Internet/MOTO).',
+   'dispo_circu' => 'Circulation devices, which include radar detectors/jammers, license plate covers, traffic light changers, and related products.',
+   'doiv_inclu' => 'Merchants related to travel must include:',
+   'comp_aer' => 'Airlines (including airlines "nested" under another entity and chartered airlines).',
+   'comp_cr' => 'Cruise lines.',
+   'prog_multi' => 'Timeshare and multi-property programs, including resales and associated marketing.',
+   'topera' => 'Tour operators.',
+   'ag_vo' => 'Travel agencies and clubs.',
+   'loc_vac' => 'Vacation rentals/accommodations.',
+   'trans_pasa' => 'Unlicensed passenger transport – taxis, buses, and coaches without licenses.',
+   'soci_multi' => 'Unqualified multi-level marketing companies.',
+   'org_bien' => 'Charities and nonprofit organizations not registered.',
+   'mds_vdre' => 'Merchants "for sale".',
+   'usenet' => 'Usenet.',
+   'momo_vir' => 'Virtual currency/cryptocurrency or credits that can be monetized, resold, or converted into physical or digital goods or services or otherwise leave the virtual world.',
+   'serv_procss' => 'Voice process/knowledge process services.',
+   'sogaratie' => 'Warranty and extended warranty companies.',
+   'arm_com' => 'Weapons including firearm ammunition, knives, brass knuckles, firearm parts, and other weaponry (in-person and online).',
+   'serv_tel_sms' => 'Web-based telephony/SMS/text/fax services or calling cards.',
+   'dvs_gro' => 'Wholesale currency, which includes discounted currencies or currency exchanges.',
+   'info_tel_tra' => 'Work-from-home information.',
+   'toute_acty' => 'Any other activity considered by us to be similar to those listed in the prohibited list.',
+   'mds_rest' => 'Restricted merchants (limited).',
+   'pmt_recon' => 'PAYMETRUST acknowledges that business opportunities may be presented by merchants and sub-merchants that present increased risks due to higher chargeback and refund rates caused by the nature of the product or service provided (e.g., items easily sold on the black market, items of little or no value that can be easily disputed, etc.). The risk posed by these business opportunities can be closely monitored and controlled, and thus mitigated, to present an acceptable level of processing risk.',
+   'lts_ca' => 'This list is not intended to be exhaustive. Other types of merchants or products may fall into the restricted category depending on the type of business as determined on a case-by-case basis.',
+   'mds_sou_mds' => 'Merchants and sub-merchants.',
+   'af_ser_pmt' => 'To use PAYMETRUST services, you must open a "Merchant" account provided by PAYMETRUST, and you must agree to the',
+   'cdtion' => 'Terms of Use of PAYMETRUST.',
+   'ett' => 'and the',
+   'politi_confodem' => 'Privacy Policy.',
+   'ts_fond' => 'All funds held in the merchant account are held by PAYMETRUST partner financial institutions, as stated in the',
+   'condition_uti_pmt' => 'PAYMETRUST Terms of Use. You authorize PAYMETRUST to collect and share your personal information, including your full name (date of birth, social security number, phone number, geographical address), email address, and financial information, with its partners and subcontractors, and you are responsible for the accuracy and completeness of this data.',
+   'vvcomp' => 'You understand that you will access and manage your merchant account via PAYMETRUST (website and application), and merchant account notifications will be sent by PAYMETRUST. PAYMETRUST will provide support services to assist with your merchant account activity through',
+   'uti' => 'You understand that you will access and manage your merchant account via PAYMETRUST (website and application), and merchant account notifications will be sent by PAYMETRUST. PAYMETRUST will provide support services to assist with your merchant account activity through',
+   'auto_pay' => 'The PAYMETRUST Privacy Policy is available here.',
+   'gene' => 'General Terms.',
+   'rev_cond' => 'We reserve the right to revise these terms when necessary. The changes will not be retroactive, and the latest version of the Terms will always be available on',
+   'regira' => 'and will govern our relationship with you. We will notify you of any significant changes via the email address associated with your account or through a service notification. By continuing to use our services after the changes take effect, you agree to be bound by the revised terms.',
+   'dleca' => 'If any of these terms is deemed invalid or unenforceable, it will be limited or removed to the minimum extent required, without affecting the validity and enforceability of the other provisions. PAYMETRUST’s failure to enforce any right or provision of these terms will not be considered a waiver of such right or provision.',
+   'droi_app' => 'Applicable Law.',
+   'cdt_inter' => 'These terms are governed and interpreted in accordance with the laws of the Republic of Côte d’Ivoire, including OHADA provisions. You agree to submit to the exclusive jurisdiction of the designated competent court.',
+   'cdt_gene' => 'These general conditions were last updated in December',
 
-    'entr_pok' => 'Start-up online poker companies not affiliated with or supported by
- existing card and a licensed gaming operator',
-    'phcse' => 'Paris during the races',
-    'servjuri' => 'Gaming services in jurisdictions where it is illegal or (if applicable)
- applicable) offering gaming services without a valid license to the jurisdiction
- concerned',
-    'club_go' => 'Golf clubs / accessories (online only)',
 
-    'bien_serv' => 'Goods or services which represent a violation of any laws, statutes or
- applicable regulations (federal, state, local and
- international standards, including the laws of (Ivory Coast), or of any merchant
- engaged in illegal activity',
-    'bien_serv' => 'Goods or services which represent a violation of any laws, statutes or
- applicable regulations (federal, state, local and
- international standards, including the laws of (Ivory Coast), or of any merchant
- engaged in illegal activity',
-    'sub_gou' => 'Government subsidies',
-
-    'mat_pira' => 'Hacking and cracking materials including manuals, how-to guides,
- information or equipment allowing illegal access to
- software, servers, websites or other protected property',
-
-    'pret_conso' => 'Non-bank consumer loans at interest rates
- high, including payday loans, unsecured loans and
- securities loans',
-    'pret_conso' => 'Non-bank consumer loans at interest rates
- high, including payday loans, unsecured loans and
- securities loans',
-    'pro_serv_ris' => 'High risk products and services (pharmaceutical products, betting,
- casinos…..)',
-    'cmt_livres' => 'How to create books, newsletters, subscriptions or online access
- for any industry on the banned list',
-    'phum' => 'Human/animal body parts, organs, remains, cells, tissues, etc. - alive,
- cultivated/preserved or from corpses',
-    'prod_serv_ill' => 'Illegal products and services that include materials, products or
- information promoting illegal goods or enabling acts
- illegal',
-    'in_an' => 'Inhalants Amyl Nitrite',
-    'all_serv' => 'Any service providing peripheral support to activities
- illegal (i.e. drugs)',
-    'sel_bain' => 'Bath salts (containing mephedrone, methylone or MDPV)',
-    'enr_boo' => 'Bootleg Recordings',
-    'arti_contr' => 'Counterfeit articles, imitations/replicas or counterfeits (of articles of
- creators, articles without the approval of a
- celebrity which would normally require such an association, of
- fake autographs, fake stamps and other potentially non-branded products
- authorized)',
-    'drg_ac' => 'Drugs and accessories',
-    'drg_annex' => 'Schedule 1 Drugs of the Controlled Substances Act',
-    'mdse_emb' => 'Embargoed goods, prohibited countries',
-    'eph_ephe' => 'Embargoed goods, prohibited countries',
-    'crifin' => 'Financial crimes',
-    'ch_ep' => 'Psilocybin mushrooms and spices',
-    'pro_bs' => 'Psychoactive herbal products',
-    'vte_medi' => 'Sale of prescription drugs',
-    'bvol' => 'Stolen goods',
-    'sub_concu' => 'Substances designed to mimic illegal drugs and/or other psychoactive products (e.g. K2, salvia divinorum, magic mushrooms, nitrite inhalers,
- bath salts, synthetic cannabis, kratom, smoking blends based on
- of plants and herbal incense) - Non-pharmaceutical synthetic drugs',
-    'sub_ress' => 'Substances designed to look or sound like illegal substances',
-    'sub_com_pro' => 'Substances marketed as producing effects similar to the effects of substances
- illegal',
-    'mar_info' => 'Advertising information merchants',
-    'fin_inter' => 'Internal financing (such as "buy here, pay here")',
-    'inves_dev' => 'Investment or "Get rich quick" Merchants, businesses, programs or
- opportunities (for example, real estate purchase without down payment, subsidies
- governmental)',
-    'an_viv' => 'Live animals or hides / skins / teeth, nails and other parts',
-    'pay_pre_eff' => 'Loan payments made on a Visa branded credit card',
-    'club_lo' => 'Lottery clubs',
-    'con_vente' => 'Mail order spouse and international matchmaking services',
-    'acty_macke' => 'Marketing activities involving pay-only periods
- shipping and/or free trial',
-    'marijua' => 'Marijuana, marijuana products, marijuana services and marijuana-related businesses
- marijuana (medical or otherwise, including hemp)',
-    'salon_mass_li' => 'Massage parlors, without license',
-    'dispo_medi' => 'Medical devices (sold directly to consumers who need
- license to obtain)',
-    'mads_eng' => 'Merchants engaged in Data Pass (i.e. merchants sell or
- sell products or other merchants, then share owner data
- card with the third party or receive cardholder data from third parties)',
-    'mds_eng_pr' => 'Merchants engaged in deceptive marketing practices (e.g. disclosures
- hidden, false claims and endorsements, avoidance of reimbursements /
- cancellations, poorly disclosed negative option, acceptance boxes
- pre-verified for payment or upselling without consent
- cardholder\'s assets)',
-    'mds_gre' => 'Merchants engaged in unlicensed aggregation and factoring
- (defined as charging your own credit or debit card
- personal)',
-    'offre_rabis' => 'Merchants offering “rebates or refunds” (especially those where
- the discount or refund is equal to or greater than the price or value
- purchase of the product/service), prizes, free gifts, sweepstakes,
- contest winnings, special incentives or an incentive to purchase a
- product and/or service (any type of merchant)',
-    'mds_acty_ven' => 'Merchants whose main activity is the sale of coupons,
- gift certificates, gift cards and stored value cards without a card
- (cardless sales represent 50% or more of the merchant\'s sales)',
-    'mds_base_ran' => 'Merchants who have a ransom or extortion type base for their model
- commercial (for example, deletion of photos)',
-    'mds_util_sta' => 'Merchants who use tactics to escape excessive rejection programs
- card brand or fraud monitoring',
-    'mds_util_sta' => 'Merchants who use tactics to escape excessive rejection programs
- card brand or fraud monitoring',
-    'bl_ag' => 'Money laundering or financing of terrorist activities',
-
-    'opt_mega' => 'Negative option, renewal or practice of subscribing to the
- continuity or any negative response marketing technique by
- any type of merchant (i.e. the customer is automatically billed
- if the goods are not returned at the end of a period
- free trial)',
-    'mds_offen' => 'Offensive merchandise, crime that includes crime scene photos or items,
- such as personal effects, associated with criminals',
-    'pro_pay' => 'Payment processors with transaction processing',
-
-    'pro_ame' => 'Personal improvement products, supplements and/or nutraceuticals',
-
-    'phama_inter_m' => 'Pharmacies (Internet / MOTO) - where medication is taken with
- an Internet or telephone consultation, without a physical visit with a
- doctor. Reimportation of pharmaceutical products from foreign countries',
-    'site_ref_pph' => 'Pharmacies (Internet / MOTO) - where medication is taken with
- an Internet or telephone consultation, without a physical visit with a
- doctor. Reimportation of pharmaceutical products from foreign countries',
-    'site_ref_ph' => 'Pharmacy reference sites (Internet / MOTO)',
-    'serv_deverou' => 'Phone unlocking services and phones
- unlocked cell phones',
-    'web_pon' => 'Ponzi/Pyramid Schemes/Matrix sites or websites using a matrix approach',
-    'act_trom' => 'Deceptive, unfair, predatory or prohibited products, services or activities
- by one or more card brands',
-    'race_ethy' => 'Products/services that defame or slander any person or group of people based
- race, ethnicity, national origin, religion, gender or
- other factors',
-    'prouser' => 'Products / services that encourage intolerance, hatred, violence,
- harassment or abuse',
-    'prods_enfrei' => 'Products that infringe the intellectual property rights of others, including
- including counterfeit products or any product or service that infringes copyright,
- the trademark or trade secrets of any third party (any merchant)',
-    'proga' => 'Products or services with unreasonable claims or guarantees',
-    'progra_dem' => 'Programs on how to apply for low cost credit cards
- interest',
-    'progra_dem' => 'Programs on how to apply for low cost credit cards
- interest',
-
-    'pseudo_phama' => 'Pseudo-pharmaceuticals (nutraceuticals and supplements), food products or others
- digestibles marketed via health or medical claims
- unfounded and/or illegal - including but not limited to:',
-
-    'rem_mir' => 'Miracle remedies',
-    'pil_anti' => 'Anti-aging pills',
-    'nutri_sex' => 'Nutrients / sexual stimulants',
-    'pil_amai' => 'Slimming pills/slimming pills',
-
-    'serv_phy' => 'Psychic Services (i.e. Astrology/tarot card/fortune teller/
- spells/witchcraft)',
-    'sub_psy' => 'Psychoactive substances',
-
-    'dispo_mat' => 'Pyrotechnic devices and hazardous materials, including fireworks and
- related products; toxic, flammable and radioactive materials and substances',
-    'gr_id' => 'Radical ideological groups',
-    'inves_im' => 'Real estate investment',
-    'asso_reli' => 'Religious associations not registered as non-profit organizations
- with the applicable government/regulatory body',
-    'mds_regl' => 'Regulated goods which include air bags; batteries containing
- mercury; Freon or similar substances/refrigerants; chemical solvents
- / industrial; government uniforms; car titles; license plates;
- police badges and law enforcement equipment; lock picking devices
- locks; pesticides; postage meters; recalled items; slot machines;
- monitoring equipment; goods regulated by
- specifications of the government or other agency',
-    'ctr_pay' => 'Sales for payment resulting from another business entity supplying
- goods or services to the cardholder, including businesses that might
- otherwise qualify as a payment service or payment facilitator (any
- merchant)',
-    'lead_vte' => 'Sales leads / lead generation',
-    'termi_dis' => 'Script distribution terminals accepting credit cards (any merchant)',
-    'opt_mo_re' => 'Search engine optimization',
-    'vte_re' => 'Sale or resale of “click farms” on social networks (for example,
- the sale of clicks / likes / opinions / recommendations) and other activities',
-    'bank_shl' => 'Shell banks (defined as a bank that does not maintain a physical presence
- in no country)',
-    'logi_tel' => 'Software / downloadable software or other items such as
- ringtones/spyware/malware',
-
-    'fract_transac' => 'Splitting transactions to bypass limitations/account structuring
- (defined as processing the same credit or debit card
- several times over a 24 hour period)',
-    'port_num' => 'Digital wallets in stages',
-
-    'difi_str' => 'Diffusion (streaming)',
-    'blanc_dent' => 'Teeth whitening (Internet / MOTO)',
-    'soci_tel' => 'Telemarketing companies involved in the methods
- following operations:',
-    'entr_tel_mak' => 'Inbound telemarketing companies that receive calls to
- suite of postcards or similar mailings (as opposed to
- advertising by catalog or in the media)',
-    'telmai' => 'Inbound telemarketing with upselling',
-
-    'ofici' => 'Offer an incentive to purchase their product or service',
-    'kin_sor' => 'Outgoing telemarketing',
-    'vt_pr' => 'Sell products/services as an agent for a third party',
-    'vt_ciga' => 'Sales of tobacco, including cigars, cigarettes, chewing tobacco, cigarettes
- electronics and “Vape” supplies and accessories (Internet / MOTO)',
-    'dispo_circu' => 'Traffic devices, which include radar detectors/jammers,
- license plate covers, traffic light changers and
- related products',
-    'doiv_inclu' => 'Travel-related merchants must include:',
-    'comp_aer' => 'Airlines (including "nested" airlines
- » under another entity and chartered airlines)',
-    'comp_cr' => 'Cruise companies',
-    'prog_multi' => 'Timeshare and timeshare programs, including
- resales and associated marketing',
-    'topera' => 'Tour operators',
-    'ag_vo' => 'Travel agencies and clubs',
-    'loc_vac' => 'Holiday rentals / accommodation',
-    'trans_pasa' => 'Unlicensed passenger transport - unlicensed taxis, buses and coaches',
-    'soci_multi' => 'Unqualified multi-level marketing companies',
-    'org_bien' => 'Unregistered charities and non-profit organizations',
-    'mds_vdre' => 'Merchants “for sale”',
-    'usenet' => 'Use Net',
-    'momo_vir' => 'Virtual currency/cryptocurrency or credits that can be
- monetized, resold or converted into physical goods or services or
- digital or exit the virtual world in another way',
-    'serv_procss' => 'Voice Process / Knowledge Process Services',
-    'sogaratie' => 'Guarantee companies and extended warranty companies',
-    'arm_com' => 'Weapons including gun ammo, knives, punches
- American weapons, parts of firearms and other armaments (in
- face to face and online)',
-    'serv_tel_sms' => 'Telephone/SMS/Text/Fax services based on
- Web or calling cards',
-    'dvs_gro' => 'Wholesale currency, which includes discounted currencies or exchanges of
- currencies',
-    'info_tel_tra' => 'Information about working from home',
-    'toute_acty' => 'Any other activity considered by us to be similar to those
- appearing on the prohibited list',
-    'mds_rest' => 'Restricted merchants (limited)',
-
-    'pmt_recon' => 'PAYMETRUST recognizes that business opportunities may be
- presented by Merchants and sub-merchant types that present
- increased risks due to higher rate of chargebacks and refunds
- due to the nature of the product or service provided (i.e. items that are
- easily sold on the black market, items that have little or no value that can
- be easily contested, etc.). The risk presented by these
- business opportunities can be closely monitored and
- controlled, and therefore mitigated, to present an acceptable level of
- treatment risk.',
-    'lts_ca' => 'This list is not intended to be exhaustive. Other types of merchants or
- Products may fall into the restricted category due to the type of business such as
- determined on a case-by-case basis.',
-    'mds_sou_mds' => 'Merchants and sub-merchants',
-    'af_ser_pmt' => 'In order to use PAYMETRUST services, you must open a “Merchant” account
- provided by PAYMETRUST, and you must accept the',
-    'cdtion' => 'Terms of use
- PAYMETRUST',
-    'ett' => 'and the',
-    'politi_confodem' => 'Privacy policy',
-    'ts_fond' => 'All funds held in the merchant account are held by the institutions
- financial partners of PAYMETRUST, as indicated in the ',
-    'condition_uti_pmt' => 'Conditions
- of use of PAYMETRUST. You authorize PAYMETRUST to collect and share with its
- partners and subcontractors, your personal information including your full name (date of
- birth, social security number, telephone number,
- geographic address), email address and financial information, and you are
- responsible for the accuracy and completeness of this data.',
-    'vvcomp' => 'You understand that you will access and manage your merchant account through PAYMETRUST (website
- and Application) and merchant account notifications will be sent by PAYMETRUST. PAYMETRUST
- will provide a support service to assist the activity of your merchant account via',
-
-    'uti' => 'You understand that you will access and manage your merchant account through PAYMETRUST (website
- and Application) and merchant account notifications will be sent by PAYMETRUST. PAYMETRUST
- will provide a support service to assist the activity of your merchant account via',
-
-    'auto_pay' => 'PAYMETRUST\'s privacy policy is available here',
-    'gene' => 'General',
-    'rev_cond' => 'We may revise these Terms as the need arises. Changes will not be
- not retroactive and the most recent version of the Conditions will always be available on ',
-    'regira' => 'and will govern our relationship with
- YOU. We will notify you of any material changes via an associated email
- to your account or a service notification. By continuing to use our services
- after the changes come into effect, you agree to be
- bound by the revised conditions.',
-    'dleca' => 'In the event that any of these conditions are found to be invalid or unenforceable, this
- provision will be limited or eliminated to the minimum extent necessary and the
- remaining provisions will remain in full force and effect. The non-application of a right or
- of a provision of these conditions by PAYMETRUST, will not be
- deemed a waiver of such right or provision.',
-    'droi_app' => 'Applicable law',
-    'cdt_inter' => 'These conditions will be interpreted and governed in accordance with the laws of
- the State of Côte d’Ivoire, including the OHADA texts and you
- submit to the exclusive jurisdiction of the court whose exclusive jurisdiction is
- assigned',
-    'cdt_gene' => 'These terms and conditions have been updated for the latest
- times in January 2023.',
-    'condi_gene_uti' => 'GENERAL CONDITIONS OF USE',
     'poker_pa' => 'Poker (intrastate) from a legal and regulated casino',
 
     'poker_pa' => 'Poker (intra-state) from a legal and regulated casino',
+
     'poli_ok' => 'COOKIE POLICY',
-    'pmt_ns_tr' => 'PAYMETRUST ("we" or "our" or "us") uses cookies, web beacons, tracking pixels, and other tracking technologies when you visit our website, including any multimedia form, channel, mobile website, or mobile application linked or connected to it (collectively, the',
-    'pour_aide' => 'to help personalize the Site and improve your experience.',
-    'reserv_droi' => 'We reserve the right to make changes to this cookie policy at any time and for any reason.',
-    'ns_info_ts' => 'We will notify you of any changes by updating the date of',
-    'dern_jr' => 'last update',
-    'ct_pol' => 'of this policy.',
-    'ts_chan' => 'Any changes or modifications will take effect immediately upon the posting of the updated policy on the site, and you have the right to waive the right to receive specific notice of each change or modification.',
-    'ns_encourag' => 'We encourage you to periodically review this cookie policy to stay informed of any updates.',
-    'util_conti' => 'Continued use of the site after the date of publication of this policy and even after revision constitutes your communication, validation, and acceptance of changes to this policy.',
-    'def_cok' => 'DEFINITION OF A COOKIE',
-    'cook_chaine' => 'A "cookie" is a string of information that assigns you a unique identifier that we store on your computer. Your browser then provides this unique identifier each time you submit a request on the Site. We use cookies on the Site to, among other things, track the services you have used, record login information, store your user preferences, keep you logged in to the Site, facilitate purchase procedures, and track the pages you visit. Cookies help us understand how the Site is used and improve your user experience.',
-    'tp_ck' => 'TYPES OF COOKIES',
-    'tp_suv' => 'The following types of cookies may be used when you visit our website.',
-    'cki_pub' => 'Advertising Cookies',
-    'cook_pub_pl' => 'Advertising cookies are placed on your browsers by advertisers and advertising servers to display ads that are most likely to interest you. These cookies allow advertisers and advertising servers to collect information about your visits to the site and other websites, switch the ads sent to a specific computer, and track how often an ad has been viewed and by whom. These cookies are tied to a computer and do not collect any personal information about you.',
-    'anlise' => 'Analytics Cookies',
-    'cki_suv' => 'Analytics cookies monitor how users reached the site, and how they interact and move around once on the site. These cookies allow us to know which features of the site work best and which features of the site may need improvement.',
-    'ns-cokci' => 'Our Cookies',
-    'cki_inter' => 'our cookies are "internal cookies" that may be permanent or temporary. These are necessary cookies without which the Site will not function properly or cannot provide certain features. Some of them may be manually disabled in your browser, but may affect the functionality of the site.',
-    'cki_persona' => 'Personalization Cookies',
-    'cki_reco_vi' => 'Personalization cookies are used to recognize regular visitors to the site. We use these cookies to record your browsing history, the pages you have visited, as well as your settings and preferences each time you visit the Site.',
-    'cki_sery' => 'Security Cookies',
-    'cki_iden' => 'Security cookies help to identify and prevent security risks. We use these cookies to authenticate users and protect user data from unauthorized parties.',
-    'cki_de' => 'Cookies for',
-    'gest_c' => 'site management',
-    'cki_ges_st' => 'site management cookies are used to maintain your identity or session on the site so that you are not unexpectedly logged out and that all information you enter is retained from page to page. These cookies cannot be individually disabled, but you can disable all cookies in your browser.',
-    'kico' => 'Cookies',
-    'trs' => 'third-party',
-    'cki_ui' => 'third-party cookies may be placed on your computer when you visit the Site by companies that operate some of the services we provide. These cookies allow third parties to collect and track certain information about you. These cookies can be manually disabled in your browser.',
-    'uti_coki' => 'USE OF COOKIES',
-    'expl_cki' => 'A cookie does not contain or collect any isolated information. However, when read by a server using an Internet browser, it can provide certain information aimed at offering a more user-friendly service by recording, among other things, user preferences, detecting errors, and/or collecting data for statistical purposes.',
-    'cki_ofr' => 'Cookies thus provide the ability to identify you and remember different information for the purpose of gaining efficiency when consulting pages, assessing your navigation on the Site (including mobile) with greater precision, ensuring its proper functioning, or making it more effective, for example by remembering your language preferences.',
-    'crtlcki' => 'CONTROL OF COOKIES',
-    'nav_co' => 'Most browsers are set to accept cookies by default.',
-    'cep_ckiv' => 'However, you can delete or refuse cookies in your browser settings.',
-    'vei_svt' => 'Please note that such action may affect the availability and functionality of the site.',
-    'otr_sv' => 'OTHER TRACKING TECHNOLOGIES',
-    'pls_ens' => 'In addition to cookies, we may use web beacons, invisible pixels, and other tracking technologies on the Site to help personalize the Site and improve your experience.',
-    'cki_bali' => 'A "web beacon" or "pixel beacon" is a small object or image embedded in a web page or email. They are used to track the number of users who have visited specific pages and viewed emails, and to acquire other statistical data. They only collect a limited set of data, such as a cookie number, the time and date of the page or email display, and a description of the page or email on which they reside. Web beacons and invisible pixels cannot be refused. However, you can limit their use by controlling the cookies that interact with them.',
-    'pol_confi' => 'PRIVACY POLICY',
-    'plus_info_f' => 'For more information on how we use the information collected by cookies and other tracking technologies, please refer to our',
-    'con_po' => 'Privacy Policy.',
-    'ct_pol' => 'This cookie policy is an integral part of our privacy policy.',
-    'po_util' => 'By using the site, you agree to be bound by this policy and by our privacy policy HERE',
-    'cki_cal' => 'CONTACT US',
-    'cki_ttes_acss' => 'All access requests, questions, comments, complaints, and other inquiries regarding the cookie policy should be sent to',
-    'cki_pouvo' => 'We may request additional details regarding your complaints and keep records of your requests and their resolution.',
-    'cki_ms_jr' => 'This cookie policy was last updated in January 2023.',
+    'poli_ck' => 'Cookie Policy',
+'pmt_ns_tr1' => 'PAYMETRUST ("we" or "our") uses cookies, web beacons, tracking pixels, and other tracking technologies when you visit our website, 
+                 including any other media form, media channel, mobile website, or mobile application linked or connected thereto (collectively, the "Site"). 
+                 These tools help us to customize the Site and improve your user experience.',
+
+'pmt_ns_tr2' => 'We reserve the right to make changes to this cookie policy at any time and for any reason. We will inform you of any changes by updating the "Last Updated" date. 
+                 This cookie policy is an integral part of our privacy policy. Any changes or modifications will take effect immediately upon posting the updated policy on the site. 
+                 By continuing to use the site after an update, you accept these changes.',
+
+'pmt_ns_tr3' => 'We encourage you to regularly review this cookie policy to stay informed about updates.',
+
+'pour_aide' => 'to help customize the Site and improve your experience.',
+'reserv_droi' => 'We reserve the right to make changes to this cookie policy at any time and for any reason.',
+'ns_info_ts' => 'We will inform you of any changes by updating the',
+'dern_jr' => 'last updated date',
+'ct_pol' => 'of this policy.',
+'ts_chan' => 'Any changes or modifications will take effect immediately upon posting this updated policy on the site, and you waive the right to receive specific notice of each change or modification.',
+'ns_encourag' => 'We encourage you to periodically review this cookie policy to stay informed about updates.',
+'util_conti' => 'Continued use of the site after the publication date of this policy, even after revision, constitutes communication, validation, and acceptance of these changes on your part.',
+'def_cok' => 'Definition of a Cookie',
+'cook_chaine' => 'A "cookie" is a string of information that assigns you a unique identifier which we store on your computer. 
+                   Your browser then provides this identifier each time you access the Site. 
+                   We use cookies to track the services you have used, record your preferences, keep you logged into the Site, facilitate your transactions, and track the pages you visit.',
+'tp_ck' => 'Types of Cookies',
+'tp_suv' => 'The following types of cookies may be used when you visit our website:',
+'cki_pub' => 'Advertising Cookies',
+'cook_pub_pl' => 'Placed by advertisers to display relevant advertisements. These cookies collect information about your visits to the Site and other websites.',
+'anlise' => 'Analytics Cookies',
+'cki_suv' => 'Used to monitor how users access the Site and interact with it. They allow us to improve our services.',
+'ns-cokci' => 'Our Cookies',
+'cki_inter' => 'These are internal cookies, necessary for the proper functioning of the Site. Disabling them may affect some features.',
+'cki_persona' => 'Personalization Cookies',
+'cki_reco_vi' => 'They recognize regular visitors and save their preferences.',
+'cki_sery' => 'Security Cookies',
+'cki_iden' => 'Used to authenticate users and protect their data.',
+'gest_c' => 'Site Management Cookies',
+'cki_ges_st' => 'Keep your session active and your entered data across pages.',
+'kico' => 'Third-Party Cookies',
+'cki_ui' => 'Placed by third-party services to collect certain information. They can be disabled in your browser.',
+'uti_coki' => 'Use of Cookies',
+'cki_ofr' => 'Cookies offer the ability to identify you and enhance your navigation on the Site. Specifically, they allow:',
+'cki_enre' => 'To save your user preferences',
+'cki_eva' => 'To evaluate your navigation on the Site',
+'cki_assur' => 'To ensure the proper functioning of the Site',
+'crtlcki' => 'Control of Cookies',
+'nav_co' => 'Most browsers accept cookies by default. You can delete or refuse them in your browser settings. However, this action may affect the functionality of the Site.',
+'otr_sv' => 'Other Tracking Technologies',
+'pls_ens' => 'In addition to cookies, we use web beacons and invisible pixels to collect statistical data about the use of the Site. Although these technologies cannot be refused directly, their impact can be limited by managing the cookies interacting with them.',
+'cki_bali' => 'A "web beacon" or "pixel tag" is a small object or image embedded in a web page or email. 
+               They are used to track the number of users who have visited particular pages, viewed emails, and acquire other statistical data. 
+               They only collect a limited set of data, such as a cookie number, the time and date of viewing the page or email, and a description of the page or email they reside on. 
+               Web beacons and invisible pixels cannot be refused. However, you can limit their use by controlling the cookies interacting with them.',
+'pol_confi' => 'Privacy Policy',
+'plus_info_f' => 'For more information on how we use the information collected through cookies and other tracking technologies, please refer to our',
+'con_po' => 'Privacy Policy.',
+'ct_pol' => 'This cookie policy is an integral part of our privacy policy.',
+'po_util' => 'By using the site, you agree to be bound by this policy and our Privacy Policy HERE.',
+'cki_cal' => 'Contact Us',
+'cki_ttes_acss' => 'For any questions or requests regarding this policy, contact us at the following address:',
+'cki_pouvo' => 'We may ask you for additional details regarding your complaints and keep records of your requests and their resolution.',
+'cki_ms_jr' => 'This cookie policy was last updated in December 2024.',
+
+
 
     'leg' => 'LEGAL NOTICES',
-    'leg_dir' => 'PUBLICATION DIRECTOR',
-    'leg_dir_pub' => 'The publication director is Moussa HAÏDRA, President of PAYMETRUST SAS.',
-    'leg_edi' => 'EDITOR',
-    'leg_ce' => 'This site is published by the company PAYMETRUST SAS, registered in the Abidjan Trade and Mobilier Credit Registry under number CI-ABJ-03-2022-B16-00086',
-    'leg_comp' => 'Taxpayer Merchant Account No. 2242638H and whose head office is located in Ivory Coast, Abidjan',
-    'leg_heb' => 'ACCOMMODATION',
-    'leg_heb_gle' => 'This site is hosted by the company Google (8 rue de Londres 75009 Paris) via its Google Cloud Platform solution.',
-    'leg_confi' => 'Privacy policy',
-    'leg_men' => 'These legal notices were last updated in January 2023..',
+    'mleg' => 'LEGAL INFORMATION',
+    'leg_dir' => 'Publication Director',
+    'leg_dir_pub' => 'The Director of Publication for this website is Moussa HAÏDRA, Chairman of PAYMETRUST SAS',
+    'leg_edi' => 'Publisher',
+    'leg_ce' => 'This site is published by the company',
+    'leg_pmtsas'=> 'PAYMETRUST SAS',
+    'leg_inscrit' => 'registered with the Commercial Register and Furniture Credit of Abidjan under number.',
+    'leg_avec'=> 'with the',
+    'leg_num'=>'CI-ABJ-03-2022-B16-00086',
+    'leg_num_comp'=> 'taxpayer account N°2242638H',
+    'leg_siege' => 'The company\'s registered office is located in Ivory Coast, in Abidjan, Cocody Angré 8ème tranche',
+    'leg_toute_quest'=> 'For any questions or information, please contact us at the following email address',
+    'leg_vst'=> 'or visit our website',
+    'leg_heb' => 'Hosting',
+    'leg_heb_gle' => 'The site is hosted by the company',
+    'leg_gle' => 'Google',
+    'leg_sti' => 'located at',
+    'leg_rue' => '8 rue de Londres, 75009 Paris',
+    'leg_via'=> 'via its solution',
+    'leg_cld'=> 'Google Cloud Platform',
+    'leg_confi' => 'Privacy Policy',
+    'leg_men' => 'This legal notice was last updated in December 2024',
+
     'plc' => 'PRIVACY POLICY',
-    'plc_pre' => 'INTRODUCTION',
-    'plc_remer' => 'Thank you for using our website and services. We are PAYMETRUST, a Simplified Joint Stock Company under Ivorian law with a capital of one million (1,000,000) CFA Francs, registered in the Commercial and Movable Credit Register of Abidjan under the number CI-ABJ-03-2022-B16-00086',
-    'plc_compt' => 'Merchant taxpayer account No. 2242638H, and whose registered office is located in Côte d\'Ivoire, Abidjan,',
-    'plc_info' => 'The confidentiality of our users\' information is paramount to us, and we are committed to protecting your personal information.',
-    'plc_expli' => 'Therefore, this privacy policy explains how your personal information is collected, why we collect it, and what we do with it.',
-    'plc_pres' => 'This Privacy Policy applies to your Personal Data when you visit our Site. It does not apply to sites and services that we do not own or control, including sites and services.',
-    'plc_tq' => 'As a company offering financial services, we comply with the regulations in force and the requirements related to personal data protection.',
-    'plc_pp' => 'This Privacy Policy aims to provide you with information about our privacy practices and to present the options available to you when you use or access our website, our payment platforms',
-    'plc_pla' => 'Platforms',
-    'plc_api' => 'APIs,',
-    'plc_apli' => 'software applications',
-    'plc_noti' => 'email notifications, and tools.',
-    'plc_poli_con' => 'This privacy policy aims to provide all individuals and organizations whose personal data we hold with a description of the types of personal information we collect, the purposes for which we collect this personal information, the other entities or structures with which we may share it, and the measures we take to ensure data security',
-    'plc_rai' => 'The reason for this privacy policy is to explain how we collect, use, disclose, and otherwise process your personal information.',
-    'plc_cet' => 'This privacy policy applies to all websites, software applications',
-    'plc_etp' => 'and/or payment platforms',
+'plc_titre' => 'PAYMETRUST Privacy Policy',
+'plc_pre' => 'INTRODUCTION',
+'plc_remer' => 'Thank you for using our website and services. We are PAYMETRUST, 
+                a Simplified Joint Stock Company under Ivorian law, with a capital of one million (1,000,000) CFA Francs, 
+                registered in the Abidjan Trade and Credit Register under number CI-ABJ-03-2022-B16-00086. 
+                Our taxpayer account number is N°2242638H, and our headquarters are located in Côte d’Ivoire, Abidjan, Cocody Angré 8th tranche. 
+                You can reach us at the email address ',
+'plc_rem_ou' => 'or visit our website',
+'plc_c' => 'ADDITIONAL INFORMATION',
+'plc_vs' => 'This privacy policy explains how your personal information is collected, why we collect it, and what we do with it.',
+'plc_pricipe' => 'Guiding Principles',
+'plc_mar' => 'The principle of responsibility',
+'plc_des' => 'As a company offering financial services, we comply with applicable regulations and requirements related to personal data protection.',
+'plc_cki' => 'This privacy policy informs you about:',
+'plc_princi1' => 'Our privacy practices.',
+'plc_princi2' => 'Your options regarding the use of our website, payment platforms ("Platforms"), applications ("Applications"), email notifications, and tools.',
+'plc_dcri' => 'We describe below:',
+'plc_dcri1' => 'The types of personal information we collect.',
+'plc_dcri2' => 'The purposes of collecting this information.',
+'plc_dcri3' => 'The security measures taken to protect your data.',
+'plc_def' => 'Definitions',
+'plc_def1g' => 'Merchant Account:',
+'plc_def1' => 'Account opened on the PAYMETRUST platform.',
+'plc_def2g' => 'Cookies:',
+'plc_def2' => 'Small data file transferred to your computer or mobile device, allowing login information, site behaviors, etc., to be remembered.',
+'plc_def3g' => 'PAYMETRUST:',
+'plc_def3' => 'Refers to PAYMETRUST and its subsidiaries or affiliates.',
+'plc_def4g' => 'Personal Information:',
+'plc_def4' => 'Any information that can identify a person (e.g., email address, financial information, ID card).',
+'plc_def5g' => 'User:',
+'plc_def5' => 'Individual using PAYMETRUST services.',
+'plc_prinapl' => 'Applied Principles',
+'plc_prinaplg1' => 'Responsibility:',
+'plc_prinapl1' => 'You are responsible for your personal information and your choices.',
+'plc_prinaplg2' => 'Data Security:',
+'plc_prinapl2' => 'We take all necessary measures to protect your personal data.',
+'plc_prinaplg3' => 'Transparency:',
+'plc_prinapl3' => 'We explain how we collect, use, and protect your data.',
+'plc_prinaplg4' => 'Compliance with Local Laws:',
+'plc_prinapl4' => 'Our practices vary by country to comply with local regulations.',
+'plc_prinaplg5' => 'Consent:',
+'plc_prinapl5' => 'We collect your data with your consent.',
+'plc_prinaplg6' => 'Purpose and Relevance:',
+'plc_prinapl6' => 'We only collect data necessary to provide our services.',
+'plc_prinaplg7' => 'Accuracy and Confidentiality:',
+'plc_prinapl7' => 'We ensure the accuracy and confidentiality of your data.',
+'plc_infocol' => 'Information Collected',
+'plc_infocolp' => 'We may collect:',
+'plc_infocolg1' => 'Identity Data:',
+'plc_infocol1' => 'Name, identity number, date of birth.',
+'plc_infocolg2' => 'Contact Data:',
+'plc_infocol2' => 'Address, email, phone number.',
+'plc_infocolg3' => 'Identification Documents:',
+'plc_infocol3' => 'Passport, identity card.',
+'plc_infocolg4' => 'Technical Data:',
+'plc_infocol4' => 'IP address, unique device identifier.',
+'plc_infocolg5' => 'Financial Data:',
+'plc_infocol5' => 'Account number, transactions.',
+'plc_infocolg6' => 'Marketing Data:',
+'plc_infocol6' => 'Subscription history or communication preferences.',
+'plc_utinfo' => 'Use of Information',
+'plc_utinfop' => 'We use your data to:',
+'plc_utinfo1' => 'Create and manage your account.',
+'plc_utinfo2' => 'Verify your identity.',
+'plc_utinfo3' => 'Process your transactions.',
+'plc_utinfo4' => 'Respond to your inquiries.',
+'plc_utinfo5' => 'Provide tailored products and services.',
+'plc_utinfo6' => 'Comply with laws, especially those against money laundering.',
+'plc_mjrdesc' => 'This policy may be updated to reflect legal changes or changes in our practices. We will notify you of significant changes through our usual communication channels.',
+'plc_info_co_p' => 'Security and Retention',
+'plc_info_co_pg1' => 'Security:',
+'plc_info_co_p1' => 'We use administrative, technical, and physical controls to protect your data (secure servers, firewalls, encryption, etc.).',
+'plc_info_co_pg2' => 'Retention:',
+'plc_info_co_p2' => 'We only retain your data for as long as necessary to meet our obligations or protect our business interests.',
+'plc_patainfo' => 'Information Sharing',
+'plc_patainfop' => 'Your data may be shared with:',
+'plc_patainfo1' => 'Our affiliates.',
+'plc_patainfo2' => 'Our service providers.',
+'plc_patainfo3' => 'Regulatory authorities, if legally required.',
+'plc_patainfo4' => 'Third parties, with your explicit consent.',
+'plc_conta' => 'Contact',
+'plc_contades' => 'For any questions or concerns, please contact us:',
+'plc_mjr' => 'Update',
+'plc_ctpol' => 'Version: December 2024',
 
-    'plc_propo' => 'offered by PAYMETRUST collectively referred to as',
-    'plc_serv' => 'services',
-    'plc_ntr_of' => '"PAYMETRUST", "we", "our" or "us" in this privacy statement refers to the PAYMETRUST entity that is responsible for processing your personal information.',
-    'plc_avo' => 'We have defined certain terms used in our Privacy Policy. Terms starting with a capital letter are defined in the section',
-    'plc_def' => 'Definition',
-    'plc_cn' => 'Contact us if you have any questions about our privacy practices that are not addressed in this Privacy Policy',
-    'plc_c' => 'CONTACT',
-    'plc_vs' => 'You can contact us for any general questions, concerns about the use of our services, or if you have a comment about this Privacy Policy and the additional notices or how we handle your Personal Data via the address',
-    'plc_mar' => 'Merchant Account',
-    'plc_des' => 'means an Account opened on the PAYMETRUST platform.',
-    'plc_cki' => ': a small data file that is transferred to your computer or mobile device. It allows us to remember your Merchant Account login information, IP addresses, number of website visits, browser type and version, device details, date and time of visits, country and city of connection, and any other behaviors performed on the site.',
-    'plc_despm' => ': refers to PAYMETRUST and its subsidiaries or affiliates.',
-    'plc_iper' => 'Personal Information',
-    'plc_desi' => ': refers to any information that can be used to identify a living person, including email address, company name, password, payment card, financial information such as account number,',
-    'plc_cpte' => 'account',
-    'plc_betc' => 'banking information, etc., government-issued ID card, taxpayer identification',
-    'plc_pe' => 'it may also include anonymous information linked to you, such as your Internet Protocol (IP), login information, address, location, device, or transaction data.',
-    'plc_st' => 'Sites',
-    'plc_desig' => 'refers to any platform, including but not limited to, mobile applications, websites, and social media platforms.',
-    'plc_us' => 'User',
-    'plc_des_per' => 'refers to an individual who uses the Services or accesses the Sites and has agreed to use PAYMETRUST\'s end services.',
-    'plc_cat' => 'Special categories of personal information include details about your race or ethnicity, religious or philosophical beliefs, sex life, sexual orientation, political opinions, union membership, health information, and genetic and biometric data.',
-    'plc_nser' => 'OUR PRINCIPLES',
-    'plc_p_su' => 'The following principles apply in the handling of your personal data',
-    'plc_pres' => 'The principle of responsibility',
-    'plc_souh' => ': PAYMETRUST wants you to be responsible for your personal information and to make your own voluntary choices regarding the introduction of your personal data on our website or platforms;',
-    'plc_secu' => 'The principle of conservation and securing',
-    'plc_infper' => 'personal information',
-    'plc_pmtc' => 'PAYMETRUST does not take it for granted that you trust us.',
-    'plc_pren' => 'We take responsibility for taking all appropriate security measures to ensure that your personal information is protected',
-    'plc_princi' => 'The principle of transparency and user education',
 
-    'plc_pk' => ': So you know what personal information is, how we collect it, for what purpose we collect it, and how we secure it;',
-    'plc_respe' => 'The principle of respecting local laws',
-
-    'plc_ocu' => ': PAYMETRUST is a company that cares about privacy concerns. Our privacy practices may vary depending on the countries in which we operate to reflect local practices and legal requirements. Specific privacy notices may apply to some of our products and services. Please visit the digital asset product or service-specific web page for more information on our privacy practices and information related to that product or service;',
-    'plc_prin' => 'The principle of consent and legitimacy',
-    'plc_trai' => 'of personal data processing: We comply with the legal obligations to which we are subject;',
-
-    'plc_trai' => 'of personal data processing: We comply with the legal obligations to which we are subject;',
-    'plc_equi' => 'The principle of fairness',
-    'plc_dtd' => 'in the processing of personal data;',
-    'plc_fina' => 'The principle of purpose, relevance',
-
-    'plc_cara' => 'of the processed personal data;',
-    'plc_exa' => 'The principle of accuracy',
-    'plc_dper' => 'of personal data;',
-    'plc_pconfi' => 'The principle of confidentiality',
-    'plc_tcp' => 'of personal data processing.',
-    'plc_col' => 'To collect and store personal information based on the',
-
-    'plc_bescol' => 'need to collect',
-    'plc_pmtinh' => ': PAYMETRUST collects personal information to perform its services for you.',
-    'plc_mer' => 'We will take measures to prevent the collection and storage of personal data beyond what we need.',
-    'plc_tinf' => 'PERSONAL INFORMATION WE MAY COLLECT ABOUT YOU',
-
-    'plc_icol' => 'We may collect, use, process, store, or transfer personal information at all levels of using our services. We may collect, use, process, store, or transfer personal information such as',
-    'plc_ins' => 'Registration and usage information',
-    'plc_did' => 'Identity data',
-
-    'plc_gouv' => ': information such as your full name(s), government-issued ID number, bank verification number (BVN), and date of birth. This data allows us to verify your identity to provide you with our services;',
-    'plc_dc' => 'Contact data',
-
-    'plc_iop' => ': this includes data needed to contact you, such as your contact address, email address, phone number, device details, and billing details;',
-    'plc_docid' => 'Identification documents',
-    'plc_telk' => ': (such as your passport or any government-issued ID card), a photograph (if applicable), and any other registration information you may provide to prove your eligibility to use our services;',
-    'plc_itek' => 'Technical information',
-    'plc_lsk' => ': when you access PAYMETRUST services, our servers automatically record the information your browser sends each time you visit a website, the links you clicked on, the duration of the visit on certain pages, the unique device identifier, login information, location, and other device details.',
-    'plc_fin' => 'Financial data',
-    'plc_infkl' => ': information, such as your personal Merchant Account number, merchant name and location, transaction date and total amount, and other information provided by financial institutions or merchants when we act on their behalf;',
-    'plc_injp' => 'Transaction and experience information',
-
-    'plc_dtrans' => ' Transactional data',
-    'plc_il' => 'this includes information related to a payment when you, as a merchant (using one or more of our payment processing services) or as a customer, use our products or services;',
-    'plc_mak' => 'Marketing and communication data',
-    'plc_cela' => 'this includes both a record of your decision to subscribe to or opt out of receiving marketing materials from us or from our third parties.',
-    'plc_entr' => 'Records of your discussions with us, if we contact you and if you contact us.',
-    'plc_nspou' => 'We may also collect, store, use, and transfer non-personal information or anonymized data such as statistical or demographic data.',
-    'plc_cmtns' => 'HOW WE OBTAIN YOUR PERSONAL INFORMATION AND WHY WE HAVE IT',
-
-    'plc_ifop' => 'The personal information we hold about you is directly made available to us when you:',
-    'plc_incv' => 'Register for a Merchant Account;',
-    'plc_uti' => 'Use one of our services;',
-    'plc_cteki' => 'Contact our customer support team;',
-    'plc_rfor' => 'Fill out our online forms;',
-    'plc_trperso' => 'PROCESSING OF PERSONAL DATA',
-
-    'plc_ptrs' => 'For processing your personal information we rely on',
-    'plc_vtr_ens' => 'Your consent',
-    'plc_lske' => ': when you agree that we collect your personal information by using our services.',
-    'plc_obli' => 'Contractual obligation',
-    'plc_svo' => 'without your personal information, we cannot provide you with our services',
-    'plc_obleg' => 'Legal obligation',
-    'plc_nsvs' => 'we ensure that we fully comply with all applicable financial legislation such as anti-money laundering and counter-terrorism financing laws, therefore we must collect and store your personal information. We protect you against fraud by verifying your identity with your personal information.',
-    'plc_pkoi' => 'WHY DO WE KEEP YOUR PERSONAL DATA',
-
-    'plc_nscon' => 'We retain your Personal Data in an identifiable format for the minimum period necessary to fulfill our legal or regulatory obligations, and for our operational needs. We may retain your Personal Data for longer periods to defend our legitimate business interests, without violating the law.',
-    'plc_alac' => 'Upon closing your Merchant account, we may take steps to mask Personal Data and other information, but we reserve the right to retain and access such data as long as necessary to comply with applicable laws. We will continue to use and disclose such Personal Data in accordance with this Privacy Policy.',
-    'plc_comt' => 'HOW WE MAY USE YOUR PERSONAL INFORMATION',
-    'plc_nsuti' => 'We may use your collected personal information to',
-    'plc_creg' => 'Create and manage your Merchant Accounts that you may have with us, verify your identity, provide our services, and respond to your inquiries',
-    'plc_trvos' => 'Process your payment transactions (including authorization, clearing, chargebacks, and other dispute resolution activities)',
-    'plc_prote' => 'Protect and prevent against fraud, unauthorized transactions, claims, and other liabilities',
-    'plc_founir' => 'Provide, administer, and communicate with you about PAYMETRUST products, services, offers, programs, and promotions, financial institutions, merchants, and partners',
-    'plc_eva' => 'Evaluate your interest in employment and contact you regarding potential employment with PAYMETRUST',
-    'plc_evalu' => 'Evaluate and improve our business, including developing new products and services',
-    'plc_cib' => 'Target advertisements, newsletters, and service updates',
-    'plc_preta' => 'Establish, if necessary, exercise, and defend legal rights; As required by applicable laws and regulations, including compliance with "KYC" (Know Your Customer) requirements, anti-money laundering, anti-corruption, and sanction screening requirements, or as required by any judicial process, law enforcement, or government agency having or claiming jurisdiction over PAYMETRUST or PAYMETRUST affiliates;',
-    'plc_uti' => 'Use data analysis to improve our website, products, or services and user experiences.',
-    'plc_adpr' => 'For other purposes for which we provide specific notice at the time of collection.',
-    'plc_secu' => 'DATA SECURITY',
-    'plc_secuinfo' => 'The security of personal information is important to PAYMETRUST.',
-    'plc_nseng' => 'We are committed to protecting the information we collect.',
-    'plc_nmaint' => 'We maintain administrative, technical, and physical controls designed to protect the Personal Information you provide or we collect against loss or theft, as well as unauthorized access, risk of loss, disclosure, copying, misuse, or modification.',
-    'plc_dotr' => 'Other security measures include but are not limited to: secure servers, a firewall, data encryption, and access granted only to employees to fulfill their professional responsibilities.',
-    'plc_lsq' => 'When you use a password for one of your Merchant Accounts, ensure you do not share it with anyone and that the password remains confidential at all times.',
-    'plc_nsnseng' => 'We are committed to conducting our business in accordance with these principles to ensure the continued protection of your personal information.',
-    'plc_nsprendnd' => 'We will take all reasonable steps to ensure your personal information is secure and well-protected.',
-    'plc_cdp' => 'RETENTION OF PERSONAL DATA',
-    'plc_nciform' => 'We will only retain personal information on our servers for the time necessary to complete the service(s) you have subscribed to.',
-    'plc_nea' => 'However, when you close your Merchant Account, your information is stored on our servers for a specific period to comply with regulatory obligations for monitoring, detecting, and preventing fraud.',
-    'plc_lskc' => 'When we retain your personal data, we do so in accordance with the statutory retention periods prescribed by applicable law.',
-    'plc_divinfo' => 'DISCLOSURE OF YOUR PERSONAL INFORMATION',
-    'plc_nsdivulg' => 'We may disclose or share your personal information with third parties, including our affiliates, employees, officers, service providers, agents, suppliers, subcontractors, to the extent reasonably necessary for the purposes stated in this policy.',
-    'plc_pmtpa' => 'PAYMETRUST only shares personal information with third parties in the following limited circumstances',
-    'plc_accd' => 'We have your consent',
-    'plc_nstem' => 'We need consent to share any personal information',
-    'plc_painfo' => 'We share personal information with third parties directly authorized by you to receive personal information, for example when you authorize a third-party application provider to access your Merchant Account.',
-    'plc_utis' => 'The use of your personal information by an authorized third party is subject to the third party\'s privacy policy and PAYMETRUST assumes no responsibility for any breach that may result from such authorization by you.',
-    'plc_frs' => 'We provide this information to our subsidiaries, affiliates, or other trusted businesses or persons to process personal information on our behalf.',
-    'plc_exig' => 'We require these parties to agree to process this information based on our instructions and in compliance with this privacy policy and any other appropriate confidentiality and security measures',
-    'plc_bnfoi' => 'We believe in good faith that access, use, retention, or disclosure of such information is reasonably necessary to',
-    'plc_appcond' => 'enforce applicable terms of use, including investigation of potential violations thereof,',
-    'plc_dect' => 'detect, prevent or otherwise address fraud, security or technical issues, or',
-    'plc_prote' => 'protect against imminent harm to the rights, property, or safety of PAYMETRUST, its users, or the public as required or permitted by law.',
-    'plc_sipay' => 'If PAYMETRUST is involved in a merger, acquisition, or any form of sale of all or some of its assets, we will inform you before personal information is transferred and becomes subject to a different privacy policy.',
-    'plc_mktg' => 'MARKETING',
-    'plc_nspov' => 'We may process your personal information to contact you or send you marketing content and communications about our products, services, or surveys.',
-    'plc_vspver' => 'You can exercise your right to object to such contact from us or opt-out of marketing content',
-    'plc_vller' => 'Please note, however, that if you opt-out of marketing content, we may still send you transaction-related messages and our Services related to our ongoing business relationship.',
-    'plc_nsdem' => 'We may ask your permission to send you notifications. Our Services will still function if you do not allow us to send you notifications.',
-    'plc_vdrt' => 'YOUR DATA PROTECTION RIGHTS',
-    'plc_enfoc' => 'Depending on your geographic location and applicable laws, you have certain rights as a user concerning your personal information',
-    'plc_drt' => 'Right to be informed',
-    'plc_drdem' => 'Right to request access to or copies of your personal information by logging into your Merchant Account or contacting us',
-    'plc_drpmt' => 'Right to request PAYMETRUST to delete your personal information.',
-    'plc_vsdrt' => 'You have the right to request us to delete your personal information.',
-    'plc_vlntr' => 'Please note this is a limited right that applies when the data is no longer necessary or when the processing has no legal justification.',
-    'plc_exidrt' => 'Exceptions to this right are when applicable law requires PAYMETRUST to maintain a historical archive or when we retain a core set of your personal data to ensure we do not inadvertently contact you in the future when you object to your data being used for marketing purposes.',
-    'plc_drtcori' => 'Right to correct or rectify any personal information you provide that may be incorrect, outdated, or inaccurate.',
-    'plc_vsegl' => 'You also have the right to request us to complete information you deem incomplete.',
-    'plc_drtopo' => 'Right to object to the processing of your personal information for marketing purposes.',
-    'plc_vsdrt' => 'You have the right to request us not to contact you for marketing purposes by adjusting your notification preference on the settings page or unsubscribing via the opt-out link in marketing emails we send you.',
-    'plc_drtopo' => 'Right to object to processing: You have the right to object to the processing of your Personal Information under certain circumstances.',
-    'plcv_vsldrt' => 'Please note that if you object to us processing your personal information, we may be unable to provide you with services.',
-    'plc_retr' => 'Right to withdraw your consent concerning the processing of your personal information',
-    'plc_vsreti' => ': you may withdraw the consent you have given at any time.',
-    'plc_drtact' => 'Right to deactivate your Merchant Account at any time.',
-    'plc_sivs' => 'You can contact us if you wish to deactivate your Merchant Account at any time via the Contact Us segment below or email us at',
-    'plc_sish' => 'If you wish to exercise any of the rights outlined above, please',
-    'plc_nsconter' => 'contact us using the details provided in the Contact Us section below.',
-    'plc_lskq' => 'When we are not sure of your identity, we may ask for proof of your identity for security reasons before processing your request.',
-    'plc_ckies' => 'COOKIES',
-    'plc_cmnbr' => 'Like many other websites, we use cookies to distinguish you from other users and to personalize and improve our services.',
-    'plc_ctnav' => 'Some browsers may automatically accept cookies while others can be modified to refuse cookies or alert you when a website wants to place a cookie on your computer.',
-    'plc_ctnav' => 'If you choose to disable cookies, it may limit your ability to use our website. For detailed information on cookies and how we use them, please refer to our cookie policy.',
-    'plc_mr' => 'MINOR',
-    'plc_lsite' => 'PAYMETRUST websites and applications are not directed to persons under the age of eighteen (18), and we do not knowingly or directly collect any personal information from minors who fall into this category.',
-    'plc_sivpmt' => 'If you believe that PAYMETRUST has mistakenly or unknowingly collected information from a minor, please contact us using the information provided in the Contact Us section to allow us to investigate and restrict such data.',
-    'plc_trsd' => 'INTERNATIONAL DATA TRANSFERS',
-    'plc_ntrentr' => 'Our business operates in multiple countries with subsidiaries and service providers located worldwide.',
-    'plc_enftl' => 'As such, personal information may be stored and processed in any country where we have operations.',
-    'plc_dplu' => 'Additionally, your personal data may be transferred to countries that may not have the same data protection laws as the country where you initially provided your personal information, but whenever we transfer or transmit your personal data internationally, we will take reasonable steps to ensure that personal data is treated securely in accordance with applicable data protection laws and standard contractual clauses.',
-    'plc_msntr' => 'UPDATES TO OUR PRIVACY POLICY',
-    'plc_igty' => 'We may change, amend, or revise this privacy policy from time to time to reflect new services or changes in our privacy practices and post updates on our website.',
-    'plc_stb' => 'All changes made will be posted on our website.',
-    'plc' => 'All changes made will be posted on our website.',
-    'plc_tmod' => 'All changes made will be posted on our website and when changes materially affect you, we will notify you of this change by placing an online notice or by mail.',
-    'plc_sivctr' => 'If you continue to use our services, you consent to all changes to this privacy policy.',
-    'plc_info' => 'ADDITIONAL INFORMATION',
-    'plc_prbes' => 'For any additional information regarding the privacy policy, please send your request to',
-    'plc_ndels' => 'We may ask you for additional details regarding your complaints and keep records of your requests and their resolution.',
-    'plc_ctpol' => 'This privacy policy was last updated in January 2023.',
 
     'ab_fa' => 'We facilitate mobile money transactions in Africa for any type of business.',
 
