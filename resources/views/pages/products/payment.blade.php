@@ -249,7 +249,7 @@
                     </div>
                     <div class="col-lg-10">
                         <div class="tpdrive-thumb p-relative ml-100">
-                            <img src="{{ asset('images/map.jpg') }}"
+                            <img src="{{ asset('images/carte.png') }}"
                                 alt="Exportez votre activité à l'échelle locale et internationale.">
                         </div>
                     </div>

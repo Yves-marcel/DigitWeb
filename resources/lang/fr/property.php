@@ -8,7 +8,7 @@ return [
     'dev' => 'Développeurs APIs',
     'api' => 'API Direct',
     'tarifs' => 'Tarifs',
-    'ressources' => 'Resources',
+    'ressources' => 'Ressources',
     'guide_utilisateur' => 'Guide utilisateur',
     'etude_cas' => 'Blog',
     'carriere' => 'Carrière',
@@ -21,7 +21,7 @@ return [
     'français' => 'Français',
     'english' => 'Anglais',
 
-    're_gra' => 'Ressouces graphiques',
+    're_gra' => 'Graphiques',
     'soc' => 'Société',
 
     'adr' => 'Abidjan-Cocody Angré 9ème tranche',
@@ -949,13 +949,11 @@ complet de vos paiements de masse et téléchargez les détails des transactions
     'plc_utinfo5'=>'Proposer des produits et services adaptés.',
     'plc_utinfo6'=>'Respecter les lois, notamment celles contre le blanchiment d’argent.',
     'plc_mjrdesc'=>'Cette politique peut être modifiée pour refléter des évolutions légales ou des changements dans nos pratiques. Nous vous informerons des modifications importantes via nos canaux habituels.',
-    
     'plc_info_co_p'=>'Sécurité et Conservation',
     'plc_info_co_pg1'=>'Sécurité : ',
     'plc_info_co_p1'=>'Nous utilisons des contrôles administratifs, techniques et physiques pour protéger vos données (serveurs sécurisés, pare-feu, cryptage, etc.).',
     'plc_info_co_pg2'=>'Conservation :',
     'plc_info_co_p2'=>'Nous conservons vos données uniquement pendant la durée nécessaire pour remplir nos obligations ou défendre nos intérêts commerciaux.',
-    
     'plc_patainfo'=>'Partage des Informations',
     'plc_patainfop'=>'Vos données peuvent être partagées avec :',
     'plc_patainfo1'=>'Nos sociétés affiliées.',

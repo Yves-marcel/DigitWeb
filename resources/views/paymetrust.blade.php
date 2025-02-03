@@ -268,7 +268,7 @@
                     </div>
                     <div class="col-lg-10">
                         <div class="tpdrive-thumb p-relative pt-40 ml-100">
-                            <img src="{{ asset('images/map.jpg') }}" alt="Présence locale et internationale">
+                            <img src="{{ asset('images/carte.png') }}" alt="Présence locale et internationale">
                         </div>
                     </div>
                 </div>
