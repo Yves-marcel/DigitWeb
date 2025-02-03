@@ -19,7 +19,7 @@ return [
     'conect' => 'Login',
     'français' => 'French',
     'english' => 'English',
-    're_gra' => 'Graphic resources',
+    're_gra' => 'Graphic',
     'soc' => 'Company',
     'adr' => 'Abidjan-Cocody Angré 9th tranche',
     'apr' => 'About us',
