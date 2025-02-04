@@ -51,13 +51,13 @@
                 <p>@lang('property.cki_ofr')</p>
                 <ul>
                     <li>
-                        <p>@lang('property.cki_enre')</p>
+                        @lang('property.cki_enre')
                     </li>
                     <li>
-                        <p>@lang('property.cki_eva')</p>
+                        @lang('property.cki_eva')
                     </li>
                     <li>
-                        <p>@lang('property.cki_assur')</p>
+                        @lang('property.cki_assur')
                     </li>
                 </ul>
                 <p><br></p>
@@ -71,7 +71,8 @@
                 <p>@lang('property.plus_info_f')&nbsp;@lang('property.con_po')&nbsp; @lang('property.ct_pol')&nbsp;@lang('property.po_util')</p>
                 <p><br></p>
                 <h4>@lang('property.cki_cal')</h4>
-                <p>@lang('property.cki_ttes_acss')&nbsp;<b><a href="{{ env('SUPPORT_EMAIL') }}">{{ env('SUPPORT_EMAIL_TEXT') }}</a></b>.
+                <p>@lang('property.cki_ttes_acss')&nbsp;<b><a
+                            href="{{ config('app.support_email_link') }}">{{ config('app.support_email_text') }}</a></b>.
                 </p>
                 <p><br></p>
                 <p>@lang('property.cki_ms_jr')</p>

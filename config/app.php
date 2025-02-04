@@ -186,4 +186,17 @@ return [
         // 'Example' => App\Facades\Example::class,
     ])->toArray(),
 
+
+    // Autre environnement
+    'support_email_link' => env('SUPPORT_EMAIL_LINK', 'mailto:dcp@paymetrust.net'),
+    'support_email_text' => env('SUPPORT_EMAIL_TEXT', 'dcp@paymetrust.net'),
+    'email_contact_link' => env('EMAIL_CONTACT_LINK', 'mailto:contact@paymetrust.net'),
+    'contact_email_text' => env('CONTACT_EMAIL_TEXT', 'contact@paymetrust.net'),
+    'condition_generale_link' => env('CONDITION_GENERALE_LINK', 'https://paymetrust.net/terms/conditions-generales'),
+    'pmt_web_site_link' => env('PMT_WEB_SITE_LINK', 'http://www.paymetrust.net'),
+    'pmt_web_site_link_text' => env('PMT_WEB_SITE_LINK_TEXT', 'www.paymetrust.net'),
+    
+    'logo_tmoney' => env('LOGO_TMONEY', 'images/operators/Logo_T-Money.png'),
+    'logo_airtel' => env('LOGO_AIRTEL', 'images/operators/Logo_Airtelmoney.png'),
+
 ];

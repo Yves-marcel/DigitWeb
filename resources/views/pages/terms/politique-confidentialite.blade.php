@@ -12,9 +12,10 @@
             <div class="col-md-12 py-5">
                 <h4>@lang('property.plc_titre')</h4><br>
                 <h4>@lang('property.plc_pre')</h4>
-                <p>@lang('property.plc_remer') <a href="{{ env('EMAIL_CONTACT_LINK') }}" style="color:#007cf5 ">
-                        {{ env('EMAIL_CONTACT_TEXT') }}</a>
-                    @lang('property.plc_rem_ou') <a href="www.paymetrust.net" style="color: #007cf5">{{ env('PMT_WEB_SITE_LINK') }}</a>
+                <p>@lang('property.plc_remer') <a href="{{ config('app.email_contact_link') }}" style="color:#007cf5 ">
+                        {{ config('app.contact_email_text') }}</a>
+                    @lang('property.plc_rem_ou') <a href="www.paymetrust.net"
+                        style="color: #007cf5">{{ config('app.pmt_web_site_link') }}</a>
                 </p>
                 <p>&nbsp;</p>
                 <h4>@lang('property.plc_c')</h4>
@@ -97,8 +98,8 @@
                 </ul>
                 <br>
                 <h4>@lang('property.plc_conta')</h4>
-                <p>@lang('property.plc_contades')<br> E-mail: <a href="{{ env('EMAIL_CONTACT_LINK') }}" style="color:#007cf5 ">
-                        {{ env('CONTACT_EMAIL_TEXT') }}</a> </p>
+                <p>@lang('property.plc_contades')<br> E-mail: <a href="{{ config('app.email_contact_link') }}" style="color:#007cf5 ">
+                        {{ config('app.contact_email_text') }}</a> </p>
                 <br>
                 <h4>@lang('property.plc_mjr')</h4>
                 <p>@lang('property.plc_mjrdesc')</p>
