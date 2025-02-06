@@ -165,10 +165,10 @@
                 <p>@lang('property.af_ser_pmt')&nbsp;@lang('property.cdtion')&nbsp; @lang('property.ett')
                     &nbsp;@lang('property.politi_confodem')&nbsp;</p>
                 <p>@lang('property.ts_fond')&nbsp;@lang('property.condition_uti_pmt')</p>
-                <p>@lang('property.vvcomp')&nbsp;<a href="{{ env('PMT_WEB_SITE_LINK') }}"
-                        style="color:#007cf5">{{ env('PMT_WEB_SITE_TEXT') }}</a>
-                    et&nbsp;<a href="{{ env('EMAIL_CONTACT_LINK') }}"
-                        style="color:#007cf5">{{ env('CONTACT_EMAIL_TEXT') }}</a>.&nbsp;
+                <p>@lang('property.vvcomp')&nbsp;<a href="{{ config('app.pmt_web_site_link') }}"
+                        style="color:#007cf5">{{ config('app.pmt_web_site_link_text') }}</a>
+                    et&nbsp;<a href="{{ config('app.email_contact_link') }}"
+                        style="color:#007cf5">{{ config('app.contact_email_text') }}</a>.&nbsp;
                 </p>
 
                 <p><br></p>
@@ -178,8 +178,8 @@
                     </li>
                 </ol>
                 <p>@lang('property.rev_cond')
-                    &nbsp;<a href="{{ env('PMT_WEB_SITE_LINK') }}" style="color:#007cf5">
-                        {{ env('PMT_WEB_SITE_LINK_TEXT') }}
+                    &nbsp;<a href="{{ config('app.pmt_web_site_link') }}" style="color:#007cf5">
+                        {{ config('app.pmt_web_site_link_text') }}
                     </a>
                     @lang('property.regira')</p>
                 <p>@lang('property.dleca')</p>
