@@ -174,7 +174,6 @@
     </section>
 
     @include('components.interconnected')
-
     @include('components.noschiffre')
 
     {{-- <div class="container-fluid">
