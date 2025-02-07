@@ -196,7 +196,7 @@ return [
     'pmt_web_site_link' => env('PMT_WEB_SITE_LINK', 'http://www.paymetrust.net'),
     'pmt_web_site_link_text' => env('PMT_WEB_SITE_LINK_TEXT', 'www.paymetrust.net'),
     
-    'logo_tmoney' => env('LOGO_TMONEY', 'images/operators/Logo_T-Money.png'),
+    'logo_tmoney' => env('LOGO_TMONEY', 'images/operators/Logo_TMoney.png'),
     'logo_airtel' => env('LOGO_AIRTEL', 'images/operators/Logo_Airtelmoney.png'),
 
 ];

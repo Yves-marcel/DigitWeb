@@ -171,7 +171,6 @@
     </section>
 
     @include('components.interconnected')
-
     @include('components.noschiffre')
 
     <section class="drive-area p-relative drive-section-bottom pt-80">

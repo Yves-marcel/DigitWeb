@@ -43,14 +43,14 @@
                 <div class="col">
                     <div class="award-anim wow bounceIn" data-wow-duration=".5s" data-wow-delay=".5s">
                         <div class="award-item award-item5 shadow-none">
-                            <img src="{{ config('app.logo_airtel') }}" alt="visa">
+                            <img src="{{ asset('images/operators/Logo_Airtelmoney.png') }}" alt="airtel">
                         </div>
                     </div>
                 </div>
                 <div class="col">
                     <div class="award-anim wow bounceIn" data-wow-duration=".6s" data-wow-delay=".6s">
                         <div class="award-item award-item6 shadow-none">
-                            <img src="{{ config('app.logo_tmoney') }}" alt="mastercard">
+                            <img src="{{ asset('images/operators/Logo_TMoney.png') }}" alt="mixx">
                         </div>
                     </div>
                 </div>
