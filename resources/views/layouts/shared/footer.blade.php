@@ -42,7 +42,7 @@
                             <h4 class="footer-widget-title mb-15">@lang('property.ressources')</h4>
                             <div class="footer-widget-link">
                                 <ul>
-                                    <li><a href="{{ route('pricing') }}">@lang('property.tarifs')</a></li>
+                                    {{-- <li><a href="{{ route('pricing') }}">@lang('property.tarifs')</a></li> --}}
                                     <li><a target="_blank"
                                             href="https://documenter.getpostman.com/view/16390052/Tzedg4ca">@lang('property.dev')</a>
                                     </li>
