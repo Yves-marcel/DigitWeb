@@ -177,7 +177,7 @@
                 <div class="col-md-6 col-lg-4 mb-50">
                     <div class="card border p-4 h-100 cardbd">
                         <div class="card-body p-0">
-                            <div class="mb-20"><img src="{{ asset('images/icons/vision.png') }}" width="50"
+                            <div class="mb-20"><img src="{{ asset('images/icons/object.png') }}" width="50"
                                     alt="Inovation Transoarent securite." class="ibg"></div>
                             <h4 class="card-title mb-3">@lang('property.ab_vi')</h4>
                             <p>@lang('property.ab_hu')</p>
