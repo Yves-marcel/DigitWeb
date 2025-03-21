@@ -17,8 +17,12 @@ return [
     'decouvrez_cmt' => 'can improve your business',
     'en_savoir_plus' => 'Read more',
     'conect' => 'Login',
-    'français' => 'French',
+
+    'french' => 'French',
     'english' => 'English',
+    'français' => 'Français',
+    'anglais' => 'Anglais',
+
     're_gra' => 'Graphic',
     'soc' => 'Company',
     'adr' => 'Abidjan-Cocody Angré 9th tranche',

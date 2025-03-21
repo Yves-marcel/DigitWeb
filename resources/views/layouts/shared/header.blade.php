@@ -151,11 +151,16 @@
                                 <ul class="dropdown-menu">
                                     <li><a id="fr"
                                             class="dropdown-item {{ Session::get('locale') == 'fr' ? 'disabled' : '' }}"
-                                            href="{{ route('setLang', ['lang' => 'fr']) }}"> 🇫🇷 @lang('property.français')</a>
+                                            href="{{ route('setLang', ['lang' => 'fr']) }}"> 🇫🇷
+                                            {{ Session::get('locale') == 'fr' ? __('property.french') : __('property.français') }}
+                                            </a>
                                     </li>
                                     <li><a id="en"
                                             class="dropdown-item {{ Session::get('locale') == 'en' ? 'disabled' : '' }}"
-                                            href="{{ route('setLang', ['lang' => 'en']) }}">🇺🇸 @lang('property.english')</a>
+                                            href="{{ route('setLang', ['lang' => 'en']) }}">🇺🇸
+                                            {{ Session::get('locale') == 'fr' ? __('property.english') : __('property.anglais') }}
+                                            
+                                        </a>
                                     </li>
                                 </ul>
                             </div>

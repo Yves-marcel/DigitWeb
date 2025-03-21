@@ -19,7 +19,9 @@ return [
     'conect' => 'Connexion',
 
     'français' => 'Français',
-    'english' => 'Anglais',
+    'anglais' => 'Anglais',
+    'french' => 'French',
+    'english' => 'English',
 
     're_gra' => 'Graphiques',
     'soc' => 'Société',
